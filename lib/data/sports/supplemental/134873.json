@@ -1,7 +1,7 @@
 {
   "teamId": "134873",
   "teamName": "Indiana Pacers",
-  "updatedAt": "2026-11-28T15:05:27.490Z",
+  "updatedAt": "2026-11-28T23:23:23.030Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910048",
@@ -65,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Gainbridge Fieldhouse",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-11-28T15:05:27.490Z",
+      "strTVStation": "Peacock",
+      "updatedAt": "2026-11-28T23:23:23.030Z",
       "source": "scraped",
       "idHomeTeam": "134873",
       "idAwayTeam": "134882"
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Capital One Arena",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-11-28T15:05:27.490Z",
+      "strTVStation": "MNMT",
+      "updatedAt": "2026-11-28T23:23:23.030Z",
       "source": "scraped",
       "idHomeTeam": "134884",
       "idAwayTeam": "134873"

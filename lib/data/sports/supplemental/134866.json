@@ -1,7 +1,7 @@
 {
   "teamId": "134866",
   "teamName": "Los Angeles Clippers",
-  "updatedAt": "2026-11-28T15:05:27.490Z",
+  "updatedAt": "2026-11-28T23:23:23.030Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910059",
@@ -65,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Target Center",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-11-28T15:05:27.490Z",
+      "strTVStation": "DAZN MIN",
+      "updatedAt": "2026-11-28T23:23:23.030Z",
       "source": "scraped",
       "idHomeTeam": "134886",
       "idAwayTeam": "134866"

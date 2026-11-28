@@ -1,7 +1,7 @@
 {
   "teamId": "134871",
   "teamName": "Cleveland Cavaliers",
-  "updatedAt": "2026-11-28T15:05:27.490Z",
+  "updatedAt": "2026-11-28T23:23:23.030Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910054",
@@ -65,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Rocket Arena",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-11-28T15:05:27.490Z",
+      "strTVStation": "DAZN CLE",
+      "updatedAt": "2026-11-28T23:23:23.030Z",
       "source": "scraped",
       "idHomeTeam": "134871",
       "idAwayTeam": "134883"
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Kaseya Center",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-11-28T15:05:27.490Z",
+      "strTVStation": "DAZN CLE",
+      "updatedAt": "2026-11-28T23:23:23.030Z",
       "source": "scraped",
       "idHomeTeam": "134882",
       "idAwayTeam": "134871"

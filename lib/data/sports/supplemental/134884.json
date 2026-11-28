@@ -1,25 +1,8 @@
 {
   "teamId": "134884",
   "teamName": "Washington Wizards",
-  "updatedAt": "2026-11-28T15:05:27.490Z",
+  "updatedAt": "2026-11-28T23:23:23.030Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910046",
-      "strEvent": "Washington Wizards vs Orlando Magic",
-      "strHomeTeam": "Washington Wizards",
-      "strAwayTeam": "Orlando Magic",
-      "dateEvent": "2026-11-28",
-      "strTime": "22:00:00",
-      "strTimestamp": "2026-11-28T22:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Capital One Arena",
-      "strStatus": "NS",
-      "strTVStation": "MNMT2",
-      "updatedAt": "2026-11-26T01:35:57.870Z",
-      "source": "scraped",
-      "idHomeTeam": "134884",
-      "idAwayTeam": "134883"
-    },
     {
       "idEvent": "scraped-espn-401910061",
       "strEvent": "Charlotte Hornets vs Washington Wizards",
@@ -65,8 +48,8 @@
       "strLeague": "NBA",
       "strVenue": "Madison Square Garden",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-11-28T15:05:27.490Z",
+      "strTVStation": "MNMT",
+      "updatedAt": "2026-11-28T23:23:23.030Z",
       "source": "scraped",
       "idHomeTeam": "134862",
       "idAwayTeam": "134884"
@@ -82,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Capital One Arena",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-11-28T15:05:27.490Z",
+      "strTVStation": "MNMT",
+      "updatedAt": "2026-11-28T23:23:23.030Z",
       "source": "scraped",
       "idHomeTeam": "134884",
       "idAwayTeam": "134873"

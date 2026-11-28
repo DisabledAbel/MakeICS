@@ -30434,6 +30434,52 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:scraped-espn-401910046",
+      "uid": "sportsdb-scraped-espn-401910046@makeics.local",
+      "source": "lib/data/sports/supplemental/134883.json",
+      "record": {
+        "idEvent": "scraped-espn-401910046",
+        "strEvent": "Washington Wizards vs Orlando Magic",
+        "strHomeTeam": "Washington Wizards",
+        "strAwayTeam": "Orlando Magic",
+        "dateEvent": "2026-11-28",
+        "strTime": "22:00:00",
+        "strTimestamp": "2026-11-28T22:00:00Z",
+        "strLeague": "NBA",
+        "strVenue": "Capital One Arena",
+        "strStatus": "NS",
+        "strTVStation": "MNMT2",
+        "updatedAt": "2026-11-26T01:35:57.870Z",
+        "source": "scraped",
+        "idHomeTeam": "134884",
+        "idAwayTeam": "134883"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:scraped-espn-401910047",
+      "uid": "sportsdb-scraped-espn-401910047@makeics.local",
+      "source": "lib/data/sports/supplemental/134861.json",
+      "record": {
+        "idEvent": "scraped-espn-401910047",
+        "strEvent": "Charlotte Hornets vs Brooklyn Nets",
+        "strHomeTeam": "Charlotte Hornets",
+        "strAwayTeam": "Brooklyn Nets",
+        "dateEvent": "2026-11-28",
+        "strTime": "23:00:00",
+        "strTimestamp": "2026-11-28T23:00:00Z",
+        "strLeague": "NBA",
+        "strVenue": "Spectrum Center",
+        "strStatus": "NS",
+        "strTVStation": "DAZN (YES)",
+        "updatedAt": "2026-10-21T16:39:51.754Z",
+        "source": "scraped",
+        "idHomeTeam": "134881",
+        "idAwayTeam": "134861"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-espn-401914101",
       "uid": "sportsdb-scraped-espn-401914101@makeics.local",
       "source": "lib/data/sports/supplemental/134862.json",
