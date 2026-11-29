@@ -1,25 +1,8 @@
 {
   "teamId": "134862",
   "teamName": "New York Knicks",
-  "updatedAt": "2026-11-28T23:23:23.030Z",
+  "updatedAt": "2026-11-29T23:42:55.776Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910056",
-      "strEvent": "New York Knicks vs Atlanta Hawks",
-      "strHomeTeam": "New York Knicks",
-      "strAwayTeam": "Atlanta Hawks",
-      "dateEvent": "2026-11-29",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-11-29T23:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134862",
-      "idAwayTeam": "134880"
-    },
     {
       "idEvent": "scraped-espn-401910071",
       "strEvent": "Chicago Bulls vs New York Knicks",

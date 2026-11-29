@@ -1,25 +1,8 @@
 {
   "teamId": "134889",
   "teamName": "Utah Jazz",
-  "updatedAt": "2026-11-28T23:23:23.030Z",
+  "updatedAt": "2026-11-29T23:42:55.776Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910053",
-      "strEvent": "Utah Jazz vs Phoenix Suns",
-      "strHomeTeam": "Utah Jazz",
-      "strAwayTeam": "Phoenix Suns",
-      "dateEvent": "2026-11-29",
-      "strTime": "22:00:00",
-      "strTimestamp": "2026-11-29T22:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Delta Center",
-      "strStatus": "NS",
-      "strTVStation": "Suns Live",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
-      "source": "scraped",
-      "idHomeTeam": "134889",
-      "idAwayTeam": "134868"
-    },
     {
       "idEvent": "scraped-espn-401910075",
       "strEvent": "Golden State Warriors vs Utah Jazz",

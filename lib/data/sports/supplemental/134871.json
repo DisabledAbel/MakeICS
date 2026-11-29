@@ -1,25 +1,8 @@
 {
   "teamId": "134871",
   "teamName": "Cleveland Cavaliers",
-  "updatedAt": "2026-11-28T23:23:23.030Z",
+  "updatedAt": "2026-11-29T23:42:55.776Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910054",
-      "strEvent": "Cleveland Cavaliers vs Miami Heat",
-      "strHomeTeam": "Cleveland Cavaliers",
-      "strAwayTeam": "Miami Heat",
-      "dateEvent": "2026-11-29",
-      "strTime": "20:30:00",
-      "strTimestamp": "2026-11-29T20:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Rocket Arena",
-      "strStatus": "NS",
-      "strTVStation": "DAZN CLE",
-      "updatedAt": "2026-11-20T00:19:59.331Z",
-      "source": "scraped",
-      "idHomeTeam": "134871",
-      "idAwayTeam": "134882"
-    },
     {
       "idEvent": "scraped-espn-401910068",
       "strEvent": "Cleveland Cavaliers vs Indiana Pacers",

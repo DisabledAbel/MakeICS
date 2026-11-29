@@ -1,25 +1,8 @@
 {
   "teamId": "134878",
   "teamName": "New Orleans Pelicans",
-  "updatedAt": "2026-11-28T15:05:27.490Z",
+  "updatedAt": "2026-11-29T23:42:55.776Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910058",
-      "strEvent": "Portland Trail Blazers vs New Orleans Pelicans",
-      "strHomeTeam": "Portland Trail Blazers",
-      "strAwayTeam": "New Orleans Pelicans",
-      "dateEvent": "2026-11-29",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-11-29T23:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Moda Center",
-      "strStatus": "NS",
-      "strTVStation": "BlazerVision",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
-      "source": "scraped",
-      "idHomeTeam": "134888",
-      "idAwayTeam": "134878"
-    },
     {
       "idEvent": "scraped-espn-401910067",
       "strEvent": "Sacramento Kings vs New Orleans Pelicans",
