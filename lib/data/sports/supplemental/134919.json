@@ -1,24 +1,10 @@
 {
   "teamId": "134919",
   "teamName": "Miami Dolphins",
-  "updatedAt": "2026-11-22T19:43:31.625Z",
+  "updatedAt": "2026-11-29T20:34:15.161Z",
   "generatedAt": "2026-07-18T06:13:33.252Z",
   "generateAt": "2026-07-18T06:13:33.252Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-abdfd040-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Miami Dolphins vs New York Jets",
-      "strHomeTeam": "Miami Dolphins",
-      "strAwayTeam": "New York Jets",
-      "dateEvent": "2026-11-29",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-11-29T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Hard Rock Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac016f2b-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Denver Broncos vs Miami Dolphins",

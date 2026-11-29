@@ -100633,6 +100633,126 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-abbf3917-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abbf3917-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134944.json",
+      "record": {
+        "idEvent": "sdv-nfl-abbf3917-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Cincinnati Bengals vs New Orleans Saints",
+        "strHomeTeam": "Cincinnati Bengals",
+        "strAwayTeam": "New Orleans Saints",
+        "dateEvent": "2026-11-29",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-11-29T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Paycor Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-abdfc3c2-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abdfc3c2-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134926.json",
+      "record": {
+        "idEvent": "sdv-nfl-abdfc3c2-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Houston Texans vs Baltimore Ravens",
+        "strHomeTeam": "Houston Texans",
+        "strAwayTeam": "Baltimore Ravens",
+        "dateEvent": "2026-11-29",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-11-29T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Reliant Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-abdfccbb-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abdfccbb-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134927.json",
+      "record": {
+        "idEvent": "sdv-nfl-abdfccbb-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Indianapolis Colts vs New York Giants",
+        "strHomeTeam": "Indianapolis Colts",
+        "strAwayTeam": "New York Giants",
+        "dateEvent": "2026-11-29",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-11-29T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Lucas Oil Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-abdfd040-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abdfd040-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134919.json",
+      "record": {
+        "idEvent": "sdv-nfl-abdfd040-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Miami Dolphins vs New York Jets",
+        "strHomeTeam": "Miami Dolphins",
+        "strAwayTeam": "New York Jets",
+        "dateEvent": "2026-11-29",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-11-29T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Hard Rock Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-abdfd363-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abdfd363-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134941.json",
+      "record": {
+        "idEvent": "sdv-nfl-abdfd363-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Minnesota Vikings vs Atlanta Falcons",
+        "strHomeTeam": "Minnesota Vikings",
+        "strAwayTeam": "Atlanta Falcons",
+        "dateEvent": "2026-11-29",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-11-29T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "U.S. Bank Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-abdfd663-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abdfd663-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134928.json",
+      "record": {
+        "idEvent": "sdv-nfl-abdfd663-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Jacksonville Jaguars vs Tennessee Titans",
+        "strHomeTeam": "Jacksonville Jaguars",
+        "strAwayTeam": "Tennessee Titans",
+        "dateEvent": "2026-11-29",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-11-29T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "EverBank Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac015cdc-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac015cdc-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134923.json",
