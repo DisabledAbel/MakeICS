@@ -1,26 +1,8 @@
 {
   "teamId": "134845",
   "teamName": "Washington Capitals",
-  "updatedAt": "2026-11-27T21:27:01.813Z",
+  "updatedAt": "2026-11-29T07:41:09.958Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020422",
-      "strEvent": "St. Louis Blues vs Washington Capitals",
-      "strHomeTeam": "St. Louis Blues",
-      "strAwayTeam": "Washington Capitals",
-      "dateEvent": "2026-11-28",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-11-29T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Enterprise Center",
-      "strStatus": "NS",
-      "strTVStation": "BN+, MNMT2, STLNHL",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020422",
-      "idHomeTeam": "134859",
-      "idAwayTeam": "134845"
-    },
     {
       "idEvent": "nhl-2026020439",
       "strEvent": "Washington Capitals vs Vancouver Canucks",

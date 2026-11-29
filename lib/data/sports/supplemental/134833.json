@@ -1,26 +1,8 @@
 {
   "teamId": "134833",
   "teamName": "Florida Panthers",
-  "updatedAt": "2026-11-27T21:27:01.813Z",
+  "updatedAt": "2026-11-29T07:41:09.958Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020416",
-      "strEvent": "Florida Panthers vs Tampa Bay Lightning",
-      "strHomeTeam": "Florida Panthers",
-      "strAwayTeam": "Tampa Bay Lightning",
-      "dateEvent": "2026-11-28",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-11-28T23:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Amerant Bank Arena",
-      "strStatus": "NS",
-      "strTVStation": "SCRIPPS, The Spot",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020416",
-      "idHomeTeam": "134833",
-      "idAwayTeam": "134836"
-    },
     {
       "idEvent": "nhl-2026020438",
       "strEvent": "New York Islanders vs Florida Panthers",

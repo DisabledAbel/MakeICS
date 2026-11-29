@@ -1,26 +1,8 @@
 {
   "teamId": "134849",
   "teamName": "Edmonton Oilers",
-  "updatedAt": "2026-11-28T08:01:57.112Z",
+  "updatedAt": "2026-11-29T07:41:09.958Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020427",
-      "strEvent": "Seattle Kraken vs Edmonton Oilers",
-      "strHomeTeam": "Seattle Kraken",
-      "strAwayTeam": "Edmonton Oilers",
-      "dateEvent": "2026-11-28",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-11-29T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Climate Pledge Arena",
-      "strStatus": "NS",
-      "strTVStation": "KONG, Prime Video, SN, TVAS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020427",
-      "idHomeTeam": "140082",
-      "idAwayTeam": "134849"
-    },
     {
       "idEvent": "nhl-2026020441",
       "strEvent": "Edmonton Oilers vs Buffalo Sabres",

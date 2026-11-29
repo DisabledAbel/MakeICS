@@ -1,26 +1,8 @@
 {
   "teamId": "134848",
   "teamName": "Calgary Flames",
-  "updatedAt": "2026-11-27T21:27:01.813Z",
+  "updatedAt": "2026-11-29T07:41:09.958Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020419",
-      "strEvent": "New York Rangers vs Calgary Flames",
-      "strHomeTeam": "New York Rangers",
-      "strAwayTeam": "Calgary Flames",
-      "dateEvent": "2026-11-28",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-11-29T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": "MSG, NHLN, SNW",
-      "updatedAt": "2026-10-19T22:28:16.593Z",
-      "source": "scraped",
-      "sourceEventId": "2026020419",
-      "idHomeTeam": "134842",
-      "idAwayTeam": "134848"
-    },
     {
       "idEvent": "nhl-2026020436",
       "strEvent": "Detroit Red Wings vs Calgary Flames",

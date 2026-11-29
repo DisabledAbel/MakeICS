@@ -1,26 +1,8 @@
 {
   "teamId": "134855",
   "teamName": "Colorado Avalanche",
-  "updatedAt": "2026-11-27T21:27:01.813Z",
+  "updatedAt": "2026-11-29T07:41:09.958Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020425",
-      "strEvent": "Colorado Avalanche vs San Jose Sharks",
-      "strHomeTeam": "Colorado Avalanche",
-      "strAwayTeam": "San Jose Sharks",
-      "dateEvent": "2026-11-28",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-11-29T02:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Ball Arena",
-      "strStatus": "NS",
-      "strTVStation": "ALT, NBCSCA",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020425",
-      "idHomeTeam": "134855",
-      "idAwayTeam": "134853"
-    },
     {
       "idEvent": "nhl-2026020440",
       "strEvent": "Boston Bruins vs Colorado Avalanche",

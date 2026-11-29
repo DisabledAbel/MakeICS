@@ -1,26 +1,8 @@
 {
   "teamId": "134841",
   "teamName": "New York Islanders",
-  "updatedAt": "2026-11-28T08:01:57.112Z",
+  "updatedAt": "2026-11-29T07:41:09.958Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020423",
-      "strEvent": "Philadelphia Flyers vs New York Islanders",
-      "strHomeTeam": "Philadelphia Flyers",
-      "strAwayTeam": "New York Islanders",
-      "dateEvent": "2026-11-28",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-11-29T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Xfinity Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN2, NBCSP",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020423",
-      "idHomeTeam": "134843",
-      "idAwayTeam": "134841"
-    },
     {
       "idEvent": "nhl-2026020438",
       "strEvent": "New York Islanders vs Florida Panthers",

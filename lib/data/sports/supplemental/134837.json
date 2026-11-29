@@ -1,26 +1,8 @@
 {
   "teamId": "134837",
   "teamName": "Toronto Maple Leafs",
-  "updatedAt": "2026-11-27T21:27:01.813Z",
+  "updatedAt": "2026-11-29T07:41:09.958Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020420",
-      "strEvent": "Pittsburgh Penguins vs Toronto Maple Leafs",
-      "strHomeTeam": "Pittsburgh Penguins",
-      "strAwayTeam": "Toronto Maple Leafs",
-      "dateEvent": "2026-11-28",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-11-29T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "PPG Paints Arena",
-      "strStatus": "NS",
-      "strTVStation": "SN, SN-PIT",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020420",
-      "idHomeTeam": "134844",
-      "idAwayTeam": "134837"
-    },
     {
       "idEvent": "nhl-2026020433",
       "strEvent": "Toronto Maple Leafs vs Philadelphia Flyers",
