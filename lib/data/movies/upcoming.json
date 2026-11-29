@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:57:02.372Z",
+  "generatedAt": "2026-11-29T13:59:06.739Z",
   "movies": [
     {
       "id": "tt32104007",
@@ -8269,6 +8269,36 @@
       "label": "Jan 08, 2027"
     },
     {
+      "id": "tt22379462",
+      "title": "Billy Knight",
+      "image": "https://m.media-amazon.com/images/M/MV5BNmVhMGFjMGItNDU4YS00NTc5LWI0MDUtZGM5MGFmMDA1MjhjXkEyXkFqcGc@._V1_.jpg",
+      "releaseDate": "Fri, 08 Jan 2027 00:00:00 GMT",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "people": [
+        {
+          "id": "nm0000199",
+          "name": "Al Pacino"
+        },
+        {
+          "id": "nm6390427",
+          "name": "Charlie Heaton"
+        },
+        {
+          "id": "nm1494168",
+          "name": "Angela Sarafyan"
+        },
+        {
+          "id": "nm9537602",
+          "name": "Diana Silvers"
+        }
+      ],
+      "label": "Jan 08, 2027"
+    },
+    {
       "id": "tt35935357",
       "title": "The Beekeeper 2",
       "image": "https://m.media-amazon.com/images/M/MV5BYzA2OTBkNjAtODFiYS00NzM5LTg4NTctMjU1NTk0ODU2ZTZiXkEyXkFqcGc@._V1_.jpg",
@@ -11382,7 +11412,7 @@
     {
       "id": "tt39104938",
       "title": "Paranormal Activity 8",
-      "releaseDate": "Wed, 27 Oct 2027 00:00:00 GMT",
+      "releaseDate": "Fri, 22 Oct 2027 00:00:00 GMT",
       "genres": [
         "Horror"
       ],
@@ -11404,7 +11434,7 @@
           "name": "Drew Nelson"
         }
       ],
-      "label": "Oct 27, 2027"
+      "label": "Oct 22, 2027"
     },
     {
       "id": "tt11998406",
@@ -11418,6 +11448,10 @@
       ],
       "people": [
         {
+          "id": "nm1965552",
+          "name": "Nicola Coughlan"
+        },
+        {
           "id": "nm0000701",
           "name": "Kate Winslet"
         },
@@ -11428,10 +11462,6 @@
         {
           "id": "nm0000307",
           "name": "Helena Bonham Carter"
-        },
-        {
-          "id": "nm1965552",
-          "name": "Nicola Coughlan"
         }
       ],
       "label": "Nov 05, 2027"
