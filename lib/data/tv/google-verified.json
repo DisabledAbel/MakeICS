@@ -1,6 +1,6 @@
 {
   "The Rainmaker-2-9": {
-    "airdate": "2026-12-11",
+    "airdate": "2026-12-18",
     "name": "Episode #2.9",
     "verifiedAt": "2026-10-10T17:44:22.231Z"
   },
@@ -30,7 +30,7 @@
     "verifiedAt": "2026-10-26T19:04:07.790Z"
   },
   "Sheriff Country-2-9": {
-    "airdate": "2027-01-08",
+    "airdate": "2026-12-04",
     "name": "Episode #2.9",
     "verifiedAt": "2026-10-27T18:36:54.255Z"
   },
@@ -40,62 +40,57 @@
     "verifiedAt": "2026-11-03T19:59:45.619Z"
   },
   "Studio C-23-7": {
-    "airdate": "2026-12-03",
+    "airdate": "2026-11-30",
     "name": "It's Christmas, Laugh A Little",
     "verifiedAt": "2026-11-10T20:20:06.283Z"
   },
   "Untold Stories of the E.R.-16-8": {
-    "airdate": "2026-12-09",
+    "airdate": "2026-12-02",
     "name": "Episode #16.8",
     "verifiedAt": "2026-11-19T21:14:28.290Z"
   },
   "Untold Stories of the E.R.-16-9": {
-    "airdate": "2026-12-16",
+    "airdate": "2026-12-09",
     "name": "Episode #16.9",
     "verifiedAt": "2026-11-19T21:14:30.755Z"
   },
   "Untold Stories of the E.R.-16-10": {
-    "airdate": "2026-12-23",
+    "airdate": "2026-12-16",
     "name": "Episode #16.10",
     "verifiedAt": "2026-11-19T21:14:33.186Z"
   },
   "Boston Blue-2-7": {
-    "airdate": "2026-12-11",
+    "airdate": "2026-11-20",
     "name": "Crisis",
     "verifiedAt": "2026-11-24T00:38:40.923Z"
   },
-  "48 Hours-39-7": {
-    "airdate": "2026-11-28",
-    "name": "Tracker Dakota Black",
-    "verifiedAt": "2026-11-27T21:52:39.152Z"
-  },
   "48 Hours-39-9": {
-    "airdate": "2026-12-05",
+    "airdate": "2025-12-06",
     "name": "Help Find Molly Bish's Killer",
     "verifiedAt": "2026-11-27T21:52:44.063Z"
   },
   "Untold Stories of the E.R.-16-7": {
-    "airdate": "2026-12-02",
+    "airdate": "2026-11-25",
     "name": "Episode #16.7",
     "verifiedAt": "2026-11-27T21:52:50.200Z"
   },
   "WWE Friday Night SmackDown-27-50": {
-    "airdate": "2026-12-11",
+    "airdate": "2025-12-12",
     "name": "Terror of Terror Twins",
     "verifiedAt": "2026-11-28T20:46:38.961Z"
   },
   "Name That Tune-6-14": {
-    "airdate": "2026-12-07",
+    "airdate": "2026-09-14",
     "name": "Teachers, Tech & Tunes",
     "verifiedAt": "2026-11-28T20:48:13.248Z"
   },
   "The Voice-30-17": {
-    "airdate": "2026-12-14",
+    "airdate": "2026-09-17",
     "name": "The Voice 30th Season Celebration",
     "verifiedAt": "2026-11-28T20:48:19.980Z"
   },
   "Hell's Kitchen-25-10": {
-    "airdate": "2026-12-03",
+    "airdate": "2026-11-26",
     "name": "Episode #25.10",
     "verifiedAt": "2026-11-28T20:48:31.274Z"
   },
@@ -115,8 +110,53 @@
     "verifiedAt": "2026-11-28T20:49:17.854Z"
   },
   "The Terrors of Jordan Mendoza-1-13": {
-    "airdate": "2026-12-06",
+    "airdate": "2026-09-13",
     "name": "Had This Crazy Dream",
     "verifiedAt": "2026-11-28T20:49:52.218Z"
+  },
+  "WWE Friday Night SmackDown-27-49": {
+    "airdate": "2026-12-04",
+    "name": "Survivor Series 2025 Fallout",
+    "verifiedAt": "2026-11-29T21:10:25.814Z"
+  },
+  "WWE Friday Night SmackDown-28-1": {
+    "airdate": "2026-01-02",
+    "name": "Happy New Year 2026",
+    "verifiedAt": "2026-11-29T21:10:30.815Z"
+  },
+  "WWE Friday Night SmackDown-28-2": {
+    "airdate": "2026-01-09",
+    "name": "Three Stages of Hell in Berlin",
+    "verifiedAt": "2026-11-29T21:10:33.323Z"
+  },
+  "WWE Friday Night SmackDown-28-3": {
+    "airdate": "2026-01-16",
+    "name": "London Calling",
+    "verifiedAt": "2026-11-29T21:10:35.781Z"
+  },
+  "WWE Friday Night SmackDown-28-5": {
+    "airdate": "2026-01-30",
+    "name": "Rumble Eve Chaos",
+    "verifiedAt": "2026-11-29T21:10:41.081Z"
+  },
+  "WWE Friday Night SmackDown-28-6": {
+    "airdate": "2026-02-06",
+    "name": "Royal Rumble 2026 Fallout",
+    "verifiedAt": "2026-11-29T21:10:43.542Z"
+  },
+  "WWE Friday Night SmackDown-28-7": {
+    "airdate": "2026-02-13",
+    "name": "Chamber Bound",
+    "verifiedAt": "2026-11-29T21:10:46.231Z"
+  },
+  "WWE Friday Night SmackDown-28-8": {
+    "airdate": "2026-02-20",
+    "name": "Chamber Doors Crack Open",
+    "verifiedAt": "2026-11-29T21:10:48.930Z"
+  },
+  "Mickey Mouse Clubhouse+-2-12": {
+    "airdate": "2027-04-12",
+    "name": "The Moaning Cat Show",
+    "verifiedAt": "2026-11-29T21:11:02.107Z"
   }
 }
