@@ -1,25 +1,8 @@
 {
   "teamId": "134887",
   "teamName": "Oklahoma City Thunder",
-  "updatedAt": "2026-11-28T23:23:23.030Z",
+  "updatedAt": "2026-11-29T05:44:52.632Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910049",
-      "strEvent": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "strHomeTeam": "Milwaukee Bucks",
-      "strAwayTeam": "Oklahoma City Thunder",
-      "dateEvent": "2026-11-28",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-11-29T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Fiserv Forum",
-      "strStatus": "NS",
-      "strTVStation": "MyMi",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
-      "source": "scraped",
-      "idHomeTeam": "134874",
-      "idAwayTeam": "134887"
-    },
     {
       "idEvent": "scraped-espn-401910063",
       "strEvent": "Brooklyn Nets vs Oklahoma City Thunder",

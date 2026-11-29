@@ -1,25 +1,8 @@
 {
   "teamId": "134863",
   "teamName": "Philadelphia 76ers",
-  "updatedAt": "2026-11-28T15:05:27.490Z",
+  "updatedAt": "2026-11-29T05:44:52.632Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910050",
-      "strEvent": "Houston Rockets vs Philadelphia 76ers",
-      "strHomeTeam": "Houston Rockets",
-      "strAwayTeam": "Philadelphia 76ers",
-      "dateEvent": "2026-11-28",
-      "strTime": "01:30:00",
-      "strTimestamp": "2026-11-29T01:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Toyota Center (Houston)",
-      "strStatus": "NS",
-      "strTVStation": "NBA TV",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134876",
-      "idAwayTeam": "134863"
-    },
     {
       "idEvent": "scraped-espn-401910069",
       "strEvent": "Philadelphia 76ers vs Memphis Grizzlies",
