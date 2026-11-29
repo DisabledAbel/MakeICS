@@ -1,26 +1,8 @@
 {
   "teamId": "134857",
   "teamName": "Minnesota Wild",
-  "updatedAt": "2026-11-27T21:27:01.813Z",
+  "updatedAt": "2026-11-29T20:41:29.206Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020428",
-      "strEvent": "Chicago Blackhawks vs Minnesota Wild",
-      "strHomeTeam": "Chicago Blackhawks",
-      "strAwayTeam": "Minnesota Wild",
-      "dateEvent": "2026-11-29",
-      "strTime": "19:00:00",
-      "strTimestamp": "2026-11-29T19:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "United Center",
-      "strStatus": "NS",
-      "strTVStation": "CHSN, MINNHL, NHLN, SN, TVAS, Wild+",
-      "updatedAt": "2026-10-19T22:28:16.593Z",
-      "source": "scraped",
-      "sourceEventId": "2026020428",
-      "idHomeTeam": "134854",
-      "idAwayTeam": "134857"
-    },
     {
       "idEvent": "nhl-2026020443",
       "strEvent": "Anaheim Ducks vs Minnesota Wild",
