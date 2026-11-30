@@ -1,24 +1,10 @@
 {
   "teamId": "134924",
   "teamName": "Cleveland Browns",
-  "updatedAt": "2026-11-29T20:34:15.169Z",
+  "updatedAt": "2026-11-30T08:27:15.801Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-abbf3c97-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Cleveland Browns vs Las Vegas Raiders",
-      "strHomeTeam": "Cleveland Browns",
-      "strAwayTeam": "Las Vegas Raiders",
-      "dateEvent": "2026-11-30",
-      "strTime": "01:20:00Z",
-      "strTimestamp": "2026-11-30T01:20:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Huntington Bank Field",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac015cdc-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Cleveland Browns vs Cincinnati Bengals",

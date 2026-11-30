@@ -100907,6 +100907,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-abbf3c97-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abbf3c97-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134924.json",
+      "record": {
+        "idEvent": "sdv-nfl-abbf3c97-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Cleveland Browns vs Las Vegas Raiders",
+        "strHomeTeam": "Cleveland Browns",
+        "strAwayTeam": "Las Vegas Raiders",
+        "dateEvent": "2026-11-30",
+        "strTime": "01:20:00Z",
+        "strTimestamp": "2026-11-30T01:20:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Huntington Bank Field",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-abdfc3c2-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-abdfc3c2-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134926.json",
@@ -101000,6 +101020,66 @@
         "strTimestamp": "2026-11-29T18:00:00Z",
         "strLeague": "NFL",
         "strVenue": "EverBank Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-abdfd959-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abdfd959-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134937.json",
+      "record": {
+        "idEvent": "sdv-nfl-abdfd959-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Arizona Cardinals vs Washington Commanders",
+        "strHomeTeam": "Arizona Cardinals",
+        "strAwayTeam": "Washington Commanders",
+        "dateEvent": "2026-11-29",
+        "strTime": "21:25:00Z",
+        "strTimestamp": "2026-11-29T21:25:00Z",
+        "strLeague": "NFL",
+        "strVenue": "State Farm Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-abdfdd00-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abdfdd00-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134948.json",
+      "record": {
+        "idEvent": "sdv-nfl-abdfdd00-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "San Francisco 49ers vs Seattle Seahawks",
+        "strHomeTeam": "San Francisco 49ers",
+        "strAwayTeam": "Seattle Seahawks",
+        "dateEvent": "2026-11-29",
+        "strTime": "21:25:00Z",
+        "strTimestamp": "2026-11-29T21:25:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Levi's® Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-abdfe0ab-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abdfe0ab-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134920.json",
+      "record": {
+        "idEvent": "sdv-nfl-abdfe0ab-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Los Angeles Chargers vs New England Patriots",
+        "strHomeTeam": "Los Angeles Chargers",
+        "strAwayTeam": "New England Patriots",
+        "dateEvent": "2026-11-29",
+        "strTime": "21:05:00Z",
+        "strTimestamp": "2026-11-29T21:05:00Z",
+        "strLeague": "NFL",
+        "strVenue": "SoFi Stadium",
         "strTVStation": null,
         "strStatus": "NS",
         "source": "sportsdataverse"

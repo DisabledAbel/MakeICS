@@ -1,24 +1,10 @@
 {
   "teamId": "134946",
   "teamName": "Arizona Cardinals",
-  "updatedAt": "2026-11-29T20:34:15.195Z",
+  "updatedAt": "2026-11-30T08:27:15.818Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-abdfd959-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Arizona Cardinals vs Washington Commanders",
-      "strHomeTeam": "Arizona Cardinals",
-      "strAwayTeam": "Washington Commanders",
-      "dateEvent": "2026-11-29",
-      "strTime": "21:25:00Z",
-      "strTimestamp": "2026-11-29T21:25:00Z",
-      "strLeague": "NFL",
-      "strVenue": "State Farm Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac016c40-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Arizona Cardinals vs Philadelphia Eagles",
