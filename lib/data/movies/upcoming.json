@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:59:06.739Z",
+  "generatedAt": "2026-11-30T16:38:32.763Z",
   "movies": [
     {
       "id": "tt32104007",
@@ -7242,12 +7242,12 @@
       ],
       "people": [
         {
-          "id": "nm0068338",
-          "name": "Kristen Bell"
-        },
-        {
           "id": "nm1092086",
           "name": "David Harbour"
+        },
+        {
+          "id": "nm0068338",
+          "name": "Kristen Bell"
         },
         {
           "id": "nm0364813",
@@ -7739,8 +7739,8 @@
           "name": "Jason Sudeikis"
         },
         {
-          "id": "nm3931538",
-          "name": "Sam Richardson"
+          "id": "nm3218751",
+          "name": "Nikki Glaser"
         }
       ],
       "label": "Dec 23, 2026"
@@ -7906,20 +7906,20 @@
       ],
       "people": [
         {
-          "id": "nm0425005",
-          "name": "Dwayne Johnson"
-        },
-        {
           "id": "nm2394794",
           "name": "Karen Gillan"
         },
         {
-          "id": "nm0000362",
-          "name": "Danny DeVito"
+          "id": "nm0425005",
+          "name": "Dwayne Johnson"
         },
         {
           "id": "nm0085312",
           "name": "Jack Black"
+        },
+        {
+          "id": "nm0000362",
+          "name": "Danny DeVito"
         }
       ],
       "label": "Dec 25, 2026"
@@ -8352,8 +8352,8 @@
           "name": "Mia Wasikowska"
         },
         {
-          "id": "nm0524240",
-          "name": "Matt Lucas"
+          "id": "nm0746896",
+          "name": "Richard Roxburgh"
         }
       ],
       "label": "Jan 15, 2027"
@@ -8729,12 +8729,12 @@
           "name": "Hassie Harrison"
         },
         {
-          "id": "nm0524197",
-          "name": "Josh Lucas"
+          "id": "nm0101527",
+          "name": "Branton Box"
         },
         {
-          "id": "nm0625789",
-          "name": "Tim Blake Nelson"
+          "id": "nm0241049",
+          "name": "Josh Duhamel"
         }
       ],
       "label": "Jan 29, 2027"
@@ -9587,7 +9587,12 @@
       "genres": [
         "Drama"
       ],
-      "people": [],
+      "people": [
+        {
+          "id": "nm0891514",
+          "name": "Alex Veadov"
+        }
+      ],
       "label": "Mar 12, 2027"
     },
     {
@@ -9726,12 +9731,12 @@
           "name": "Johnny Depp"
         },
         {
-          "id": "nm3218692",
-          "name": "Madelyn Cline"
-        },
-        {
           "id": "nm0004851",
           "name": "Penélope Cruz"
+        },
+        {
+          "id": "nm3218692",
+          "name": "Madelyn Cline"
         },
         {
           "id": "nm4130813",
@@ -9866,6 +9871,36 @@
       "label": "Apr 02, 2027"
     },
     {
+      "id": "tt33143093",
+      "title": "Bluefly",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGZkZjA4YTktYjZlYi00MzcyLTgwZTQtMDVhNjE0MzFlYmI5XkEyXkFqcGc@._V1_.jpg",
+      "releaseDate": "Wed, 07 Apr 2027 00:00:00 GMT",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "people": [
+        {
+          "id": "nm0000128",
+          "name": "Russell Crowe"
+        },
+        {
+          "id": "nm1231899",
+          "name": "Priyanka Chopra Jonas"
+        },
+        {
+          "id": "nm0004821",
+          "name": "Michael Chiklis"
+        },
+        {
+          "id": "nm0534205",
+          "name": "Daniel MacPherson"
+        }
+      ],
+      "label": "Apr 07, 2027"
+    },
+    {
       "id": "tt34900169",
       "title": "Panic Carefully",
       "releaseDate": "Fri, 09 Apr 2027 00:00:00 GMT",
@@ -9915,6 +9950,25 @@
         {
           "id": "nm15016424",
           "name": "Chester Collins"
+        }
+      ],
+      "label": "Apr 09, 2027"
+    },
+    {
+      "id": "tt52395232",
+      "title": "The Trip to the Northern Lights",
+      "releaseDate": "Fri, 09 Apr 2027 00:00:00 GMT",
+      "genres": [
+        "Comedy"
+      ],
+      "people": [
+        {
+          "id": "nm0117339",
+          "name": "Rob Brydon"
+        },
+        {
+          "id": "nm0176869",
+          "name": "Steve Coogan"
         }
       ],
       "label": "Apr 09, 2027"
@@ -10060,8 +10114,8 @@
           "name": "Keke Palmer"
         },
         {
-          "id": "nm0001879",
-          "name": "Daphne Zuniga"
+          "id": "nm0000316",
+          "name": "Mel Brooks"
         }
       ],
       "label": "Apr 23, 2027"
@@ -10559,12 +10613,12 @@
       ],
       "people": [
         {
-          "id": "nm4834815",
-          "name": "Monica Barbaro"
-        },
-        {
           "id": "nm3053338",
           "name": "Margot Robbie"
+        },
+        {
+          "id": "nm4834815",
+          "name": "Monica Barbaro"
         },
         {
           "id": "nm0177896",
@@ -10655,6 +10709,35 @@
       "label": "Jun 30, 2027"
     },
     {
+      "id": "tt38353588",
+      "title": "The Summer I Turned Pretty Movie",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWQwZDc3OTktM2YwMi00MjJkLWJiYTQtYmQ0NjA4OWM1ZjVhXkEyXkFqcGc@._V1_.jpg",
+      "releaseDate": "Wed, 30 Jun 2027 00:00:00 GMT",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "people": [
+        {
+          "id": "nm10447374",
+          "name": "Christopher Briney"
+        },
+        {
+          "id": "nm12528485",
+          "name": "Lola Tung"
+        },
+        {
+          "id": "nm3918709",
+          "name": "Gavin Casalegno"
+        },
+        {
+          "id": "nm0272399",
+          "name": "Colin Ferguson"
+        }
+      ],
+      "label": "Jun 30, 2027"
+    },
+    {
       "id": "tt31968478",
       "title": "The Splendid Thing",
       "releaseDate": "Sun, 04 Jul 2027 00:00:00 GMT",
@@ -10694,20 +10777,20 @@
       ],
       "people": [
         {
-          "id": "nm0396558",
-          "name": "Nicholas Hoult"
-        },
-        {
           "id": "nm1711114",
           "name": "Skyler Gisondo"
         },
         {
-          "id": "nm5245722",
-          "name": "Adria Arjona"
+          "id": "nm4825178",
+          "name": "David Corenswet"
         },
         {
-          "id": "nm0277213",
-          "name": "Nathan Fillion"
+          "id": "nm0396558",
+          "name": "Nicholas Hoult"
+        },
+        {
+          "id": "nm5245722",
+          "name": "Adria Arjona"
         }
       ],
       "label": "Jul 09, 2027"
@@ -10746,16 +10829,16 @@
       ],
       "people": [
         {
-          "id": "nm1110435",
-          "name": "Ray Panthaki"
-        },
-        {
           "id": "nm6185683",
           "name": "Emily Rudd"
         },
         {
           "id": "nm2063276",
           "name": "Flula Borg"
+        },
+        {
+          "id": "nm1110435",
+          "name": "Ray Panthaki"
         },
         {
           "id": "nm0104114",
@@ -10973,16 +11056,16 @@
           "name": "Keanu Reeves"
         },
         {
-          "id": "nm6721226",
-          "name": "Nicholas Duvernay"
-        },
-        {
           "id": "nm0905357",
           "name": "Steven Waddington"
         },
         {
-          "id": "nm8424510",
-          "name": "Callie Cooke"
+          "id": "nm6721226",
+          "name": "Nicholas Duvernay"
+        },
+        {
+          "id": "nm1292973",
+          "name": "Stefan Kapicic"
         }
       ],
       "label": "Aug 13, 2027"
@@ -11014,8 +11097,8 @@
           "name": "Natalie Alyn Lind"
         },
         {
-          "id": "nm7744585",
-          "name": "Schuyler White"
+          "id": "nm7619737",
+          "name": "John Owen Lowe"
         },
         {
           "id": "nm5486990",
@@ -11065,20 +11148,20 @@
       ],
       "people": [
         {
-          "id": "nm9296746",
-          "name": "Mason Thames"
-        },
-        {
           "id": "nm8855592",
           "name": "Ella Bright"
         },
         {
-          "id": "nm8482772",
-          "name": "Lexi Minetree"
+          "id": "nm9296746",
+          "name": "Mason Thames"
         },
         {
           "id": "nm13864435",
           "name": "Josh Macqueen"
+        },
+        {
+          "id": "nm8482772",
+          "name": "Lexi Minetree"
         }
       ],
       "label": "Aug 20, 2027"
@@ -11399,12 +11482,12 @@
           "name": "Rachel Weisz"
         },
         {
-          "id": "nm5076257",
-          "name": "Michael Johnston"
+          "id": "nm0004912",
+          "name": "Oded Fehr"
         },
         {
-          "id": "nm0903677",
-          "name": "Arnold Vosloo"
+          "id": "nm5076257",
+          "name": "Michael Johnston"
         }
       ],
       "label": "Oct 15, 2027"
@@ -11590,8 +11673,8 @@
           "name": "Octavia Spencer"
         },
         {
-          "id": "nm0946382",
-          "name": "Cedric Yarbrough"
+          "id": "nm7210025",
+          "name": "Maria Bakalova"
         }
       ],
       "label": "Nov 12, 2027"
@@ -11606,6 +11689,10 @@
       ],
       "people": [
         {
+          "id": "nm0000551",
+          "name": "Dermot Mulroney"
+        },
+        {
           "id": "nm1046097",
           "name": "Rachel McAdams"
         },
@@ -11614,12 +11701,8 @@
           "name": "Claire Danes"
         },
         {
-          "id": "nm0000551",
-          "name": "Dermot Mulroney"
-        },
-        {
-          "id": "nm0005443",
-          "name": "Jean Smart"
+          "id": "nm0005561",
+          "name": "Luke Wilson"
         }
       ],
       "label": "Nov 19, 2027"
