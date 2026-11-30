@@ -1,26 +1,8 @@
 {
   "teamId": "134850",
   "teamName": "Vancouver Canucks",
-  "updatedAt": "2026-11-27T21:27:01.813Z",
+  "updatedAt": "2026-11-30T08:41:04.700Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020429",
-      "strEvent": "Boston Bruins vs Vancouver Canucks",
-      "strHomeTeam": "Boston Bruins",
-      "strAwayTeam": "Vancouver Canucks",
-      "dateEvent": "2026-11-29",
-      "strTime": "22:00:00",
-      "strTimestamp": "2026-11-29T22:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "TD Garden",
-      "strStatus": "NS",
-      "strTVStation": "NESN, SN, TVAS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020429",
-      "idHomeTeam": "134830",
-      "idAwayTeam": "134850"
-    },
     {
       "idEvent": "nhl-2026020439",
       "strEvent": "Washington Capitals vs Vancouver Canucks",

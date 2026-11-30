@@ -15419,6 +15419,30 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:nhl-2026020429",
+      "uid": "sportsdb-nhl-2026020429@makeics.local",
+      "source": "lib/data/sports/supplemental/134830.json",
+      "record": {
+        "idEvent": "nhl-2026020429",
+        "strEvent": "Boston Bruins vs Vancouver Canucks",
+        "strHomeTeam": "Boston Bruins",
+        "strAwayTeam": "Vancouver Canucks",
+        "dateEvent": "2026-11-29",
+        "strTime": "22:00:00",
+        "strTimestamp": "2026-11-29T22:00:00Z",
+        "strLeague": "NHL",
+        "strVenue": "TD Garden",
+        "strStatus": "NS",
+        "strTVStation": "NESN, SN, TVAS",
+        "updatedAt": "2026-10-01T23:56:52.194Z",
+        "source": "scraped",
+        "sourceEventId": "2026020429",
+        "idHomeTeam": "134830",
+        "idAwayTeam": "134850"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-2026-04-30t02-00z-seattle-storm-vs-portland-fire",
       "uid": "sportsdb-scraped-2026-04-30t02-00z-seattle-storm-vs-portland-fire@makeics.local",
       "source": "lib/data/sports/supplemental/152565.json",
