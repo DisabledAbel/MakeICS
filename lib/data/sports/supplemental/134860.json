@@ -1,25 +1,8 @@
 {
   "teamId": "134860",
   "teamName": "Boston Celtics",
-  "updatedAt": "2026-11-29T23:42:55.776Z",
+  "updatedAt": "2026-12-01T01:08:47.682Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910065",
-      "strEvent": "Dallas Mavericks vs Boston Celtics",
-      "strHomeTeam": "Dallas Mavericks",
-      "strAwayTeam": "Boston Celtics",
-      "dateEvent": "2026-11-30",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-01T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "American Airlines Center",
-      "strStatus": "NS",
-      "strTVStation": "KFAA-TV",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
-      "source": "scraped",
-      "idHomeTeam": "134875",
-      "idAwayTeam": "134860"
-    },
     {
       "idEvent": "scraped-espn-401910078",
       "strEvent": "Boston Celtics vs Charlotte Hornets",

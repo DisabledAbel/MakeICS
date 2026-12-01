@@ -1,25 +1,8 @@
 {
   "teamId": "134885",
   "teamName": "Denver Nuggets",
-  "updatedAt": "2026-11-29T23:42:55.776Z",
+  "updatedAt": "2026-12-01T01:08:47.682Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910062",
-      "strEvent": "Detroit Pistons vs Denver Nuggets",
-      "strHomeTeam": "Detroit Pistons",
-      "strAwayTeam": "Denver Nuggets",
-      "dateEvent": "2026-11-30",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-01T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Little Caesars Arena",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134872",
-      "idAwayTeam": "134885"
-    },
     {
       "idEvent": "scraped-espn-401910077",
       "strEvent": "Philadelphia 76ers vs Denver Nuggets",
