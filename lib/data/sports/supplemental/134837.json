@@ -1,26 +1,8 @@
 {
   "teamId": "134837",
   "teamName": "Toronto Maple Leafs",
-  "updatedAt": "2026-11-29T07:41:09.958Z",
+  "updatedAt": "2026-12-01T02:33:47.575Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020433",
-      "strEvent": "Toronto Maple Leafs vs Philadelphia Flyers",
-      "strHomeTeam": "Toronto Maple Leafs",
-      "strAwayTeam": "Philadelphia Flyers",
-      "dateEvent": "2026-11-30",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-01T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Scotiabank Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBCSP, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020433",
-      "idHomeTeam": "134837",
-      "idAwayTeam": "134843"
-    },
     {
       "idEvent": "nhl-2026020448",
       "strEvent": "Toronto Maple Leafs vs Florida Panthers",

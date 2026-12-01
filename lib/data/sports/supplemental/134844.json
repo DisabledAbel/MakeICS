@@ -1,26 +1,8 @@
 {
   "teamId": "134844",
   "teamName": "Pittsburgh Penguins",
-  "updatedAt": "2026-11-29T07:41:09.958Z",
+  "updatedAt": "2026-12-01T02:33:47.575Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020432",
-      "strEvent": "Pittsburgh Penguins vs Columbus Blue Jackets",
-      "strHomeTeam": "Pittsburgh Penguins",
-      "strAwayTeam": "Columbus Blue Jackets",
-      "dateEvent": "2026-11-30",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-01T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "PPG Paints Arena",
-      "strStatus": "NS",
-      "strTVStation": "CBJHN, CBJNHL, SN-PIT, TVAS, WWHO",
-      "updatedAt": "2026-11-05T20:04:56.166Z",
-      "source": "scraped",
-      "sourceEventId": "2026020432",
-      "idHomeTeam": "134844",
-      "idAwayTeam": "134839"
-    },
     {
       "idEvent": "nhl-2026020446",
       "strEvent": "St. Louis Blues vs Pittsburgh Penguins",

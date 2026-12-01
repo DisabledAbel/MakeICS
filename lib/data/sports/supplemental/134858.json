@@ -1,26 +1,8 @@
 {
   "teamId": "134858",
   "teamName": "Nashville Predators",
-  "updatedAt": "2026-11-29T07:41:09.958Z",
+  "updatedAt": "2026-12-01T02:33:47.575Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020430",
-      "strEvent": "Nashville Predators vs Ottawa Senators",
-      "strHomeTeam": "Nashville Predators",
-      "strAwayTeam": "Ottawa Senators",
-      "dateEvent": "2026-11-30",
-      "strTime": "18:00:00",
-      "strTimestamp": "2026-11-30T18:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Bridgestone Arena",
-      "strStatus": "NS",
-      "strTVStation": "NHLN, RDS, SCRIPPS, TSN5",
-      "updatedAt": "2026-10-19T22:28:16.593Z",
-      "source": "scraped",
-      "sourceEventId": "2026020430",
-      "idHomeTeam": "134858",
-      "idAwayTeam": "134835"
-    },
     {
       "idEvent": "nhl-2026020454",
       "strEvent": "Nashville Predators vs Chicago Blackhawks",

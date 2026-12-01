@@ -1,26 +1,8 @@
 {
   "teamId": "134834",
   "teamName": "Montreal Canadiens",
-  "updatedAt": "2026-11-29T07:41:09.958Z",
+  "updatedAt": "2026-12-01T02:33:47.575Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020435",
-      "strEvent": "Utah Mammoth vs Montreal Canadiens",
-      "strHomeTeam": "Utah Mammoth",
-      "strAwayTeam": "Montreal Canadiens",
-      "dateEvent": "2026-11-30",
-      "strTime": "02:30:00",
-      "strTimestamp": "2026-12-01T02:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Delta Center",
-      "strStatus": "NS",
-      "strTVStation": "Mammoth+, RDS, TSN2, Utah16",
-      "updatedAt": "2026-10-12T15:42:26.679Z",
-      "source": "scraped",
-      "sourceEventId": "2026020435",
-      "idHomeTeam": "148494",
-      "idAwayTeam": "134834"
-    },
     {
       "idEvent": "nhl-2026020445",
       "strEvent": "Montreal Canadiens vs Tampa Bay Lightning",

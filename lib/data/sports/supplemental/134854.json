@@ -1,26 +1,8 @@
 {
   "teamId": "134854",
   "teamName": "Chicago Blackhawks",
-  "updatedAt": "2026-11-29T20:41:29.206Z",
+  "updatedAt": "2026-12-01T02:33:47.575Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020434",
-      "strEvent": "Winnipeg Jets vs Chicago Blackhawks",
-      "strHomeTeam": "Winnipeg Jets",
-      "strAwayTeam": "Chicago Blackhawks",
-      "dateEvent": "2026-11-30",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-01T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Canada Life Centre",
-      "strStatus": "NS",
-      "strTVStation": "CHSN, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020434",
-      "idHomeTeam": "134851",
-      "idAwayTeam": "134854"
-    },
     {
       "idEvent": "nhl-2026020454",
       "strEvent": "Nashville Predators vs Chicago Blackhawks",
