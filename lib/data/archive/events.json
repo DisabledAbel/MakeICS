@@ -101249,6 +101249,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-abdfe629-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abdfe629-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134945.json",
+      "record": {
+        "idEvent": "sdv-nfl-abdfe629-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Tampa Bay Buccaneers vs Carolina Panthers",
+        "strHomeTeam": "Tampa Bay Buccaneers",
+        "strAwayTeam": "Carolina Panthers",
+        "dateEvent": "2026-12-01",
+        "strTime": "01:15:00Z",
+        "strTimestamp": "2026-12-01T01:15:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Raymond James Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac015cdc-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac015cdc-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134923.json",
