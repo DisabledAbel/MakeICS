@@ -1,26 +1,8 @@
 {
   "teamId": "134841",
   "teamName": "New York Islanders",
-  "updatedAt": "2026-11-29T07:41:09.958Z",
+  "updatedAt": "2026-12-02T03:00:36.995Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020438",
-      "strEvent": "New York Islanders vs Florida Panthers",
-      "strHomeTeam": "New York Islanders",
-      "strAwayTeam": "Florida Panthers",
-      "dateEvent": "2026-12-01",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-02T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "UBS Arena",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN, SCRIPPS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020438",
-      "idHomeTeam": "134841",
-      "idAwayTeam": "134833"
-    },
     {
       "idEvent": "nhl-2026020452",
       "strEvent": "Philadelphia Flyers vs New York Islanders",

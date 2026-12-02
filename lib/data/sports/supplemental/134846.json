@@ -1,26 +1,8 @@
 {
   "teamId": "134846",
   "teamName": "Anaheim Ducks",
-  "updatedAt": "2026-11-29T07:41:09.958Z",
+  "updatedAt": "2026-12-02T03:00:36.995Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020443",
-      "strEvent": "Anaheim Ducks vs Minnesota Wild",
-      "strHomeTeam": "Anaheim Ducks",
-      "strAwayTeam": "Minnesota Wild",
-      "dateEvent": "2026-12-01",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-02T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Honda Center",
-      "strStatus": "NS",
-      "strTVStation": "MINNHL, Prime Video, TVAS, Wild+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020443",
-      "idHomeTeam": "134846",
-      "idAwayTeam": "134857"
-    },
     {
       "idEvent": "nhl-2026020463",
       "strEvent": "Anaheim Ducks vs Seattle Kraken",

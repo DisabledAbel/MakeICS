@@ -1,26 +1,8 @@
 {
   "teamId": "134830",
   "teamName": "Boston Bruins",
-  "updatedAt": "2026-11-30T08:41:04.700Z",
+  "updatedAt": "2026-12-02T03:00:36.995Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020440",
-      "strEvent": "Boston Bruins vs Colorado Avalanche",
-      "strHomeTeam": "Boston Bruins",
-      "strAwayTeam": "Colorado Avalanche",
-      "dateEvent": "2026-12-01",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-02T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "TD Garden",
-      "strStatus": "NS",
-      "strTVStation": "HBO MAX, NESN, TNT, TVAS, truTV",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020440",
-      "idHomeTeam": "134830",
-      "idAwayTeam": "134855"
-    },
     {
       "idEvent": "nhl-2026020464",
       "strEvent": "Boston Bruins vs Detroit Red Wings",

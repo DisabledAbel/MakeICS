@@ -1,26 +1,8 @@
 {
   "teamId": "134840",
   "teamName": "New Jersey Devils",
-  "updatedAt": "2026-11-29T07:41:09.958Z",
+  "updatedAt": "2026-12-02T03:00:36.995Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020437",
-      "strEvent": "New Jersey Devils vs San Jose Sharks",
-      "strHomeTeam": "New Jersey Devils",
-      "strAwayTeam": "San Jose Sharks",
-      "dateEvent": "2026-12-01",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-02T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Prudential Center",
-      "strStatus": "NS",
-      "strTVStation": "Disney+, ESPN+, HULU, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020437",
-      "idHomeTeam": "134840",
-      "idAwayTeam": "134853"
-    },
     {
       "idEvent": "nhl-2026020449",
       "strEvent": "Ottawa Senators vs New Jersey Devils",

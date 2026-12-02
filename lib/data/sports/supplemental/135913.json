@@ -1,26 +1,8 @@
 {
   "teamId": "135913",
   "teamName": "Vegas Golden Knights",
-  "updatedAt": "2026-11-29T07:41:09.958Z",
+  "updatedAt": "2026-12-02T03:00:36.995Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020444",
-      "strEvent": "Los Angeles Kings vs Vegas Golden Knights",
-      "strHomeTeam": "Los Angeles Kings",
-      "strAwayTeam": "Vegas Golden Knights",
-      "dateEvent": "2026-12-01",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-02T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Crypto.com Arena",
-      "strStatus": "NS",
-      "strTVStation": "ABTV , SCRIPPS, SN, TVAS2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020444",
-      "idHomeTeam": "134852",
-      "idAwayTeam": "135913"
-    },
     {
       "idEvent": "nhl-2026020458",
       "strEvent": "Vegas Golden Knights vs Utah Mammoth",

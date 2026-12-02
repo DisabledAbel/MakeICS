@@ -1,26 +1,8 @@
 {
   "teamId": "134848",
   "teamName": "Calgary Flames",
-  "updatedAt": "2026-11-29T07:41:09.958Z",
+  "updatedAt": "2026-12-02T03:00:36.995Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020436",
-      "strEvent": "Detroit Red Wings vs Calgary Flames",
-      "strHomeTeam": "Detroit Red Wings",
-      "strAwayTeam": "Calgary Flames",
-      "dateEvent": "2026-12-01",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-02T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Little Caesars Arena",
-      "strStatus": "NS",
-      "strTVStation": "DSN, SNW",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020436",
-      "idHomeTeam": "134832",
-      "idAwayTeam": "134848"
-    },
     {
       "idEvent": "nhl-2026020455",
       "strEvent": "Calgary Flames vs Buffalo Sabres",
