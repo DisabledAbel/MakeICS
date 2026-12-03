@@ -1,25 +1,8 @@
 {
   "teamId": "134867",
   "teamName": "Los Angeles Lakers",
-  "updatedAt": "2026-12-01T01:08:47.682Z",
+  "updatedAt": "2026-12-03T06:19:11.192Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910081",
-      "strEvent": "New Orleans Pelicans vs Los Angeles Lakers",
-      "strHomeTeam": "New Orleans Pelicans",
-      "strAwayTeam": "Los Angeles Lakers",
-      "dateEvent": "2026-12-02",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-03T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Smoothie King Center",
-      "strStatus": "NS",
-      "strTVStation": "Spectrum Sports Net",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
-      "source": "scraped",
-      "idHomeTeam": "134878",
-      "idAwayTeam": "134867"
-    },
     {
       "idEvent": "scraped-espn-401937101",
       "strEvent": "Oklahoma City Thunder vs Los Angeles Lakers",

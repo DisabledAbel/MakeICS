@@ -1,25 +1,8 @@
 {
   "teamId": "134862",
   "teamName": "New York Knicks",
-  "updatedAt": "2026-12-02T01:17:42.045Z",
+  "updatedAt": "2026-12-03T06:19:11.192Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910080",
-      "strEvent": "Milwaukee Bucks vs New York Knicks",
-      "strHomeTeam": "Milwaukee Bucks",
-      "strAwayTeam": "New York Knicks",
-      "dateEvent": "2026-12-02",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-03T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Fiserv Forum",
-      "strStatus": "NS",
-      "strTVStation": "MyMi",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
-      "source": "scraped",
-      "idHomeTeam": "134874",
-      "idAwayTeam": "134862"
-    },
     {
       "idEvent": "scraped-espn-401937099",
       "strEvent": "New York Knicks vs Washington Wizards",

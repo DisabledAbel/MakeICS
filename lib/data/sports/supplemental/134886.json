@@ -1,42 +1,8 @@
 {
   "teamId": "134886",
   "teamName": "Minnesota Timberwolves",
-  "updatedAt": "2026-11-30T06:21:40.789Z",
+  "updatedAt": "2026-12-03T06:19:11.192Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910074",
-      "strEvent": "Portland Trail Blazers vs Minnesota Timberwolves",
-      "strHomeTeam": "Portland Trail Blazers",
-      "strAwayTeam": "Minnesota Timberwolves",
-      "dateEvent": "2026-12-01",
-      "strTime": "04:00:00",
-      "strTimestamp": "2026-12-02T04:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Moda Center",
-      "strStatus": "NS",
-      "strTVStation": "NBC",
-      "updatedAt": "2026-11-20T23:41:53.557Z",
-      "source": "scraped",
-      "idHomeTeam": "134888",
-      "idAwayTeam": "134886"
-    },
-    {
-      "idEvent": "scraped-espn-401910084",
-      "strEvent": "Los Angeles Clippers vs Minnesota Timberwolves",
-      "strHomeTeam": "Los Angeles Clippers",
-      "strAwayTeam": "Minnesota Timberwolves",
-      "dateEvent": "2026-12-02",
-      "strTime": "03:30:00",
-      "strTimestamp": "2026-12-03T03:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Intuit Dome",
-      "strStatus": "NS",
-      "strTVStation": "NBA TV",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134866",
-      "idAwayTeam": "134886"
-    },
     {
       "idEvent": "scraped-espn-401937100",
       "strEvent": "Minnesota Timberwolves vs Los Angeles Clippers",

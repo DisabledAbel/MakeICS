@@ -1,25 +1,8 @@
 {
   "teamId": "134889",
   "teamName": "Utah Jazz",
-  "updatedAt": "2026-12-01T01:08:47.682Z",
+  "updatedAt": "2026-12-03T06:19:11.192Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910075",
-      "strEvent": "Golden State Warriors vs Utah Jazz",
-      "strHomeTeam": "Golden State Warriors",
-      "strAwayTeam": "Utah Jazz",
-      "dateEvent": "2026-12-01",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-02T03:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Chase Center",
-      "strStatus": "NS",
-      "strTVStation": "KJZZ-TV",
-      "updatedAt": "2026-11-20T23:41:53.557Z",
-      "source": "scraped",
-      "idHomeTeam": "134865",
-      "idAwayTeam": "134889"
-    },
     {
       "idEvent": "scraped-espn-401910089",
       "strEvent": "Portland Trail Blazers vs Utah Jazz",

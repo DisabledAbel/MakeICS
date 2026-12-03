@@ -1,25 +1,8 @@
 {
   "teamId": "134877",
   "teamName": "Memphis Grizzlies",
-  "updatedAt": "2026-12-02T01:17:42.045Z",
+  "updatedAt": "2026-12-03T06:19:11.192Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910076",
-      "strEvent": "Detroit Pistons vs Memphis Grizzlies",
-      "strHomeTeam": "Detroit Pistons",
-      "strAwayTeam": "Memphis Grizzlies",
-      "dateEvent": "2026-12-02",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-03T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Little Caesars Arena",
-      "strStatus": "NS",
-      "strTVStation": "DAZN MEM",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
-      "source": "scraped",
-      "idHomeTeam": "134872",
-      "idAwayTeam": "134877"
-    },
     {
       "idEvent": "scraped-espn-401909453",
       "strEvent": "Portland Trail Blazers vs Memphis Grizzlies",

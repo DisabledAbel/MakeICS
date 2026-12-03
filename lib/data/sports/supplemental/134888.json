@@ -1,25 +1,8 @@
 {
   "teamId": "134888",
   "teamName": "Portland Trail Blazers",
-  "updatedAt": "2026-11-29T23:42:55.776Z",
+  "updatedAt": "2026-12-03T06:19:11.192Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910074",
-      "strEvent": "Portland Trail Blazers vs Minnesota Timberwolves",
-      "strHomeTeam": "Portland Trail Blazers",
-      "strAwayTeam": "Minnesota Timberwolves",
-      "dateEvent": "2026-12-01",
-      "strTime": "04:00:00",
-      "strTimestamp": "2026-12-02T04:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Moda Center",
-      "strStatus": "NS",
-      "strTVStation": "NBC",
-      "updatedAt": "2026-11-20T23:41:53.557Z",
-      "source": "scraped",
-      "idHomeTeam": "134888",
-      "idAwayTeam": "134886"
-    },
     {
       "idEvent": "scraped-espn-401910089",
       "strEvent": "Portland Trail Blazers vs Utah Jazz",

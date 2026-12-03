@@ -1,25 +1,8 @@
 {
   "teamId": "134863",
   "teamName": "Philadelphia 76ers",
-  "updatedAt": "2026-12-02T01:17:42.045Z",
+  "updatedAt": "2026-12-03T06:19:11.192Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910077",
-      "strEvent": "Philadelphia 76ers vs Denver Nuggets",
-      "strHomeTeam": "Philadelphia 76ers",
-      "strAwayTeam": "Denver Nuggets",
-      "dateEvent": "2026-12-02",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-03T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Xfinity Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBA TV",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134863",
-      "idAwayTeam": "134885"
-    },
     {
       "idEvent": "scraped-espn-401909450",
       "strEvent": "Atlanta Hawks vs Philadelphia 76ers",

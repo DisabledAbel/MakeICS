@@ -1,25 +1,8 @@
 {
   "teamId": "134860",
   "teamName": "Boston Celtics",
-  "updatedAt": "2026-12-01T01:08:47.682Z",
+  "updatedAt": "2026-12-03T06:19:11.192Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910078",
-      "strEvent": "Boston Celtics vs Charlotte Hornets",
-      "strHomeTeam": "Boston Celtics",
-      "strAwayTeam": "Charlotte Hornets",
-      "dateEvent": "2026-12-02",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-03T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "TD Garden",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-22T03:25:05.748Z",
-      "source": "scraped",
-      "idHomeTeam": "134860",
-      "idAwayTeam": "134881"
-    },
     {
       "idEvent": "scraped-espn-401909452",
       "strEvent": "Detroit Pistons vs Boston Celtics",
