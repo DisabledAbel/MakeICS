@@ -1,26 +1,8 @@
 {
   "teamId": "148494",
   "teamName": "Utah Mammoth",
-  "updatedAt": "2026-12-01T02:33:47.575Z",
+  "updatedAt": "2026-12-03T07:47:59.051Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020447",
-      "strEvent": "Utah Mammoth vs Winnipeg Jets",
-      "strHomeTeam": "Utah Mammoth",
-      "strAwayTeam": "Winnipeg Jets",
-      "dateEvent": "2026-12-02",
-      "strTime": "02:30:00",
-      "strTimestamp": "2026-12-03T02:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Delta Center",
-      "strStatus": "NS",
-      "strTVStation": "Mammoth+, TSN3, Utah16",
-      "updatedAt": "2026-10-12T15:42:26.679Z",
-      "source": "scraped",
-      "sourceEventId": "2026020447",
-      "idHomeTeam": "148494",
-      "idAwayTeam": "134851"
-    },
     {
       "idEvent": "nhl-2026020458",
       "strEvent": "Vegas Golden Knights vs Utah Mammoth",

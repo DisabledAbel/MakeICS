@@ -1,26 +1,8 @@
 {
   "teamId": "134859",
   "teamName": "St. Louis Blues",
-  "updatedAt": "2026-11-29T07:41:09.958Z",
+  "updatedAt": "2026-12-03T07:47:59.051Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020446",
-      "strEvent": "St. Louis Blues vs Pittsburgh Penguins",
-      "strHomeTeam": "St. Louis Blues",
-      "strAwayTeam": "Pittsburgh Penguins",
-      "dateEvent": "2026-12-02",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-03T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Enterprise Center",
-      "strStatus": "NS",
-      "strTVStation": "BN+, SN-PIT, STLNHL",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020446",
-      "idHomeTeam": "134859",
-      "idAwayTeam": "134844"
-    },
     {
       "idEvent": "nhl-2026020461",
       "strEvent": "St. Louis Blues vs Chicago Blackhawks",

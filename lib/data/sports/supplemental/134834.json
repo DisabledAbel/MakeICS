@@ -1,26 +1,8 @@
 {
   "teamId": "134834",
   "teamName": "Montreal Canadiens",
-  "updatedAt": "2026-12-01T02:33:47.575Z",
+  "updatedAt": "2026-12-03T07:47:59.051Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020445",
-      "strEvent": "Montreal Canadiens vs Tampa Bay Lightning",
-      "strHomeTeam": "Montreal Canadiens",
-      "strAwayTeam": "Tampa Bay Lightning",
-      "dateEvent": "2026-12-02",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-03T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Centre Bell",
-      "strStatus": "NS",
-      "strTVStation": "HBO MAX, Prime, TNT, truTV",
-      "updatedAt": "2026-11-07T06:12:09.014Z",
-      "source": "scraped",
-      "sourceEventId": "2026020445",
-      "idHomeTeam": "134834",
-      "idAwayTeam": "134836"
-    },
     {
       "idEvent": "nhl-2026020465",
       "strEvent": "Montreal Canadiens vs Florida Panthers",
