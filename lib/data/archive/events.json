@@ -102518,6 +102518,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-abdfe9fb-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-abdfe9fb-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134931.json",
+      "record": {
+        "idEvent": "sdv-nfl-abdfe9fb-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Los Angeles Rams vs Kansas City Chiefs",
+        "strHomeTeam": "Los Angeles Rams",
+        "strAwayTeam": "Kansas City Chiefs",
+        "dateEvent": "2026-12-04",
+        "strTime": "01:15:00Z",
+        "strTimestamp": "2026-12-04T01:15:00Z",
+        "strLeague": "NFL",
+        "strVenue": "SoFi Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac015cdc-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac015cdc-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134923.json",
