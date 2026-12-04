@@ -1,7 +1,7 @@
 {
   "teamId": "140082",
   "teamName": "Seattle Kraken",
-  "updatedAt": "2026-12-04T08:02:08.240Z",
+  "updatedAt": "2026-12-04T20:58:53.527Z",
   "events": [
     {
       "idEvent": "nhl-2026020463",
@@ -392,8 +392,8 @@
       "strLeague": "NHL",
       "strVenue": "Crypto.com Arena",
       "strStatus": "NS",
-      "strTVStation": "Disney+, ESPN+, HULU, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "Disney+, ESPN+, HULU, SN360",
+      "updatedAt": "2026-12-04T20:58:53.527Z",
       "source": "scraped",
       "sourceEventId": "2026020791",
       "idHomeTeam": "134852",

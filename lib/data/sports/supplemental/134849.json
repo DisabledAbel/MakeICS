@@ -1,7 +1,7 @@
 {
   "teamId": "134849",
   "teamName": "Edmonton Oilers",
-  "updatedAt": "2026-12-04T08:02:08.240Z",
+  "updatedAt": "2026-12-04T20:58:53.527Z",
   "events": [
     {
       "idEvent": "nhl-2026020479",
@@ -50,8 +50,8 @@
       "strLeague": "NHL",
       "strVenue": "KeyBank Center",
       "strStatus": "NS",
-      "strTVStation": "MSG-B, SN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "MSG-B, SNW",
+      "updatedAt": "2026-12-04T20:58:53.527Z",
       "source": "scraped",
       "sourceEventId": "2026020499",
       "idHomeTeam": "134831",
