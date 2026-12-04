@@ -1,25 +1,8 @@
 {
   "teamId": "134884",
   "teamName": "Washington Wizards",
-  "updatedAt": "2026-12-01T01:08:47.682Z",
+  "updatedAt": "2026-12-04T07:31:40.325Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910086",
-      "strEvent": "Miami Heat vs Washington Wizards",
-      "strHomeTeam": "Miami Heat",
-      "strAwayTeam": "Washington Wizards",
-      "dateEvent": "2026-12-03",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-04T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Kaseya Center",
-      "strStatus": "NS",
-      "strTVStation": "MNMT",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134882",
-      "idAwayTeam": "134884"
-    },
     {
       "idEvent": "scraped-espn-401937099",
       "strEvent": "New York Knicks vs Washington Wizards",

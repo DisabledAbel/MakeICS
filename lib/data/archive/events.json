@@ -32299,6 +32299,52 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:scraped-espn-401910086",
+      "uid": "sportsdb-scraped-espn-401910086@makeics.local",
+      "source": "lib/data/sports/supplemental/134882.json",
+      "record": {
+        "idEvent": "scraped-espn-401910086",
+        "strEvent": "Miami Heat vs Washington Wizards",
+        "strHomeTeam": "Miami Heat",
+        "strAwayTeam": "Washington Wizards",
+        "dateEvent": "2026-12-03",
+        "strTime": "00:30:00",
+        "strTimestamp": "2026-12-04T00:30:00Z",
+        "strLeague": "NBA",
+        "strVenue": "Kaseya Center",
+        "strStatus": "NS",
+        "strTVStation": "MNMT",
+        "updatedAt": "2026-10-10T06:13:46.235Z",
+        "source": "scraped",
+        "idHomeTeam": "134882",
+        "idAwayTeam": "134884"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:scraped-espn-401910087",
+      "uid": "sportsdb-scraped-espn-401910087@makeics.local",
+      "source": "lib/data/sports/supplemental/134870.json",
+      "record": {
+        "idEvent": "scraped-espn-401910087",
+        "strEvent": "Chicago Bulls vs Cleveland Cavaliers",
+        "strHomeTeam": "Chicago Bulls",
+        "strAwayTeam": "Cleveland Cavaliers",
+        "dateEvent": "2026-12-03",
+        "strTime": "01:00:00",
+        "strTimestamp": "2026-12-04T01:00:00Z",
+        "strLeague": "NBA",
+        "strVenue": "United Center",
+        "strStatus": "NS",
+        "strTVStation": "NBA TV",
+        "updatedAt": "2026-10-10T06:13:46.235Z",
+        "source": "scraped",
+        "idHomeTeam": "134870",
+        "idAwayTeam": "134871"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-espn-401910088",
       "uid": "sportsdb-scraped-espn-401910088@makeics.local",
       "source": "lib/data/sports/supplemental/134864.json",
@@ -32318,6 +32364,29 @@
         "source": "scraped",
         "idHomeTeam": "134879",
         "idAwayTeam": "134864"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:scraped-espn-401910089",
+      "uid": "sportsdb-scraped-espn-401910089@makeics.local",
+      "source": "lib/data/sports/supplemental/134888.json",
+      "record": {
+        "idEvent": "scraped-espn-401910089",
+        "strEvent": "Portland Trail Blazers vs Utah Jazz",
+        "strHomeTeam": "Portland Trail Blazers",
+        "strAwayTeam": "Utah Jazz",
+        "dateEvent": "2026-12-03",
+        "strTime": "03:00:00",
+        "strTimestamp": "2026-12-04T03:00:00Z",
+        "strLeague": "NBA",
+        "strVenue": "Moda Center",
+        "strStatus": "NS",
+        "strTVStation": "KUNP 16",
+        "updatedAt": "2026-10-21T16:39:51.754Z",
+        "source": "scraped",
+        "idHomeTeam": "134888",
+        "idAwayTeam": "134889"
       }
     },
     {
