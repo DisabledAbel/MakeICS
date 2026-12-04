@@ -1,26 +1,8 @@
 {
   "teamId": "134841",
   "teamName": "New York Islanders",
-  "updatedAt": "2026-12-02T03:00:36.995Z",
+  "updatedAt": "2026-12-04T08:02:08.240Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020452",
-      "strEvent": "Philadelphia Flyers vs New York Islanders",
-      "strHomeTeam": "Philadelphia Flyers",
-      "strAwayTeam": "New York Islanders",
-      "dateEvent": "2026-12-03",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-04T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Xfinity Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "Disney+, ESPN+, HULU, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020452",
-      "idHomeTeam": "134843",
-      "idAwayTeam": "134841"
-    },
     {
       "idEvent": "nhl-2026020460",
       "strEvent": "New York Islanders vs San Jose Sharks",
@@ -32,8 +14,8 @@
       "strLeague": "NHL",
       "strVenue": "UBS Arena",
       "strStatus": "NS",
-      "strTVStation": "MSGSN, NBCSCA, TVAS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "MSGSN, NBCSCA, SN+, TVAS",
+      "updatedAt": "2026-12-04T08:02:08.240Z",
       "source": "scraped",
       "sourceEventId": "2026020460",
       "idHomeTeam": "134841",

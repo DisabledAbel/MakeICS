@@ -1,26 +1,8 @@
 {
   "teamId": "134840",
   "teamName": "New Jersey Devils",
-  "updatedAt": "2026-12-02T03:00:36.995Z",
+  "updatedAt": "2026-12-04T08:02:08.240Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020449",
-      "strEvent": "Ottawa Senators vs New Jersey Devils",
-      "strHomeTeam": "Ottawa Senators",
-      "strAwayTeam": "New Jersey Devils",
-      "dateEvent": "2026-12-03",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-04T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Canadian Tire Centre",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN, RDS, TSN5",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020449",
-      "idHomeTeam": "134835",
-      "idAwayTeam": "134840"
-    },
     {
       "idEvent": "nhl-2026020467",
       "strEvent": "Pittsburgh Penguins vs New Jersey Devils",

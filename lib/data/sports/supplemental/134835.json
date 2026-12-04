@@ -1,26 +1,8 @@
 {
   "teamId": "134835",
   "teamName": "Ottawa Senators",
-  "updatedAt": "2026-12-01T02:33:47.575Z",
+  "updatedAt": "2026-12-04T08:02:08.240Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020449",
-      "strEvent": "Ottawa Senators vs New Jersey Devils",
-      "strHomeTeam": "Ottawa Senators",
-      "strAwayTeam": "New Jersey Devils",
-      "dateEvent": "2026-12-03",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-04T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Canadian Tire Centre",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN, RDS, TSN5",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020449",
-      "idHomeTeam": "134835",
-      "idAwayTeam": "134840"
-    },
     {
       "idEvent": "nhl-2026020469",
       "strEvent": "Ottawa Senators vs Tampa Bay Lightning",

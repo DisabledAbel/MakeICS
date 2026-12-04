@@ -1,26 +1,8 @@
 {
   "teamId": "134858",
   "teamName": "Nashville Predators",
-  "updatedAt": "2026-12-01T02:33:47.575Z",
+  "updatedAt": "2026-12-04T08:02:08.240Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020454",
-      "strEvent": "Nashville Predators vs Chicago Blackhawks",
-      "strHomeTeam": "Nashville Predators",
-      "strAwayTeam": "Chicago Blackhawks",
-      "dateEvent": "2026-12-03",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-04T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Bridgestone Arena",
-      "strStatus": "NS",
-      "strTVStation": "CHSN, SCRIPPS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020454",
-      "idHomeTeam": "134858",
-      "idAwayTeam": "134854"
-    },
     {
       "idEvent": "nhl-2026020466",
       "strEvent": "Nashville Predators vs Columbus Blue Jackets",

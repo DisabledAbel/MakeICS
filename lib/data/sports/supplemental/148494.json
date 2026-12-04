@@ -1,26 +1,8 @@
 {
   "teamId": "148494",
   "teamName": "Utah Mammoth",
-  "updatedAt": "2026-12-03T07:47:59.051Z",
+  "updatedAt": "2026-12-04T08:02:08.240Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020458",
-      "strEvent": "Vegas Golden Knights vs Utah Mammoth",
-      "strHomeTeam": "Vegas Golden Knights",
-      "strAwayTeam": "Utah Mammoth",
-      "dateEvent": "2026-12-03",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-04T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "T-Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "Mammoth+, SCRIPPS, SN360, Utah16",
-      "updatedAt": "2026-10-12T15:42:26.679Z",
-      "source": "scraped",
-      "sourceEventId": "2026020458",
-      "idHomeTeam": "135913",
-      "idAwayTeam": "148494"
-    },
     {
       "idEvent": "nhl-2026020474",
       "strEvent": "Los Angeles Kings vs Utah Mammoth",

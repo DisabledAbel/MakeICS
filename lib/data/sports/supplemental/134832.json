@@ -1,26 +1,8 @@
 {
   "teamId": "134832",
   "teamName": "Detroit Red Wings",
-  "updatedAt": "2026-12-02T03:00:36.995Z",
+  "updatedAt": "2026-12-04T08:02:08.240Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020450",
-      "strEvent": "Detroit Red Wings vs Colorado Avalanche",
-      "strHomeTeam": "Detroit Red Wings",
-      "strAwayTeam": "Colorado Avalanche",
-      "dateEvent": "2026-12-03",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-04T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Little Caesars Arena",
-      "strStatus": "NS",
-      "strTVStation": "ALT, DSN, KTVD",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020450",
-      "idHomeTeam": "134832",
-      "idAwayTeam": "134855"
-    },
     {
       "idEvent": "nhl-2026020464",
       "strEvent": "Boston Bruins vs Detroit Red Wings",

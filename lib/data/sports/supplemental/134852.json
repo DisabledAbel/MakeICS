@@ -1,26 +1,8 @@
 {
   "teamId": "134852",
   "teamName": "Los Angeles Kings",
-  "updatedAt": "2026-12-02T03:00:36.995Z",
+  "updatedAt": "2026-12-04T08:02:08.240Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020459",
-      "strEvent": "Los Angeles Kings vs Minnesota Wild",
-      "strHomeTeam": "Los Angeles Kings",
-      "strAwayTeam": "Minnesota Wild",
-      "dateEvent": "2026-12-03",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-04T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Crypto.com Arena",
-      "strStatus": "NS",
-      "strTVStation": "ABTV , MINNHL, Wild+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020459",
-      "idHomeTeam": "134852",
-      "idAwayTeam": "134857"
-    },
     {
       "idEvent": "nhl-2026020474",
       "strEvent": "Los Angeles Kings vs Utah Mammoth",

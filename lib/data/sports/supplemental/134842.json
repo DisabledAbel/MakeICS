@@ -1,26 +1,8 @@
 {
   "teamId": "134842",
   "teamName": "New York Rangers",
-  "updatedAt": "2026-12-01T02:33:47.575Z",
+  "updatedAt": "2026-12-04T08:02:08.240Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020451",
-      "strEvent": "New York Rangers vs San Jose Sharks",
-      "strHomeTeam": "New York Rangers",
-      "strAwayTeam": "San Jose Sharks",
-      "dateEvent": "2026-12-03",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-04T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": "MSG, NBCSCA",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020451",
-      "idHomeTeam": "134842",
-      "idAwayTeam": "134853"
-    },
     {
       "idEvent": "nhl-2026020470",
       "strEvent": "New York Rangers vs Colorado Avalanche",

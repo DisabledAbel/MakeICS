@@ -1,26 +1,8 @@
 {
   "teamId": "134843",
   "teamName": "Philadelphia Flyers",
-  "updatedAt": "2026-12-01T02:33:47.575Z",
+  "updatedAt": "2026-12-04T08:02:08.240Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020452",
-      "strEvent": "Philadelphia Flyers vs New York Islanders",
-      "strHomeTeam": "Philadelphia Flyers",
-      "strAwayTeam": "New York Islanders",
-      "dateEvent": "2026-12-03",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-04T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Xfinity Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "Disney+, ESPN+, HULU, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020452",
-      "idHomeTeam": "134843",
-      "idAwayTeam": "134841"
-    },
     {
       "idEvent": "nhl-2026020473",
       "strEvent": "Minnesota Wild vs Philadelphia Flyers",

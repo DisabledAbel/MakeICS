@@ -1,26 +1,8 @@
 {
   "teamId": "134849",
   "teamName": "Edmonton Oilers",
-  "updatedAt": "2026-12-02T03:00:36.995Z",
+  "updatedAt": "2026-12-04T08:02:08.240Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020456",
-      "strEvent": "Edmonton Oilers vs Washington Capitals",
-      "strHomeTeam": "Edmonton Oilers",
-      "strAwayTeam": "Washington Capitals",
-      "dateEvent": "2026-12-03",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-04T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Rogers Place",
-      "strStatus": "NS",
-      "strTVStation": "MNMT2, SN, TVAS2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020456",
-      "idHomeTeam": "134849",
-      "idAwayTeam": "134845"
-    },
     {
       "idEvent": "nhl-2026020479",
       "strEvent": "Chicago Blackhawks vs Edmonton Oilers",
