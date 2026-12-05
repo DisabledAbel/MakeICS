@@ -8098,8 +8098,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=Aqp5ymHFC0o",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -9141,7 +9141,7 @@
     {
       "idEvent": "2475577",
       "idAPIfootball": "21716",
-      "strTimestamp": "2026-12-13T21:25:00",
+      "strTimestamp": "2026-12-13T18:00:00",
       "strEvent": "Cincinnati Bengals vs Kansas City Chiefs",
       "strEventAlternate": "Kansas City Chiefs @ Cincinnati Bengals",
       "strFilename": "NFL 2026-12-13 Cincinnati Bengals vs Kansas City Chiefs",
@@ -9159,7 +9159,7 @@
       "strWeather": "",
       "dateEvent": "2026-12-13",
       "dateEventLocal": "2026-12-13",
-      "strTime": "21:25:00",
+      "strTime": "18:00:00",
       "strTimeLocal": "16:25:00",
       "strGroup": "",
       "idHomeTeam": "134923",
