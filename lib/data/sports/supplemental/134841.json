@@ -1,26 +1,8 @@
 {
   "teamId": "134841",
   "teamName": "New York Islanders",
-  "updatedAt": "2026-12-04T08:02:08.240Z",
+  "updatedAt": "2026-12-05T08:01:19.670Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020460",
-      "strEvent": "New York Islanders vs San Jose Sharks",
-      "strHomeTeam": "New York Islanders",
-      "strAwayTeam": "San Jose Sharks",
-      "dateEvent": "2026-12-04",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-05T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "UBS Arena",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN, NBCSCA, SN+, TVAS",
-      "updatedAt": "2026-12-04T08:02:08.240Z",
-      "source": "scraped",
-      "sourceEventId": "2026020460",
-      "idHomeTeam": "134841",
-      "idAwayTeam": "134853"
-    },
     {
       "idEvent": "nhl-2026020482",
       "strEvent": "New York Islanders vs Colorado Avalanche",

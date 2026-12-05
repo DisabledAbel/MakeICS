@@ -1,26 +1,8 @@
 {
   "teamId": "140082",
   "teamName": "Seattle Kraken",
-  "updatedAt": "2026-12-04T20:58:53.527Z",
+  "updatedAt": "2026-12-05T08:01:19.670Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020463",
-      "strEvent": "Anaheim Ducks vs Seattle Kraken",
-      "strHomeTeam": "Anaheim Ducks",
-      "strAwayTeam": "Seattle Kraken",
-      "dateEvent": "2026-12-04",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-05T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Honda Center",
-      "strStatus": "NS",
-      "strTVStation": "KING, KONG, Prime Video",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020463",
-      "idHomeTeam": "134846",
-      "idAwayTeam": "140082"
-    },
     {
       "idEvent": "nhl-2026020481",
       "strEvent": "Seattle Kraken vs Buffalo Sabres",
