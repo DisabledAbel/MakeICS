@@ -26812,6 +26812,52 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:scraped-espn-401909450",
+      "uid": "sportsdb-scraped-espn-401909450@makeics.local",
+      "source": "lib/data/sports/supplemental/134863.json",
+      "record": {
+        "idEvent": "scraped-espn-401909450",
+        "strEvent": "Atlanta Hawks vs Philadelphia 76ers",
+        "strHomeTeam": "Atlanta Hawks",
+        "strAwayTeam": "Philadelphia 76ers",
+        "dateEvent": "2026-12-04",
+        "strTime": "00:00:00",
+        "strTimestamp": "2026-12-05T00:00:00Z",
+        "strLeague": "NBA",
+        "strVenue": "State Farm Arena",
+        "strStatus": "NS",
+        "strTVStation": "Prime Video",
+        "updatedAt": "2026-11-28T15:05:27.490Z",
+        "source": "scraped",
+        "idHomeTeam": "134880",
+        "idAwayTeam": "134863"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:scraped-espn-401909451",
+      "uid": "sportsdb-scraped-espn-401909451@makeics.local",
+      "source": "lib/data/sports/supplemental/134875.json",
+      "record": {
+        "idEvent": "scraped-espn-401909451",
+        "strEvent": "Dallas Mavericks vs San Antonio Spurs",
+        "strHomeTeam": "Dallas Mavericks",
+        "strAwayTeam": "San Antonio Spurs",
+        "dateEvent": "2026-12-04",
+        "strTime": "02:30:00",
+        "strTimestamp": "2026-12-05T02:30:00Z",
+        "strLeague": "NBA",
+        "strVenue": "American Airlines Center",
+        "strStatus": "NS",
+        "strTVStation": "Prime Video",
+        "updatedAt": "2026-11-28T15:05:27.490Z",
+        "source": "scraped",
+        "idHomeTeam": "134875",
+        "idAwayTeam": "134879"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-espn-401909834",
       "uid": "sportsdb-scraped-espn-401909834@makeics.local",
       "source": "lib/data/sports/supplemental/134880.json",

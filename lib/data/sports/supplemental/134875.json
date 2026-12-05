@@ -1,25 +1,8 @@
 {
   "teamId": "134875",
   "teamName": "Dallas Mavericks",
-  "updatedAt": "2026-12-03T06:19:11.192Z",
+  "updatedAt": "2026-12-05T06:10:03.921Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401909451",
-      "strEvent": "Dallas Mavericks vs San Antonio Spurs",
-      "strHomeTeam": "Dallas Mavericks",
-      "strAwayTeam": "San Antonio Spurs",
-      "dateEvent": "2026-12-04",
-      "strTime": "02:30:00",
-      "strTimestamp": "2026-12-05T02:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "American Airlines Center",
-      "strStatus": "NS",
-      "strTVStation": "Prime Video",
-      "updatedAt": "2026-11-28T15:05:27.490Z",
-      "source": "scraped",
-      "idHomeTeam": "134875",
-      "idAwayTeam": "134879"
-    },
     {
       "idEvent": "scraped-espn-401910109",
       "strEvent": "Dallas Mavericks vs Milwaukee Bucks",
