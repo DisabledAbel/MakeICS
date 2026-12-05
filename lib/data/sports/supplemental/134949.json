@@ -1,7 +1,7 @@
 {
   "teamId": "134949",
   "teamName": "Seattle Seahawks",
-  "updatedAt": "2026-12-05T07:50:20.570Z",
+  "updatedAt": "2026-12-05T20:32:41.952Z",
   "generatedAt": "2026-07-18T06:13:33.289Z",
   "generateAt": "2026-07-18T06:13:33.289Z",
   "events": [
@@ -14,7 +14,7 @@
       "strTime": "01:15:00Z",
       "strTimestamp": "2026-12-08T01:15:00Z",
       "strLeague": "NFL",
-      "strVenue": "",
+      "strVenue": null,
       "strTVStation": null,
       "strStatus": "NS",
       "source": "sportsdataverse"
