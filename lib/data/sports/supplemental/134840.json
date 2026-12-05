@@ -1,26 +1,8 @@
 {
   "teamId": "134840",
   "teamName": "New Jersey Devils",
-  "updatedAt": "2026-12-04T20:58:53.527Z",
+  "updatedAt": "2026-12-05T20:41:11.860Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020467",
-      "strEvent": "Pittsburgh Penguins vs New Jersey Devils",
-      "strHomeTeam": "Pittsburgh Penguins",
-      "strAwayTeam": "New Jersey Devils",
-      "dateEvent": "2026-12-05",
-      "strTime": "20:00:00",
-      "strTimestamp": "2026-12-05T20:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "PPG Paints Arena",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN, SN-PIT",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020467",
-      "idHomeTeam": "134844",
-      "idAwayTeam": "134840"
-    },
     {
       "idEvent": "nhl-2026020484",
       "strEvent": "New York Rangers vs New Jersey Devils",

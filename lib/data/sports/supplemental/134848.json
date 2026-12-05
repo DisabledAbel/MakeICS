@@ -1,26 +1,8 @@
 {
   "teamId": "134848",
   "teamName": "Calgary Flames",
-  "updatedAt": "2026-12-04T08:02:08.240Z",
+  "updatedAt": "2026-12-05T20:41:11.860Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020468",
-      "strEvent": "Calgary Flames vs Washington Capitals",
-      "strHomeTeam": "Calgary Flames",
-      "strAwayTeam": "Washington Capitals",
-      "dateEvent": "2026-12-05",
-      "strTime": "20:30:00",
-      "strTimestamp": "2026-12-05T20:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Scotiabank Saddledome",
-      "strStatus": "NS",
-      "strTVStation": "MNMT, SN, TVAS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020468",
-      "idHomeTeam": "134848",
-      "idAwayTeam": "134845"
-    },
     {
       "idEvent": "nhl-2026020493",
       "strEvent": "Calgary Flames vs Nashville Predators",
