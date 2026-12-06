@@ -1,26 +1,8 @@
 {
   "teamId": "134856",
   "teamName": "Dallas Stars",
-  "updatedAt": "2026-12-04T20:58:53.527Z",
+  "updatedAt": "2026-12-06T07:47:40.716Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020475",
-      "strEvent": "Vancouver Canucks vs Dallas Stars",
-      "strHomeTeam": "Vancouver Canucks",
-      "strAwayTeam": "Dallas Stars",
-      "dateEvent": "2026-12-05",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-06T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Rogers Arena",
-      "strStatus": "NS",
-      "strTVStation": "Prime Video, SN, TVAS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020475",
-      "idHomeTeam": "134850",
-      "idAwayTeam": "134856"
-    },
     {
       "idEvent": "nhl-2026020497",
       "strEvent": "Dallas Stars vs Toronto Maple Leafs",

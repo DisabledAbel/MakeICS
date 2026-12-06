@@ -1,26 +1,8 @@
 {
   "teamId": "134857",
   "teamName": "Minnesota Wild",
-  "updatedAt": "2026-12-04T08:02:08.240Z",
+  "updatedAt": "2026-12-06T07:47:40.716Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020473",
-      "strEvent": "Minnesota Wild vs Philadelphia Flyers",
-      "strHomeTeam": "Minnesota Wild",
-      "strAwayTeam": "Philadelphia Flyers",
-      "dateEvent": "2026-12-05",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-06T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Grand Casino Arena",
-      "strStatus": "NS",
-      "strTVStation": "MINNHL, NBCSP, Wild+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020473",
-      "idHomeTeam": "134857",
-      "idAwayTeam": "134843"
-    },
     {
       "idEvent": "nhl-2026020494",
       "strEvent": "Minnesota Wild vs Edmonton Oilers",

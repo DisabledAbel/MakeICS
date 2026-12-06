@@ -1,26 +1,8 @@
 {
   "teamId": "135913",
   "teamName": "Vegas Golden Knights",
-  "updatedAt": "2026-12-04T08:02:08.240Z",
+  "updatedAt": "2026-12-06T07:47:40.716Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020472",
-      "strEvent": "Vegas Golden Knights vs Winnipeg Jets",
-      "strHomeTeam": "Vegas Golden Knights",
-      "strAwayTeam": "Winnipeg Jets",
-      "dateEvent": "2026-12-05",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-06T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "T-Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "NHLN, SCRIPPS, SNW",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
-      "source": "scraped",
-      "sourceEventId": "2026020472",
-      "idHomeTeam": "135913",
-      "idAwayTeam": "134851"
-    },
     {
       "idEvent": "nhl-2026020486",
       "strEvent": "Montreal Canadiens vs Vegas Golden Knights",

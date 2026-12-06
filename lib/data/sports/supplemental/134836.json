@@ -1,26 +1,8 @@
 {
   "teamId": "134836",
   "teamName": "Tampa Bay Lightning",
-  "updatedAt": "2026-12-03T07:47:59.051Z",
+  "updatedAt": "2026-12-06T07:47:40.716Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020469",
-      "strEvent": "Ottawa Senators vs Tampa Bay Lightning",
-      "strHomeTeam": "Ottawa Senators",
-      "strAwayTeam": "Tampa Bay Lightning",
-      "dateEvent": "2026-12-05",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-06T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Canadian Tire Centre",
-      "strStatus": "NS",
-      "strTVStation": "SN1, TVAS, The Spot",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
-      "source": "scraped",
-      "sourceEventId": "2026020469",
-      "idHomeTeam": "134835",
-      "idAwayTeam": "134836"
-    },
     {
       "idEvent": "nhl-2026020483",
       "strEvent": "Tampa Bay Lightning vs Columbus Blue Jackets",

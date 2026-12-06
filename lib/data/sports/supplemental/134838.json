@@ -1,26 +1,8 @@
 {
   "teamId": "134838",
   "teamName": "Carolina Hurricanes",
-  "updatedAt": "2026-12-04T08:02:08.240Z",
+  "updatedAt": "2026-12-06T07:47:40.716Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020471",
-      "strEvent": "Carolina Hurricanes vs Toronto Maple Leafs",
-      "strHomeTeam": "Carolina Hurricanes",
-      "strAwayTeam": "Toronto Maple Leafs",
-      "dateEvent": "2026-12-05",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-06T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Lenovo Center",
-      "strStatus": "NS",
-      "strTVStation": "CARNHL, HHN, SN, WRAL",
-      "updatedAt": "2026-10-12T15:42:26.679Z",
-      "source": "scraped",
-      "sourceEventId": "2026020471",
-      "idHomeTeam": "134838",
-      "idAwayTeam": "134837"
-    },
     {
       "idEvent": "nhl-2026020490",
       "strEvent": "Carolina Hurricanes vs New York Rangers",

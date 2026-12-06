@@ -1,26 +1,8 @@
 {
   "teamId": "134855",
   "teamName": "Colorado Avalanche",
-  "updatedAt": "2026-12-04T08:02:08.240Z",
+  "updatedAt": "2026-12-06T07:47:40.716Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020470",
-      "strEvent": "New York Rangers vs Colorado Avalanche",
-      "strHomeTeam": "New York Rangers",
-      "strAwayTeam": "Colorado Avalanche",
-      "dateEvent": "2026-12-05",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-06T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": "ALT, MSG",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020470",
-      "idHomeTeam": "134842",
-      "idAwayTeam": "134855"
-    },
     {
       "idEvent": "nhl-2026020482",
       "strEvent": "New York Islanders vs Colorado Avalanche",
