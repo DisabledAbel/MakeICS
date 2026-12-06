@@ -16547,6 +16547,30 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:nhl-2026020476",
+      "uid": "sportsdb-nhl-2026020476@makeics.local",
+      "source": "lib/data/sports/supplemental/134844.json",
+      "record": {
+        "idEvent": "nhl-2026020476",
+        "strEvent": "Pittsburgh Penguins vs San Jose Sharks",
+        "strHomeTeam": "Pittsburgh Penguins",
+        "strAwayTeam": "San Jose Sharks",
+        "dateEvent": "2026-12-06",
+        "strTime": "20:00:00",
+        "strTimestamp": "2026-12-06T20:00:00Z",
+        "strLeague": "NHL",
+        "strVenue": "PPG Paints Arena",
+        "strStatus": "NS",
+        "strTVStation": "NBCSCA, NHLN, SN-PIT, SN1, TVAS",
+        "updatedAt": "2026-11-19T20:47:33.577Z",
+        "source": "scraped",
+        "sourceEventId": "2026020476",
+        "idHomeTeam": "134844",
+        "idAwayTeam": "134853"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-2026-04-30t02-00z-seattle-storm-vs-portland-fire",
       "uid": "sportsdb-scraped-2026-04-30t02-00z-seattle-storm-vs-portland-fire@makeics.local",
       "source": "lib/data/sports/supplemental/152565.json",
