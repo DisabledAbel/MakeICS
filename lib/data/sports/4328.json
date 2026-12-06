@@ -5856,7 +5856,7 @@
     {
       "idEvent": "2494130",
       "idAPIfootball": "1557503",
-      "strTimestamp": "2026-12-05T15:00:00",
+      "strTimestamp": "2026-12-05T16:35:00",
       "strEvent": "Manchester United vs Coventry City",
       "strEventAlternate": "Coventry City @ Manchester United",
       "strFilename": "English Premier League 2026-12-05 Manchester United vs Coventry City",
@@ -5874,7 +5874,7 @@
       "strWeather": "",
       "dateEvent": "2026-12-05",
       "dateEventLocal": "2026-12-05",
-      "strTime": "15:00:00",
+      "strTime": "16:35:00",
       "strTimeLocal": "15:00:00",
       "strGroup": "",
       "idHomeTeam": "133612",
@@ -5894,7 +5894,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -5939,7 +5939,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "2H",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -5984,7 +5984,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -6029,7 +6029,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -6074,7 +6074,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -6119,7 +6119,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -6164,7 +6164,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
