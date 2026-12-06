@@ -1,24 +1,10 @@
 {
   "teamId": "134928",
   "teamName": "Jacksonville Jaguars",
-  "updatedAt": "2026-11-29T20:34:15.173Z",
+  "updatedAt": "2026-12-06T20:34:20.743Z",
   "generatedAt": "2026-07-18T06:13:33.266Z",
   "generateAt": "2026-07-18T06:13:33.266Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac015881-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Chicago Bears vs Jacksonville Jaguars",
-      "strHomeTeam": "Chicago Bears",
-      "strAwayTeam": "Jacksonville Jaguars",
-      "dateEvent": "2026-12-06",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-06T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Soldier Field",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac413b2b-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Jacksonville Jaguars vs Pittsburgh Steelers",

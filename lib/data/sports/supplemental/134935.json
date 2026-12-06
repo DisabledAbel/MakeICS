@@ -1,24 +1,10 @@
 {
   "teamId": "134935",
   "teamName": "New York Giants",
-  "updatedAt": "2026-11-29T20:34:15.182Z",
+  "updatedAt": "2026-12-06T20:34:20.750Z",
   "generatedAt": "2026-07-18T06:13:33.274Z",
   "generateAt": "2026-07-18T06:13:33.274Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac016348-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "New York Giants vs San Francisco 49ers",
-      "strHomeTeam": "New York Giants",
-      "strAwayTeam": "San Francisco 49ers",
-      "dateEvent": "2026-12-06",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-06T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "MetLife Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac413167-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Seattle Seahawks vs New York Giants",
