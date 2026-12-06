@@ -1,25 +1,8 @@
 {
   "teamId": "134883",
   "teamName": "Orlando Magic",
-  "updatedAt": "2026-12-04T07:31:40.325Z",
+  "updatedAt": "2026-12-06T23:57:13.950Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937098",
-      "strEvent": "Cleveland Cavaliers vs Orlando Magic",
-      "strHomeTeam": "Cleveland Cavaliers",
-      "strAwayTeam": "Orlando Magic",
-      "dateEvent": "2026-12-06",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-12-06T23:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Rocket Arena",
-      "strStatus": "NS",
-      "strTVStation": "DAZN CLE",
-      "updatedAt": "2026-11-28T23:23:23.030Z",
-      "source": "scraped",
-      "idHomeTeam": "134871",
-      "idAwayTeam": "134883"
-    },
     {
       "idEvent": "scraped-espn-401937108",
       "strEvent": "Orlando Magic vs Chicago Bulls",

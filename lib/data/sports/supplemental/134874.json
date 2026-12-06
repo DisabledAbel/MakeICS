@@ -1,25 +1,8 @@
 {
   "teamId": "134874",
   "teamName": "Milwaukee Bucks",
-  "updatedAt": "2026-12-03T06:19:11.192Z",
+  "updatedAt": "2026-12-06T23:57:13.950Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937097",
-      "strEvent": "Utah Jazz vs Milwaukee Bucks",
-      "strHomeTeam": "Utah Jazz",
-      "strAwayTeam": "Milwaukee Bucks",
-      "dateEvent": "2026-12-06",
-      "strTime": "22:00:00",
-      "strTimestamp": "2026-12-06T22:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Delta Center",
-      "strStatus": "NS",
-      "strTVStation": "KJZZ-TV",
-      "updatedAt": "2026-12-01T01:08:47.682Z",
-      "source": "scraped",
-      "idHomeTeam": "134889",
-      "idAwayTeam": "134874"
-    },
     {
       "idEvent": "scraped-espn-401937112",
       "strEvent": "Milwaukee Bucks vs Toronto Raptors",

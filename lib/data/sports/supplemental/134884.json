@@ -1,25 +1,8 @@
 {
   "teamId": "134884",
   "teamName": "Washington Wizards",
-  "updatedAt": "2026-12-04T07:31:40.325Z",
+  "updatedAt": "2026-12-06T23:57:13.950Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937099",
-      "strEvent": "New York Knicks vs Washington Wizards",
-      "strHomeTeam": "New York Knicks",
-      "strAwayTeam": "Washington Wizards",
-      "dateEvent": "2026-12-06",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-12-06T23:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": "MNMT",
-      "updatedAt": "2026-11-28T23:23:23.030Z",
-      "source": "scraped",
-      "idHomeTeam": "134862",
-      "idAwayTeam": "134884"
-    },
     {
       "idEvent": "scraped-espn-401937109",
       "strEvent": "Washington Wizards vs Indiana Pacers",

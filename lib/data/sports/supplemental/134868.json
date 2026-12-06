@@ -1,25 +1,8 @@
 {
   "teamId": "134868",
   "teamName": "Phoenix Suns",
-  "updatedAt": "2026-12-03T06:19:11.192Z",
+  "updatedAt": "2026-12-06T23:57:13.950Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937096",
-      "strEvent": "Houston Rockets vs Phoenix Suns",
-      "strHomeTeam": "Houston Rockets",
-      "strAwayTeam": "Phoenix Suns",
-      "dateEvent": "2026-12-06",
-      "strTime": "20:30:00",
-      "strTimestamp": "2026-12-06T20:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Toyota Center (Houston)",
-      "strStatus": "NS",
-      "strTVStation": "Arizona's Family 3TV",
-      "updatedAt": "2026-11-28T23:23:23.030Z",
-      "source": "scraped",
-      "idHomeTeam": "134876",
-      "idAwayTeam": "134868"
-    },
     {
       "idEvent": "scraped-espn-401937113",
       "strEvent": "Phoenix Suns vs Oklahoma City Thunder",
