@@ -1,8 +1,25 @@
 {
   "teamId": "134880",
   "teamName": "Atlanta Hawks",
-  "updatedAt": "2026-12-05T06:10:03.921Z",
+  "updatedAt": "2026-12-06T05:55:55.532Z",
   "events": [
+    {
+      "idEvent": "scraped-espn-401937079",
+      "strEvent": "Atlanta Hawks vs Boston Celtics",
+      "strHomeTeam": "Atlanta Hawks",
+      "strAwayTeam": "Boston Celtics",
+      "dateEvent": "2026-12-08",
+      "strTime": "00:00:00",
+      "strTimestamp": "2026-12-09T00:00:00Z",
+      "strLeague": "NBA",
+      "strVenue": "State Farm Arena",
+      "strStatus": "NS",
+      "strTVStation": "Prime Video",
+      "updatedAt": "2026-12-06T05:55:55.532Z",
+      "source": "scraped",
+      "idHomeTeam": "134880",
+      "idAwayTeam": "134860"
+    },
     {
       "idEvent": "scraped-espn-401910097",
       "strEvent": "Portland Trail Blazers vs Atlanta Hawks",

@@ -27074,6 +27074,52 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:scraped-espn-401909452",
+      "uid": "sportsdb-scraped-espn-401909452@makeics.local",
+      "source": "lib/data/sports/supplemental/134860.json",
+      "record": {
+        "idEvent": "scraped-espn-401909452",
+        "strEvent": "Detroit Pistons vs Boston Celtics",
+        "strHomeTeam": "Detroit Pistons",
+        "strAwayTeam": "Boston Celtics",
+        "dateEvent": "2026-12-05",
+        "strTime": "00:30:00",
+        "strTimestamp": "2026-12-06T00:30:00Z",
+        "strLeague": "NBA",
+        "strVenue": "Little Caesars Arena",
+        "strStatus": "NS",
+        "strTVStation": "Prime Video",
+        "updatedAt": "2026-11-28T15:05:27.490Z",
+        "source": "scraped",
+        "idHomeTeam": "134872",
+        "idAwayTeam": "134860"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:scraped-espn-401909453",
+      "uid": "sportsdb-scraped-espn-401909453@makeics.local",
+      "source": "lib/data/sports/supplemental/134877.json",
+      "record": {
+        "idEvent": "scraped-espn-401909453",
+        "strEvent": "Portland Trail Blazers vs Memphis Grizzlies",
+        "strHomeTeam": "Portland Trail Blazers",
+        "strAwayTeam": "Memphis Grizzlies",
+        "dateEvent": "2026-12-05",
+        "strTime": "03:00:00",
+        "strTimestamp": "2026-12-06T03:00:00Z",
+        "strLeague": "NBA",
+        "strVenue": "Moda Center",
+        "strStatus": "NS",
+        "strTVStation": "Prime Video",
+        "updatedAt": "2026-11-28T15:05:27.490Z",
+        "source": "scraped",
+        "idHomeTeam": "134888",
+        "idAwayTeam": "134877"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-espn-401909834",
       "uid": "sportsdb-scraped-espn-401909834@makeics.local",
       "source": "lib/data/sports/supplemental/134880.json",

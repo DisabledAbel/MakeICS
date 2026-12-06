@@ -1,24 +1,24 @@
 {
   "teamId": "134877",
   "teamName": "Memphis Grizzlies",
-  "updatedAt": "2026-12-03T06:19:11.192Z",
+  "updatedAt": "2026-12-06T05:55:55.532Z",
   "events": [
     {
-      "idEvent": "scraped-espn-401909453",
-      "strEvent": "Portland Trail Blazers vs Memphis Grizzlies",
-      "strHomeTeam": "Portland Trail Blazers",
-      "strAwayTeam": "Memphis Grizzlies",
-      "dateEvent": "2026-12-05",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-06T03:00:00Z",
+      "idEvent": "scraped-espn-401937080",
+      "strEvent": "Memphis Grizzlies vs San Antonio Spurs",
+      "strHomeTeam": "Memphis Grizzlies",
+      "strAwayTeam": "San Antonio Spurs",
+      "dateEvent": "2026-12-08",
+      "strTime": "02:30:00",
+      "strTimestamp": "2026-12-09T02:30:00Z",
       "strLeague": "NBA",
-      "strVenue": "Moda Center",
+      "strVenue": "FedExForum",
       "strStatus": "NS",
       "strTVStation": "Prime Video",
-      "updatedAt": "2026-11-28T15:05:27.490Z",
+      "updatedAt": "2026-12-06T05:55:55.532Z",
       "source": "scraped",
-      "idHomeTeam": "134888",
-      "idAwayTeam": "134877"
+      "idHomeTeam": "134877",
+      "idAwayTeam": "134879"
     },
     {
       "idEvent": "scraped-espn-401910090",

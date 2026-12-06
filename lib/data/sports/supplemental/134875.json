@@ -1,8 +1,25 @@
 {
   "teamId": "134875",
   "teamName": "Dallas Mavericks",
-  "updatedAt": "2026-12-05T06:10:03.921Z",
+  "updatedAt": "2026-12-06T05:55:55.532Z",
   "events": [
+    {
+      "idEvent": "scraped-espn-401938765",
+      "strEvent": "Dallas Mavericks vs Portland Trail Blazers",
+      "strHomeTeam": "Dallas Mavericks",
+      "strAwayTeam": "Portland Trail Blazers",
+      "dateEvent": "2026-12-10",
+      "strTime": "01:00:00",
+      "strTimestamp": "2026-12-11T01:00:00Z",
+      "strLeague": "NBA",
+      "strVenue": "American Airlines Center",
+      "strStatus": "NS",
+      "strTVStation": null,
+      "updatedAt": "2026-12-06T05:55:55.532Z",
+      "source": "scraped",
+      "idHomeTeam": "134875",
+      "idAwayTeam": "134888"
+    },
     {
       "idEvent": "scraped-espn-401910109",
       "strEvent": "Dallas Mavericks vs Milwaukee Bucks",

@@ -1,23 +1,23 @@
 {
   "teamId": "134860",
   "teamName": "Boston Celtics",
-  "updatedAt": "2026-12-03T06:19:11.192Z",
+  "updatedAt": "2026-12-06T05:55:55.532Z",
   "events": [
     {
-      "idEvent": "scraped-espn-401909452",
-      "strEvent": "Detroit Pistons vs Boston Celtics",
-      "strHomeTeam": "Detroit Pistons",
+      "idEvent": "scraped-espn-401937079",
+      "strEvent": "Atlanta Hawks vs Boston Celtics",
+      "strHomeTeam": "Atlanta Hawks",
       "strAwayTeam": "Boston Celtics",
-      "dateEvent": "2026-12-05",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-06T00:30:00Z",
+      "dateEvent": "2026-12-08",
+      "strTime": "00:00:00",
+      "strTimestamp": "2026-12-09T00:00:00Z",
       "strLeague": "NBA",
-      "strVenue": "Little Caesars Arena",
+      "strVenue": "State Farm Arena",
       "strStatus": "NS",
       "strTVStation": "Prime Video",
-      "updatedAt": "2026-11-28T15:05:27.490Z",
+      "updatedAt": "2026-12-06T05:55:55.532Z",
       "source": "scraped",
-      "idHomeTeam": "134872",
+      "idHomeTeam": "134880",
       "idAwayTeam": "134860"
     },
     {
