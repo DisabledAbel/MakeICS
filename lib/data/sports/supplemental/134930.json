@@ -1,24 +1,10 @@
 {
   "teamId": "134930",
   "teamName": "Denver Broncos",
-  "updatedAt": "2026-12-06T20:34:20.746Z",
+  "updatedAt": "2026-12-07T08:17:03.291Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac016f2b-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Denver Broncos vs Miami Dolphins",
-      "strHomeTeam": "Denver Broncos",
-      "strAwayTeam": "Miami Dolphins",
-      "dateEvent": "2026-12-06",
-      "strTime": "21:05:00Z",
-      "strTimestamp": "2026-12-06T21:05:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Empower Field at Mile High",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac2094c8-4feb-11f1-abca-2c54536568a9",
       "strEvent": "New York Jets vs Denver Broncos",

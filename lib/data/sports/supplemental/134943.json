@@ -1,24 +1,10 @@
 {
   "teamId": "134943",
   "teamName": "Carolina Panthers",
-  "updatedAt": "2026-12-06T20:34:20.757Z",
+  "updatedAt": "2026-12-07T08:17:03.300Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac017212-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Minnesota Vikings vs Carolina Panthers",
-      "strHomeTeam": "Minnesota Vikings",
-      "strAwayTeam": "Carolina Panthers",
-      "dateEvent": "2026-12-06",
-      "strTime": "21:25:00Z",
-      "strTimestamp": "2026-12-06T21:25:00Z",
-      "strLeague": "NFL",
-      "strVenue": "U.S. Bank Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac208883-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Carolina Panthers vs New Orleans Saints",

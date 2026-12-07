@@ -103360,6 +103360,106 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac016c40-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac016c40-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134936.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac016c40-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Arizona Cardinals vs Philadelphia Eagles",
+        "strHomeTeam": "Arizona Cardinals",
+        "strAwayTeam": "Philadelphia Eagles",
+        "dateEvent": "2026-12-06",
+        "strTime": "21:05:00Z",
+        "strTimestamp": "2026-12-06T21:05:00Z",
+        "strLeague": "NFL",
+        "strVenue": "State Farm Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac016f2b-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac016f2b-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134919.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac016f2b-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Denver Broncos vs Miami Dolphins",
+        "strHomeTeam": "Denver Broncos",
+        "strAwayTeam": "Miami Dolphins",
+        "dateEvent": "2026-12-06",
+        "strTime": "21:05:00Z",
+        "strTimestamp": "2026-12-06T21:05:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Empower Field at Mile High",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac017212-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac017212-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134941.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac017212-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Minnesota Vikings vs Carolina Panthers",
+        "strHomeTeam": "Minnesota Vikings",
+        "strAwayTeam": "Carolina Panthers",
+        "dateEvent": "2026-12-06",
+        "strTime": "21:25:00Z",
+        "strTimestamp": "2026-12-06T21:25:00Z",
+        "strLeague": "NFL",
+        "strVenue": "U.S. Bank Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac207191-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac207191-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134918.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac207191-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "New England Patriots vs Buffalo Bills",
+        "strHomeTeam": "New England Patriots",
+        "strAwayTeam": "Buffalo Bills",
+        "dateEvent": "2026-12-06",
+        "strTime": "21:25:00Z",
+        "strTimestamp": "2026-12-06T21:25:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Gillette Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac207ad3-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac207ad3-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134925.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac207ad3-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Pittsburgh Steelers vs Houston Texans",
+        "strHomeTeam": "Pittsburgh Steelers",
+        "strAwayTeam": "Houston Texans",
+        "dateEvent": "2026-12-07",
+        "strTime": "01:20:00Z",
+        "strTimestamp": "2026-12-07T01:20:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Acrisure Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac208bad-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac208bad-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134924.json",
