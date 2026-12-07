@@ -21194,7 +21194,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "AOT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -21239,7 +21239,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "AOT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -21284,7 +21284,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -21329,7 +21329,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -21374,7 +21374,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -21419,7 +21419,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -21480,7 +21480,7 @@
       "strLeague": "NHL",
       "strLeagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/4cem2k1619616539.png",
       "strSeason": "2026-2027",
-      "strDescriptionEN": "",
+      "strDescriptionEN": "The New York Rangers host the New Jersey Devils in another edition of the Hudson River Rivalry. The Metropolitan Division clash brings together two long-standing rivals competing for valuable points in the Eastern Conference playoff race.",
       "strHomeTeam": "New York Rangers",
       "strAwayTeam": "New Jersey Devils",
       "intRound": "11",
