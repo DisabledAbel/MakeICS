@@ -1,7 +1,7 @@
 {
   "teamId": "134875",
   "teamName": "Dallas Mavericks",
-  "updatedAt": "2026-12-06T05:55:55.532Z",
+  "updatedAt": "2026-12-07T07:11:02.990Z",
   "events": [
     {
       "idEvent": "scraped-espn-401938765",
@@ -14,8 +14,8 @@
       "strLeague": "NBA",
       "strVenue": "American Airlines Center",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-12-06T05:55:55.532Z",
+      "strTVStation": "KFAA-TV",
+      "updatedAt": "2026-12-07T07:11:02.990Z",
       "source": "scraped",
       "idHomeTeam": "134875",
       "idAwayTeam": "134888"

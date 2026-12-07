@@ -1,7 +1,7 @@
 {
   "teamId": "134881",
   "teamName": "Charlotte Hornets",
-  "updatedAt": "2026-12-03T06:19:11.192Z",
+  "updatedAt": "2026-12-07T07:11:02.990Z",
   "events": [
     {
       "idEvent": "scraped-espn-401937104",
@@ -14,8 +14,8 @@
       "strLeague": "NBA",
       "strVenue": "Scotiabank Arena",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-11-28T15:05:27.490Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-07T07:11:02.990Z",
       "source": "scraped",
       "idHomeTeam": "134864",
       "idAwayTeam": "134881"
