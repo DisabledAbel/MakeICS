@@ -1,26 +1,8 @@
 {
   "teamId": "140082",
   "teamName": "Seattle Kraken",
-  "updatedAt": "2026-12-05T08:01:19.670Z",
+  "updatedAt": "2026-12-07T08:33:02.154Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020481",
-      "strEvent": "Seattle Kraken vs Buffalo Sabres",
-      "strHomeTeam": "Seattle Kraken",
-      "strAwayTeam": "Buffalo Sabres",
-      "dateEvent": "2026-12-06",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-07T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Climate Pledge Arena",
-      "strStatus": "NS",
-      "strTVStation": "KONG, MSG-B, NHLN, Prime Video, SN+",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
-      "source": "scraped",
-      "sourceEventId": "2026020481",
-      "idHomeTeam": "140082",
-      "idAwayTeam": "134831"
-    },
     {
       "idEvent": "nhl-2026020495",
       "strEvent": "San Jose Sharks vs Seattle Kraken",

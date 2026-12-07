@@ -1,26 +1,8 @@
 {
   "teamId": "134859",
   "teamName": "St. Louis Blues",
-  "updatedAt": "2026-12-05T08:01:19.670Z",
+  "updatedAt": "2026-12-07T08:33:02.154Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020477",
-      "strEvent": "St. Louis Blues vs Nashville Predators",
-      "strHomeTeam": "St. Louis Blues",
-      "strAwayTeam": "Nashville Predators",
-      "dateEvent": "2026-12-06",
-      "strTime": "22:00:00",
-      "strTimestamp": "2026-12-06T22:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Enterprise Center",
-      "strStatus": "NS",
-      "strTVStation": "BN+, SCRIPPS, SN+, STLNHL",
-      "updatedAt": "2026-10-23T21:30:31.165Z",
-      "source": "scraped",
-      "sourceEventId": "2026020477",
-      "idHomeTeam": "134859",
-      "idAwayTeam": "134858"
-    },
     {
       "idEvent": "nhl-2026020491",
       "strEvent": "St. Louis Blues vs Colorado Avalanche",

@@ -1,26 +1,8 @@
 {
   "teamId": "134846",
   "teamName": "Anaheim Ducks",
-  "updatedAt": "2026-12-05T08:01:19.670Z",
+  "updatedAt": "2026-12-07T08:33:02.154Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020480",
-      "strEvent": "Anaheim Ducks vs Winnipeg Jets",
-      "strHomeTeam": "Anaheim Ducks",
-      "strAwayTeam": "Winnipeg Jets",
-      "dateEvent": "2026-12-06",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-07T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Honda Center",
-      "strStatus": "NS",
-      "strTVStation": "Prime Video, TSN3",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020480",
-      "idHomeTeam": "134846",
-      "idAwayTeam": "134851"
-    },
     {
       "idEvent": "nhl-2026020487",
       "strEvent": "Ottawa Senators vs Anaheim Ducks",

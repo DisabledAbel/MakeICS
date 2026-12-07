@@ -1,26 +1,8 @@
 {
   "teamId": "134854",
   "teamName": "Chicago Blackhawks",
-  "updatedAt": "2026-12-05T08:01:19.670Z",
+  "updatedAt": "2026-12-07T08:33:02.154Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020479",
-      "strEvent": "Chicago Blackhawks vs Edmonton Oilers",
-      "strHomeTeam": "Chicago Blackhawks",
-      "strAwayTeam": "Edmonton Oilers",
-      "dateEvent": "2026-12-06",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-07T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "United Center",
-      "strStatus": "NS",
-      "strTVStation": "CHSN, SN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020479",
-      "idHomeTeam": "134854",
-      "idAwayTeam": "134849"
-    },
     {
       "idEvent": "nhl-2026020489",
       "strEvent": "Pittsburgh Penguins vs Chicago Blackhawks",
