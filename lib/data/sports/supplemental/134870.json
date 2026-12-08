@@ -1,25 +1,8 @@
 {
   "teamId": "134870",
   "teamName": "Chicago Bulls",
-  "updatedAt": "2026-12-04T07:31:40.325Z",
+  "updatedAt": "2026-12-08T01:19:21.884Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937105",
-      "strEvent": "Chicago Bulls vs Brooklyn Nets",
-      "strHomeTeam": "Chicago Bulls",
-      "strAwayTeam": "Brooklyn Nets",
-      "dateEvent": "2026-12-07",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-08T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "United Center",
-      "strStatus": "NS",
-      "strTVStation": "DAZN (YES)",
-      "updatedAt": "2026-12-01T01:08:47.682Z",
-      "source": "scraped",
-      "idHomeTeam": "134870",
-      "idAwayTeam": "134861"
-    },
     {
       "idEvent": "scraped-espn-401937108",
       "strEvent": "Orlando Magic vs Chicago Bulls",

@@ -1,25 +1,8 @@
 {
   "teamId": "134865",
   "teamName": "Golden State Warriors",
-  "updatedAt": "2026-12-03T06:19:11.192Z",
+  "updatedAt": "2026-12-08T01:19:21.884Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937106",
-      "strEvent": "New Orleans Pelicans vs Golden State Warriors",
-      "strHomeTeam": "New Orleans Pelicans",
-      "strAwayTeam": "Golden State Warriors",
-      "dateEvent": "2026-12-07",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-08T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Smoothie King Center",
-      "strStatus": "NS",
-      "strTVStation": "GCSEN",
-      "updatedAt": "2026-12-02T01:17:42.045Z",
-      "source": "scraped",
-      "idHomeTeam": "134878",
-      "idAwayTeam": "134865"
-    },
     {
       "idEvent": "scraped-espn-401937114",
       "strEvent": "Golden State Warriors vs Denver Nuggets",

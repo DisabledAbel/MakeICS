@@ -1,25 +1,8 @@
 {
   "teamId": "134861",
   "teamName": "Brooklyn Nets",
-  "updatedAt": "2026-12-03T06:19:11.192Z",
+  "updatedAt": "2026-12-08T01:19:21.884Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937105",
-      "strEvent": "Chicago Bulls vs Brooklyn Nets",
-      "strHomeTeam": "Chicago Bulls",
-      "strAwayTeam": "Brooklyn Nets",
-      "dateEvent": "2026-12-07",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-08T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "United Center",
-      "strStatus": "NS",
-      "strTVStation": "DAZN (YES)",
-      "updatedAt": "2026-12-01T01:08:47.682Z",
-      "source": "scraped",
-      "idHomeTeam": "134870",
-      "idAwayTeam": "134861"
-    },
     {
       "idEvent": "scraped-espn-401937110",
       "strEvent": "Brooklyn Nets vs New Orleans Pelicans",
