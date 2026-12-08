@@ -1,24 +1,10 @@
 {
   "teamId": "134949",
   "teamName": "Seattle Seahawks",
-  "updatedAt": "2026-12-06T20:34:20.761Z",
+  "updatedAt": "2026-12-08T02:03:09.392Z",
   "generatedAt": "2026-07-18T06:13:33.289Z",
   "generateAt": "2026-07-18T06:13:33.289Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac207eae-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Seattle Seahawks vs Dallas Cowboys",
-      "strHomeTeam": "Seattle Seahawks",
-      "strAwayTeam": "Dallas Cowboys",
-      "dateEvent": "2026-12-08",
-      "strTime": "01:15:00Z",
-      "strTimestamp": "2026-12-08T01:15:00Z",
-      "strLeague": "NFL",
-      "strVenue": "",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac413167-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Seattle Seahawks vs New York Giants",

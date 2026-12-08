@@ -103672,6 +103672,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac207eae-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac207eae-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134949.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac207eae-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Seattle Seahawks vs Dallas Cowboys",
+        "strHomeTeam": "Seattle Seahawks",
+        "strAwayTeam": "Dallas Cowboys",
+        "dateEvent": "2026-12-08",
+        "strTime": "01:15:00Z",
+        "strTimestamp": "2026-12-08T01:15:00Z",
+        "strLeague": "NFL",
+        "strVenue": "",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac208bad-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac208bad-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134924.json",
