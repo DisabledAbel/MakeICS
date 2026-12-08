@@ -1,26 +1,8 @@
 {
   "teamId": "134855",
   "teamName": "Colorado Avalanche",
-  "updatedAt": "2026-12-06T07:47:40.716Z",
+  "updatedAt": "2026-12-08T02:17:39.903Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020482",
-      "strEvent": "New York Islanders vs Colorado Avalanche",
-      "strHomeTeam": "New York Islanders",
-      "strAwayTeam": "Colorado Avalanche",
-      "dateEvent": "2026-12-07",
-      "strTime": "18:00:00",
-      "strTimestamp": "2026-12-07T18:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "UBS Arena",
-      "strStatus": "NS",
-      "strTVStation": "ALT, MSGSN, NHLN, SN+",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
-      "source": "scraped",
-      "sourceEventId": "2026020482",
-      "idHomeTeam": "134841",
-      "idAwayTeam": "134855"
-    },
     {
       "idEvent": "nhl-2026020491",
       "strEvent": "St. Louis Blues vs Colorado Avalanche",

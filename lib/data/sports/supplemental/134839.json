@@ -1,26 +1,8 @@
 {
   "teamId": "134839",
   "teamName": "Columbus Blue Jackets",
-  "updatedAt": "2026-12-05T20:41:11.860Z",
+  "updatedAt": "2026-12-08T02:17:39.903Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020483",
-      "strEvent": "Tampa Bay Lightning vs Columbus Blue Jackets",
-      "strHomeTeam": "Tampa Bay Lightning",
-      "strAwayTeam": "Columbus Blue Jackets",
-      "dateEvent": "2026-12-07",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-08T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Benchmark International Arena",
-      "strStatus": "NS",
-      "strTVStation": "CBJHN, CBJNHL, SN+, TVAS, The Spot, WWHO",
-      "updatedAt": "2026-11-05T20:04:56.166Z",
-      "source": "scraped",
-      "sourceEventId": "2026020483",
-      "idHomeTeam": "134836",
-      "idAwayTeam": "134839"
-    },
     {
       "idEvent": "nhl-2026020505",
       "strEvent": "Columbus Blue Jackets vs Minnesota Wild",

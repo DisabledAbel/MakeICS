@@ -1,26 +1,8 @@
 {
   "teamId": "134836",
   "teamName": "Tampa Bay Lightning",
-  "updatedAt": "2026-12-06T07:47:40.716Z",
+  "updatedAt": "2026-12-08T02:17:39.903Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020483",
-      "strEvent": "Tampa Bay Lightning vs Columbus Blue Jackets",
-      "strHomeTeam": "Tampa Bay Lightning",
-      "strAwayTeam": "Columbus Blue Jackets",
-      "dateEvent": "2026-12-07",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-08T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Benchmark International Arena",
-      "strStatus": "NS",
-      "strTVStation": "CBJHN, CBJNHL, SN+, TVAS, The Spot, WWHO",
-      "updatedAt": "2026-11-05T20:04:56.166Z",
-      "source": "scraped",
-      "sourceEventId": "2026020483",
-      "idHomeTeam": "134836",
-      "idAwayTeam": "134839"
-    },
     {
       "idEvent": "nhl-2026020502",
       "strEvent": "Tampa Bay Lightning vs Boston Bruins",

@@ -1,26 +1,8 @@
 {
   "teamId": "134840",
   "teamName": "New Jersey Devils",
-  "updatedAt": "2026-12-05T20:41:11.860Z",
+  "updatedAt": "2026-12-08T02:17:39.903Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020484",
-      "strEvent": "New York Rangers vs New Jersey Devils",
-      "strHomeTeam": "New York Rangers",
-      "strAwayTeam": "New Jersey Devils",
-      "dateEvent": "2026-12-07",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-08T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": "MSG, MSGSN, NHLN",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
-      "source": "scraped",
-      "sourceEventId": "2026020484",
-      "idHomeTeam": "134842",
-      "idAwayTeam": "134840"
-    },
     {
       "idEvent": "nhl-2026020496",
       "strEvent": "New Jersey Devils vs Detroit Red Wings",
