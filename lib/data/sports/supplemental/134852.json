@@ -1,7 +1,7 @@
 {
   "teamId": "134852",
   "teamName": "Los Angeles Kings",
-  "updatedAt": "2026-12-06T07:47:40.716Z",
+  "updatedAt": "2026-12-09T11:40:38.691Z",
   "events": [
     {
       "idEvent": "nhl-2026020498",
@@ -446,8 +446,8 @@
       "strLeague": "NHL",
       "strVenue": "Xfinity Mobile Arena",
       "strStatus": "NS",
-      "strTVStation": "Disney+, ESPN+, HULU",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "Disney+, ESPN+, HULU, SN+",
+      "updatedAt": "2026-12-09T11:40:38.691Z",
       "source": "scraped",
       "sourceEventId": "2026020850",
       "idHomeTeam": "134843",

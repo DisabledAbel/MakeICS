@@ -1,26 +1,8 @@
 {
   "teamId": "134838",
   "teamName": "Carolina Hurricanes",
-  "updatedAt": "2026-12-06T07:47:40.716Z",
+  "updatedAt": "2026-12-09T11:40:38.691Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020490",
-      "strEvent": "Carolina Hurricanes vs New York Rangers",
-      "strHomeTeam": "Carolina Hurricanes",
-      "strAwayTeam": "New York Rangers",
-      "dateEvent": "2026-12-08",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-09T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Lenovo Center",
-      "strStatus": "NS",
-      "strTVStation": "CARNHL, HHN, MSG",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020490",
-      "idHomeTeam": "134838",
-      "idAwayTeam": "134842"
-    },
     {
       "idEvent": "nhl-2026020512",
       "strEvent": "Carolina Hurricanes vs New York Islanders",
@@ -428,8 +410,8 @@
       "strLeague": "NHL",
       "strVenue": "Lenovo Center",
       "strStatus": "NS",
-      "strTVStation": "HBO MAX, SN+, TNT, truTV",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "HBO MAX, TNT, truTV",
+      "updatedAt": "2026-12-09T11:40:38.691Z",
       "source": "scraped",
       "sourceEventId": "2026020851",
       "idHomeTeam": "134838",

@@ -1,26 +1,8 @@
 {
   "teamId": "134842",
   "teamName": "New York Rangers",
-  "updatedAt": "2026-12-08T02:17:39.903Z",
+  "updatedAt": "2026-12-09T11:40:38.691Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020490",
-      "strEvent": "Carolina Hurricanes vs New York Rangers",
-      "strHomeTeam": "Carolina Hurricanes",
-      "strAwayTeam": "New York Rangers",
-      "dateEvent": "2026-12-08",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-09T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Lenovo Center",
-      "strStatus": "NS",
-      "strTVStation": "CARNHL, HHN, MSG",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020490",
-      "idHomeTeam": "134838",
-      "idAwayTeam": "134842"
-    },
     {
       "idEvent": "nhl-2026020510",
       "strEvent": "Detroit Red Wings vs New York Rangers",

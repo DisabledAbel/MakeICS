@@ -1,26 +1,8 @@
 {
   "teamId": "134844",
   "teamName": "Pittsburgh Penguins",
-  "updatedAt": "2026-12-06T20:42:11.924Z",
+  "updatedAt": "2026-12-09T11:40:38.691Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020489",
-      "strEvent": "Pittsburgh Penguins vs Chicago Blackhawks",
-      "strHomeTeam": "Pittsburgh Penguins",
-      "strAwayTeam": "Chicago Blackhawks",
-      "dateEvent": "2026-12-08",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-09T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "PPG Paints Arena",
-      "strStatus": "NS",
-      "strTVStation": "CHSN, SN+, SN-PIT, TVAS",
-      "updatedAt": "2026-11-25T21:49:19.214Z",
-      "source": "scraped",
-      "sourceEventId": "2026020489",
-      "idHomeTeam": "134844",
-      "idAwayTeam": "134854"
-    },
     {
       "idEvent": "nhl-2026020503",
       "strEvent": "Florida Panthers vs Pittsburgh Penguins",

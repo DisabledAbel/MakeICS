@@ -1,26 +1,8 @@
 {
   "teamId": "134835",
   "teamName": "Ottawa Senators",
-  "updatedAt": "2026-12-07T08:33:02.154Z",
+  "updatedAt": "2026-12-09T11:40:38.691Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020487",
-      "strEvent": "Ottawa Senators vs Anaheim Ducks",
-      "strHomeTeam": "Ottawa Senators",
-      "strAwayTeam": "Anaheim Ducks",
-      "dateEvent": "2026-12-08",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-09T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Canadian Tire Centre",
-      "strStatus": "NS",
-      "strTVStation": "Prime Video, RDS2, TSN5",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020487",
-      "idHomeTeam": "134835",
-      "idAwayTeam": "134846"
-    },
     {
       "idEvent": "nhl-2026020501",
       "strEvent": "Ottawa Senators vs Vegas Golden Knights",

@@ -1,26 +1,8 @@
 {
   "teamId": "134855",
   "teamName": "Colorado Avalanche",
-  "updatedAt": "2026-12-08T02:17:39.903Z",
+  "updatedAt": "2026-12-09T11:40:38.691Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020491",
-      "strEvent": "St. Louis Blues vs Colorado Avalanche",
-      "strHomeTeam": "St. Louis Blues",
-      "strAwayTeam": "Colorado Avalanche",
-      "dateEvent": "2026-12-08",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-09T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Enterprise Center",
-      "strStatus": "NS",
-      "strTVStation": "Disney+, ESPN+, HULU",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020491",
-      "idHomeTeam": "134859",
-      "idAwayTeam": "134855"
-    },
     {
       "idEvent": "nhl-2026020524",
       "strEvent": "Colorado Avalanche vs Washington Capitals",

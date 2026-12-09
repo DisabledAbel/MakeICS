@@ -1,26 +1,8 @@
 {
   "teamId": "134833",
   "teamName": "Florida Panthers",
-  "updatedAt": "2026-12-05T20:41:11.860Z",
+  "updatedAt": "2026-12-09T11:40:38.691Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020488",
-      "strEvent": "Florida Panthers vs Boston Bruins",
-      "strHomeTeam": "Florida Panthers",
-      "strAwayTeam": "Boston Bruins",
-      "dateEvent": "2026-12-08",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-09T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Amerant Bank Arena",
-      "strStatus": "NS",
-      "strTVStation": "NESN, SCRIPPS, SN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020488",
-      "idHomeTeam": "134833",
-      "idAwayTeam": "134830"
-    },
     {
       "idEvent": "nhl-2026020503",
       "strEvent": "Florida Panthers vs Pittsburgh Penguins",

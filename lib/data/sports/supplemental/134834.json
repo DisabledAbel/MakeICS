@@ -1,26 +1,8 @@
 {
   "teamId": "134834",
   "teamName": "Montreal Canadiens",
-  "updatedAt": "2026-12-07T08:33:02.154Z",
+  "updatedAt": "2026-12-09T11:40:38.691Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020486",
-      "strEvent": "Montreal Canadiens vs Vegas Golden Knights",
-      "strHomeTeam": "Montreal Canadiens",
-      "strAwayTeam": "Vegas Golden Knights",
-      "dateEvent": "2026-12-08",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-09T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Centre Bell",
-      "strStatus": "NS",
-      "strTVStation": "RDS, SCRIPPS, TSN2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020486",
-      "idHomeTeam": "134834",
-      "idAwayTeam": "135913"
-    },
     {
       "idEvent": "nhl-2026020500",
       "strEvent": "Montreal Canadiens vs Anaheim Ducks",
