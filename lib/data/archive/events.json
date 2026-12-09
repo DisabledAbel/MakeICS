@@ -33655,6 +33655,52 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:scraped-espn-401937079",
+      "uid": "sportsdb-scraped-espn-401937079@makeics.local",
+      "source": "lib/data/sports/supplemental/134860.json",
+      "record": {
+        "idEvent": "scraped-espn-401937079",
+        "strEvent": "Atlanta Hawks vs Boston Celtics",
+        "strHomeTeam": "Atlanta Hawks",
+        "strAwayTeam": "Boston Celtics",
+        "dateEvent": "2026-12-08",
+        "strTime": "00:00:00",
+        "strTimestamp": "2026-12-09T00:00:00Z",
+        "strLeague": "NBA",
+        "strVenue": "State Farm Arena",
+        "strStatus": "NS",
+        "strTVStation": "Prime Video",
+        "updatedAt": "2026-12-06T05:55:55.532Z",
+        "source": "scraped",
+        "idHomeTeam": "134880",
+        "idAwayTeam": "134860"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:scraped-espn-401937080",
+      "uid": "sportsdb-scraped-espn-401937080@makeics.local",
+      "source": "lib/data/sports/supplemental/134877.json",
+      "record": {
+        "idEvent": "scraped-espn-401937080",
+        "strEvent": "Memphis Grizzlies vs San Antonio Spurs",
+        "strHomeTeam": "Memphis Grizzlies",
+        "strAwayTeam": "San Antonio Spurs",
+        "dateEvent": "2026-12-08",
+        "strTime": "02:30:00",
+        "strTimestamp": "2026-12-09T02:30:00Z",
+        "strLeague": "NBA",
+        "strVenue": "FedExForum",
+        "strStatus": "NS",
+        "strTVStation": "Prime Video",
+        "updatedAt": "2026-12-06T05:55:55.532Z",
+        "source": "scraped",
+        "idHomeTeam": "134877",
+        "idAwayTeam": "134879"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-espn-401937096",
       "uid": "sportsdb-scraped-espn-401937096@makeics.local",
       "source": "lib/data/sports/supplemental/134868.json",
