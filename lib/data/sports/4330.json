@@ -4769,8 +4769,8 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
-      "strPostponed": "no",
+      "strStatus": "PST",
+      "strPostponed": "yes",
       "strLocked": "unlocked"
     },
     {
@@ -4859,8 +4859,8 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
-      "strPostponed": "no",
+      "strStatus": "PST",
+      "strPostponed": "yes",
       "strLocked": "unlocked"
     },
     {
