@@ -1,26 +1,8 @@
 {
   "teamId": "134856",
   "teamName": "Dallas Stars",
-  "updatedAt": "2026-12-06T07:47:40.716Z",
+  "updatedAt": "2026-12-10T03:18:54.592Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020497",
-      "strEvent": "Dallas Stars vs Toronto Maple Leafs",
-      "strHomeTeam": "Dallas Stars",
-      "strAwayTeam": "Toronto Maple Leafs",
-      "dateEvent": "2026-12-09",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-10T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "American Airlines Center",
-      "strStatus": "NS",
-      "strTVStation": "KDFI, Prime, Prime Video",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020497",
-      "idHomeTeam": "134856",
-      "idAwayTeam": "134837"
-    },
     {
       "idEvent": "nhl-2026020523",
       "strEvent": "Dallas Stars vs St. Louis Blues",

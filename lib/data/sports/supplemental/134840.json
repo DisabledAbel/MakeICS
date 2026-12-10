@@ -1,26 +1,8 @@
 {
   "teamId": "134840",
   "teamName": "New Jersey Devils",
-  "updatedAt": "2026-12-09T11:40:38.691Z",
+  "updatedAt": "2026-12-10T03:18:54.592Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020496",
-      "strEvent": "New Jersey Devils vs Detroit Red Wings",
-      "strHomeTeam": "New Jersey Devils",
-      "strAwayTeam": "Detroit Red Wings",
-      "dateEvent": "2026-12-09",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-10T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Prudential Center",
-      "strStatus": "NS",
-      "strTVStation": "HBO MAX, TNT, truTV",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020496",
-      "idHomeTeam": "134840",
-      "idAwayTeam": "134832"
-    },
     {
       "idEvent": "nhl-2026020514",
       "strEvent": "Boston Bruins vs New Jersey Devils",
