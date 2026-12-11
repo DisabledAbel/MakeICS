@@ -104146,6 +104146,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac208212-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac208212-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134920.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac208212-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "New England Patriots vs Minnesota Vikings",
+        "strHomeTeam": "New England Patriots",
+        "strAwayTeam": "Minnesota Vikings",
+        "dateEvent": "2026-12-11",
+        "strTime": "01:15:00Z",
+        "strTimestamp": "2026-12-11T01:15:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Gillette Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac208bad-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac208bad-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134924.json",

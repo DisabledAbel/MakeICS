@@ -1,24 +1,10 @@
 {
   "teamId": "134920",
   "teamName": "New England Patriots",
-  "updatedAt": "2026-12-10T03:05:11.297Z",
+  "updatedAt": "2026-12-11T05:54:38.134Z",
   "generatedAt": "2026-07-18T06:13:33.253Z",
   "generateAt": "2026-07-18T06:13:33.253Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac208212-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "New England Patriots vs Minnesota Vikings",
-      "strHomeTeam": "New England Patriots",
-      "strAwayTeam": "Minnesota Vikings",
-      "dateEvent": "2026-12-11",
-      "strTime": "01:15:00Z",
-      "strTimestamp": "2026-12-11T01:15:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Gillette Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac7f6aff-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Kansas City Chiefs vs New England Patriots",
@@ -28,7 +14,7 @@
       "strTime": "01:15:00Z",
       "strTimestamp": "2026-12-22T01:15:00Z",
       "strLeague": "NFL",
-      "strVenue": "TBD",
+      "strVenue": null,
       "strTVStation": null,
       "strStatus": "NS",
       "source": "sportsdataverse"
