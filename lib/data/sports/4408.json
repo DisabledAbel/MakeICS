@@ -4319,7 +4319,7 @@
       "strMap": null,
       "strTweet1": null,
       "strVideo": null,
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -4364,7 +4364,7 @@
       "strMap": null,
       "strTweet1": null,
       "strVideo": null,
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -5181,7 +5181,7 @@
     {
       "idEvent": "2571840",
       "idAPIfootball": "513105",
-      "strTimestamp": "2026-12-20T17:00:00",
+      "strTimestamp": "2026-12-20T11:30:00",
       "strEvent": "Baskonia vs BC Andorra",
       "strEventAlternate": "BC Andorra @ Baskonia",
       "strFilename": "Spanish Liga ACB 2026-12-20 Baskonia vs BC Andorra",
@@ -5199,7 +5199,7 @@
       "strWeather": null,
       "dateEvent": "2026-12-20",
       "dateEventLocal": null,
-      "strTime": "17:00:00",
+      "strTime": "11:30:00",
       "strTimeLocal": null,
       "strGroup": null,
       "idHomeTeam": "135088",
@@ -13409,7 +13409,7 @@
       "strMap": null,
       "strTweet1": null,
       "strVideo": null,
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -13454,7 +13454,7 @@
       "strMap": null,
       "strTweet1": null,
       "strVideo": null,
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -13499,7 +13499,7 @@
       "strMap": null,
       "strTweet1": null,
       "strVideo": null,
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -13544,7 +13544,7 @@
       "strMap": null,
       "strTweet1": null,
       "strVideo": null,
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -13589,7 +13589,7 @@
       "strMap": null,
       "strTweet1": null,
       "strVideo": null,
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -13634,7 +13634,7 @@
       "strMap": null,
       "strTweet1": null,
       "strVideo": null,
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -13679,7 +13679,7 @@
       "strMap": null,
       "strTweet1": null,
       "strVideo": null,
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -13724,7 +13724,7 @@
       "strMap": null,
       "strTweet1": null,
       "strVideo": null,
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -13769,7 +13769,7 @@
       "strMap": null,
       "strTweet1": null,
       "strVideo": null,
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "unlocked"
     }

@@ -22228,8 +22228,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=pAI_xUV3GBw",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -22273,8 +22273,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=aPgt_hTVn4Y",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -22318,8 +22318,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=0bANDZHdbNc",
+      "strStatus": "AOT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -22363,8 +22363,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=OG_l5RrNa3A",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -22408,8 +22408,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=ZbPwmu9Og-4",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -22453,8 +22453,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=-Sp8OaXW5F8",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -22498,8 +22498,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=4aZEYrH9Tho",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -22543,8 +22543,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=63TUg4WN1AI",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -22588,8 +22588,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=-_pDhCFm07U",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -22633,8 +22633,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=Myr_V7ATuis",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -22678,8 +22678,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=0rqfHO0o3yU",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -37491,7 +37491,7 @@
     {
       "idEvent": "2592338",
       "idAPIfootball": "445452",
-      "strTimestamp": "2027-01-29T01:00:00",
+      "strTimestamp": "2027-01-29T02:00:00",
       "strEvent": "Edmonton Oilers vs New Jersey Devils",
       "strEventAlternate": "New Jersey Devils @ Edmonton Oilers",
       "strFilename": "NHL 2027-01-29 Edmonton Oilers vs New Jersey Devils",
@@ -37509,7 +37509,7 @@
       "strWeather": null,
       "dateEvent": "2027-01-29",
       "dateEventLocal": null,
-      "strTime": "01:00:00",
+      "strTime": "02:00:00",
       "strTimeLocal": null,
       "strGroup": null,
       "idHomeTeam": "134849",
@@ -37581,7 +37581,7 @@
     {
       "idEvent": "2592340",
       "idAPIfootball": "445454",
-      "strTimestamp": "2027-01-29T02:00:00",
+      "strTimestamp": "2027-01-29T01:00:00",
       "strEvent": "Minnesota Wild vs Seattle Kraken",
       "strEventAlternate": "Seattle Kraken @ Minnesota Wild",
       "strFilename": "NHL 2027-01-29 Minnesota Wild vs Seattle Kraken",
@@ -37599,7 +37599,7 @@
       "strWeather": null,
       "dateEvent": "2027-01-29",
       "dateEventLocal": null,
-      "strTime": "02:00:00",
+      "strTime": "01:00:00",
       "strTimeLocal": null,
       "strGroup": null,
       "idHomeTeam": "134857",
@@ -57059,7 +57059,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57104,7 +57104,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57149,7 +57149,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57194,7 +57194,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57239,7 +57239,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57284,7 +57284,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57329,7 +57329,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57374,7 +57374,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57419,7 +57419,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57464,7 +57464,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57509,7 +57509,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57554,7 +57554,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57599,7 +57599,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57644,7 +57644,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57689,7 +57689,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57734,7 +57734,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57779,7 +57779,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57824,7 +57824,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57869,7 +57869,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57914,7 +57914,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -57959,7 +57959,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58004,7 +58004,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58049,7 +58049,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58094,7 +58094,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58139,7 +58139,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58184,7 +58184,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58229,7 +58229,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58274,7 +58274,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58319,7 +58319,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58364,7 +58364,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58409,7 +58409,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58454,7 +58454,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58499,7 +58499,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58544,7 +58544,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58589,7 +58589,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58634,7 +58634,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58679,7 +58679,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     },
@@ -58724,7 +58724,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "CANC",
       "strPostponed": "no",
       "strLocked": "locked"
     }
