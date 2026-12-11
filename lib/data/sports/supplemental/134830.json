@@ -1,26 +1,8 @@
 {
   "teamId": "134830",
   "teamName": "Boston Bruins",
-  "updatedAt": "2026-12-09T11:40:38.691Z",
+  "updatedAt": "2026-12-11T15:22:40.717Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020502",
-      "strEvent": "Tampa Bay Lightning vs Boston Bruins",
-      "strHomeTeam": "Tampa Bay Lightning",
-      "strAwayTeam": "Boston Bruins",
-      "dateEvent": "2026-12-10",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-11T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Benchmark International Arena",
-      "strStatus": "NS",
-      "strTVStation": "NESN, TVAS, The Spot",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020502",
-      "idHomeTeam": "134836",
-      "idAwayTeam": "134830"
-    },
     {
       "idEvent": "nhl-2026020514",
       "strEvent": "Boston Bruins vs New Jersey Devils",

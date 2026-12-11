@@ -1,26 +1,8 @@
 {
   "teamId": "134831",
   "teamName": "Buffalo Sabres",
-  "updatedAt": "2026-12-07T08:33:02.154Z",
+  "updatedAt": "2026-12-11T15:22:40.717Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020499",
-      "strEvent": "Buffalo Sabres vs Edmonton Oilers",
-      "strHomeTeam": "Buffalo Sabres",
-      "strAwayTeam": "Edmonton Oilers",
-      "dateEvent": "2026-12-10",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-11T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "KeyBank Center",
-      "strStatus": "NS",
-      "strTVStation": "MSG-B, SNW",
-      "updatedAt": "2026-12-04T20:58:53.527Z",
-      "source": "scraped",
-      "sourceEventId": "2026020499",
-      "idHomeTeam": "134831",
-      "idAwayTeam": "134849"
-    },
     {
       "idEvent": "nhl-2026020518",
       "strEvent": "Buffalo Sabres vs Anaheim Ducks",

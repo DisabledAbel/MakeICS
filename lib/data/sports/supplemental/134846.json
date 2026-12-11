@@ -1,26 +1,8 @@
 {
   "teamId": "134846",
   "teamName": "Anaheim Ducks",
-  "updatedAt": "2026-12-09T11:40:38.691Z",
+  "updatedAt": "2026-12-11T15:22:40.717Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020500",
-      "strEvent": "Montreal Canadiens vs Anaheim Ducks",
-      "strHomeTeam": "Montreal Canadiens",
-      "strAwayTeam": "Anaheim Ducks",
-      "dateEvent": "2026-12-10",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-11T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Centre Bell",
-      "strStatus": "NS",
-      "strTVStation": "FOXLA+, Prime Video, RDS, TSN2",
-      "updatedAt": "2026-10-15T21:31:03.866Z",
-      "source": "scraped",
-      "sourceEventId": "2026020500",
-      "idHomeTeam": "134834",
-      "idAwayTeam": "134846"
-    },
     {
       "idEvent": "nhl-2026020518",
       "strEvent": "Buffalo Sabres vs Anaheim Ducks",

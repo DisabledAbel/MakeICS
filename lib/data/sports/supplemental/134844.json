@@ -1,26 +1,8 @@
 {
   "teamId": "134844",
   "teamName": "Pittsburgh Penguins",
-  "updatedAt": "2026-12-09T11:40:38.691Z",
+  "updatedAt": "2026-12-11T15:22:40.717Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020503",
-      "strEvent": "Florida Panthers vs Pittsburgh Penguins",
-      "strHomeTeam": "Florida Panthers",
-      "strAwayTeam": "Pittsburgh Penguins",
-      "dateEvent": "2026-12-10",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-11T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Amerant Bank Arena",
-      "strStatus": "NS",
-      "strTVStation": "ESPN, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020503",
-      "idHomeTeam": "134833",
-      "idAwayTeam": "134844"
-    },
     {
       "idEvent": "nhl-2026020516",
       "strEvent": "Tampa Bay Lightning vs Pittsburgh Penguins",

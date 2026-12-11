@@ -1,26 +1,8 @@
 {
   "teamId": "134850",
   "teamName": "Vancouver Canucks",
-  "updatedAt": "2026-12-08T02:17:39.903Z",
+  "updatedAt": "2026-12-11T15:22:40.717Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020508",
-      "strEvent": "Vancouver Canucks vs Nashville Predators",
-      "strHomeTeam": "Vancouver Canucks",
-      "strAwayTeam": "Nashville Predators",
-      "dateEvent": "2026-12-10",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-11T02:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Rogers Arena",
-      "strStatus": "NS",
-      "strTVStation": "SCRIPPS, SNP",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020508",
-      "idHomeTeam": "134850",
-      "idAwayTeam": "134858"
-    },
     {
       "idEvent": "nhl-2026020525",
       "strEvent": "Los Angeles Kings vs Vancouver Canucks",
