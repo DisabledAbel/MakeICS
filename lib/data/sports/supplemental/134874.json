@@ -1,25 +1,8 @@
 {
   "teamId": "134874",
   "teamName": "Milwaukee Bucks",
-  "updatedAt": "2026-12-06T23:57:13.950Z",
+  "updatedAt": "2026-12-11T08:55:08.534Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937112",
-      "strEvent": "Milwaukee Bucks vs Toronto Raptors",
-      "strHomeTeam": "Milwaukee Bucks",
-      "strAwayTeam": "Toronto Raptors",
-      "dateEvent": "2026-12-10",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-11T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Fiserv Forum",
-      "strStatus": "NS",
-      "strTVStation": "MyMi",
-      "updatedAt": "2026-12-03T06:19:11.192Z",
-      "source": "scraped",
-      "idHomeTeam": "134874",
-      "idAwayTeam": "134864"
-    },
     {
       "idEvent": "scraped-espn-401910090",
       "strEvent": "Memphis Grizzlies vs Milwaukee Bucks",

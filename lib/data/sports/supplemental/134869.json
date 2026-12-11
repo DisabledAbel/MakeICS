@@ -1,25 +1,8 @@
 {
   "teamId": "134869",
   "teamName": "Sacramento Kings",
-  "updatedAt": "2026-12-07T07:11:02.990Z",
+  "updatedAt": "2026-12-11T08:55:08.534Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937116",
-      "strEvent": "Sacramento Kings vs Minnesota Timberwolves",
-      "strHomeTeam": "Sacramento Kings",
-      "strAwayTeam": "Minnesota Timberwolves",
-      "dateEvent": "2026-12-10",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-11T03:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Golden 1 Center",
-      "strStatus": "NS",
-      "strTVStation": "DAZN MIN",
-      "updatedAt": "2026-11-28T23:23:23.030Z",
-      "source": "scraped",
-      "idHomeTeam": "134869",
-      "idAwayTeam": "134886"
-    },
     {
       "idEvent": "scraped-espn-401910103",
       "strEvent": "Sacramento Kings vs New Orleans Pelicans",

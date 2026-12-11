@@ -1,25 +1,8 @@
 {
   "teamId": "134888",
   "teamName": "Portland Trail Blazers",
-  "updatedAt": "2026-12-07T07:11:02.990Z",
+  "updatedAt": "2026-12-11T08:55:08.534Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401938765",
-      "strEvent": "Dallas Mavericks vs Portland Trail Blazers",
-      "strHomeTeam": "Dallas Mavericks",
-      "strAwayTeam": "Portland Trail Blazers",
-      "dateEvent": "2026-12-10",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-11T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "American Airlines Center",
-      "strStatus": "NS",
-      "strTVStation": "KFAA-TV",
-      "updatedAt": "2026-12-07T07:11:02.990Z",
-      "source": "scraped",
-      "idHomeTeam": "134875",
-      "idAwayTeam": "134888"
-    },
     {
       "idEvent": "scraped-espn-401910097",
       "strEvent": "Portland Trail Blazers vs Atlanta Hawks",

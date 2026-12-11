@@ -1,25 +1,8 @@
 {
   "teamId": "134889",
   "teamName": "Utah Jazz",
-  "updatedAt": "2026-12-06T23:57:13.950Z",
+  "updatedAt": "2026-12-11T08:55:08.534Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937115",
-      "strEvent": "Los Angeles Lakers vs Utah Jazz",
-      "strHomeTeam": "Los Angeles Lakers",
-      "strAwayTeam": "Utah Jazz",
-      "dateEvent": "2026-12-10",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-11T03:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "crypto.com Arena",
-      "strStatus": "NS",
-      "strTVStation": "Spectrum Sports Net",
-      "updatedAt": "2026-11-28T23:23:23.030Z",
-      "source": "scraped",
-      "idHomeTeam": "134867",
-      "idAwayTeam": "134889"
-    },
     {
       "idEvent": "scraped-espn-401910096",
       "strEvent": "Utah Jazz vs Denver Nuggets",

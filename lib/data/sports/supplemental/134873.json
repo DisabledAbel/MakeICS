@@ -1,25 +1,8 @@
 {
   "teamId": "134873",
   "teamName": "Indiana Pacers",
-  "updatedAt": "2026-12-08T01:19:21.884Z",
+  "updatedAt": "2026-12-11T08:55:08.534Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937109",
-      "strEvent": "Washington Wizards vs Indiana Pacers",
-      "strHomeTeam": "Washington Wizards",
-      "strAwayTeam": "Indiana Pacers",
-      "dateEvent": "2026-12-10",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-11T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Capital One Arena",
-      "strStatus": "NS",
-      "strTVStation": "MNMT",
-      "updatedAt": "2026-11-28T23:23:23.030Z",
-      "source": "scraped",
-      "idHomeTeam": "134884",
-      "idAwayTeam": "134873"
-    },
     {
       "idEvent": "scraped-espn-401910100",
       "strEvent": "Indiana Pacers vs Detroit Pistons",

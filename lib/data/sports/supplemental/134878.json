@@ -1,25 +1,8 @@
 {
   "teamId": "134878",
   "teamName": "New Orleans Pelicans",
-  "updatedAt": "2026-12-08T01:19:21.884Z",
+  "updatedAt": "2026-12-11T08:55:08.534Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937110",
-      "strEvent": "Brooklyn Nets vs New Orleans Pelicans",
-      "strHomeTeam": "Brooklyn Nets",
-      "strAwayTeam": "New Orleans Pelicans",
-      "dateEvent": "2026-12-10",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-11T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Barclays Center",
-      "strStatus": "NS",
-      "strTVStation": "DAZN (YES)",
-      "updatedAt": "2026-12-01T01:08:47.682Z",
-      "source": "scraped",
-      "idHomeTeam": "134861",
-      "idAwayTeam": "134878"
-    },
     {
       "idEvent": "scraped-espn-401910103",
       "strEvent": "Sacramento Kings vs New Orleans Pelicans",

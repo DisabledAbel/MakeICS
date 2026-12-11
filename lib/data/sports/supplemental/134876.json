@@ -1,25 +1,8 @@
 {
   "teamId": "134876",
   "teamName": "Houston Rockets",
-  "updatedAt": "2026-12-06T23:57:13.950Z",
+  "updatedAt": "2026-12-11T08:55:08.534Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937117",
-      "strEvent": "Los Angeles Clippers vs Houston Rockets",
-      "strHomeTeam": "Los Angeles Clippers",
-      "strAwayTeam": "Houston Rockets",
-      "dateEvent": "2026-12-10",
-      "strTime": "03:30:00",
-      "strTimestamp": "2026-12-11T03:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Intuit Dome",
-      "strStatus": "NS",
-      "strTVStation": "ClipperVision",
-      "updatedAt": "2026-12-02T01:17:42.045Z",
-      "source": "scraped",
-      "idHomeTeam": "134866",
-      "idAwayTeam": "134876"
-    },
     {
       "idEvent": "scraped-espn-401910101",
       "strEvent": "Chicago Bulls vs Houston Rockets",

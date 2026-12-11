@@ -1,25 +1,8 @@
 {
   "teamId": "134870",
   "teamName": "Chicago Bulls",
-  "updatedAt": "2026-12-08T01:19:21.884Z",
+  "updatedAt": "2026-12-11T08:55:08.534Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401937108",
-      "strEvent": "Orlando Magic vs Chicago Bulls",
-      "strHomeTeam": "Orlando Magic",
-      "strAwayTeam": "Chicago Bulls",
-      "dateEvent": "2026-12-10",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-11T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Kia Center",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-11-28T15:05:27.490Z",
-      "source": "scraped",
-      "idHomeTeam": "134883",
-      "idAwayTeam": "134870"
-    },
     {
       "idEvent": "scraped-espn-401910101",
       "strEvent": "Chicago Bulls vs Houston Rockets",
