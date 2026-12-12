@@ -1,26 +1,8 @@
 {
   "teamId": "134852",
   "teamName": "Los Angeles Kings",
-  "updatedAt": "2026-12-10T03:18:54.592Z",
+  "updatedAt": "2026-12-12T09:44:39.992Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020513",
-      "strEvent": "San Jose Sharks vs Los Angeles Kings",
-      "strHomeTeam": "San Jose Sharks",
-      "strAwayTeam": "Los Angeles Kings",
-      "dateEvent": "2026-12-11",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-12T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "SAP Center at San Jose",
-      "strStatus": "NS",
-      "strTVStation": "ABTV , NBCSCA, SN, TVAS",
-      "updatedAt": "2026-10-07T06:09:51.884Z",
-      "source": "scraped",
-      "sourceEventId": "2026020513",
-      "idHomeTeam": "134853",
-      "idAwayTeam": "134852"
-    },
     {
       "idEvent": "nhl-2026020525",
       "strEvent": "Los Angeles Kings vs Vancouver Canucks",

@@ -1,26 +1,8 @@
 {
   "teamId": "134832",
   "teamName": "Detroit Red Wings",
-  "updatedAt": "2026-12-10T03:18:54.592Z",
+  "updatedAt": "2026-12-12T09:44:39.992Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020510",
-      "strEvent": "Detroit Red Wings vs New York Rangers",
-      "strHomeTeam": "Detroit Red Wings",
-      "strAwayTeam": "New York Rangers",
-      "dateEvent": "2026-12-11",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-12T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Little Caesars Arena",
-      "strStatus": "NS",
-      "strTVStation": "DSN, MSG, NHLN, TVAS",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
-      "source": "scraped",
-      "sourceEventId": "2026020510",
-      "idHomeTeam": "134832",
-      "idAwayTeam": "134842"
-    },
     {
       "idEvent": "nhl-2026020521",
       "strEvent": "Detroit Red Wings vs Florida Panthers",

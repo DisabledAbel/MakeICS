@@ -1,26 +1,8 @@
 {
   "teamId": "134841",
   "teamName": "New York Islanders",
-  "updatedAt": "2026-12-11T15:22:40.717Z",
+  "updatedAt": "2026-12-12T09:44:39.992Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020512",
-      "strEvent": "Carolina Hurricanes vs New York Islanders",
-      "strHomeTeam": "Carolina Hurricanes",
-      "strAwayTeam": "New York Islanders",
-      "dateEvent": "2026-12-11",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-12T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Lenovo Center",
-      "strStatus": "NS",
-      "strTVStation": "CARNHL, HHN, MSGSN, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020512",
-      "idHomeTeam": "134838",
-      "idAwayTeam": "134841"
-    },
     {
       "idEvent": "nhl-2026020545",
       "strEvent": "Utah Mammoth vs New York Islanders",

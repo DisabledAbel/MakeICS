@@ -1,26 +1,8 @@
 {
   "teamId": "134843",
   "teamName": "Philadelphia Flyers",
-  "updatedAt": "2026-12-09T11:40:38.691Z",
+  "updatedAt": "2026-12-12T09:44:39.992Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020511",
-      "strEvent": "Philadelphia Flyers vs Calgary Flames",
-      "strHomeTeam": "Philadelphia Flyers",
-      "strAwayTeam": "Calgary Flames",
-      "dateEvent": "2026-12-11",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-12T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Xfinity Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBCSP, SN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020511",
-      "idHomeTeam": "134843",
-      "idAwayTeam": "134848"
-    },
     {
       "idEvent": "nhl-2026020532",
       "strEvent": "Philadelphia Flyers vs Florida Panthers",
