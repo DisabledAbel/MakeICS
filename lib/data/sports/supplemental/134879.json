@@ -1,25 +1,8 @@
 {
   "teamId": "134879",
   "teamName": "San Antonio Spurs",
-  "updatedAt": "2026-12-09T19:59:42.673Z",
+  "updatedAt": "2026-12-12T05:10:25.195Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401909456",
-      "strEvent": "Boston Celtics vs San Antonio Spurs",
-      "strHomeTeam": "Boston Celtics",
-      "strAwayTeam": "San Antonio Spurs",
-      "dateEvent": "2026-12-11",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-12T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Hinkle Fieldhouse",
-      "strStatus": "NS",
-      "strTVStation": "Prime Video",
-      "updatedAt": "2026-12-09T19:59:42.673Z",
-      "source": "scraped",
-      "idHomeTeam": "134860",
-      "idAwayTeam": "134879"
-    },
     {
       "idEvent": "scraped-espn-401910102",
       "strEvent": "San Antonio Spurs vs Los Angeles Clippers",

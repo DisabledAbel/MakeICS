@@ -28104,6 +28104,29 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:scraped-espn-401909456",
+      "uid": "sportsdb-scraped-espn-401909456@makeics.local",
+      "source": "lib/data/sports/supplemental/134860.json",
+      "record": {
+        "idEvent": "scraped-espn-401909456",
+        "strEvent": "Boston Celtics vs San Antonio Spurs",
+        "strHomeTeam": "Boston Celtics",
+        "strAwayTeam": "San Antonio Spurs",
+        "dateEvent": "2026-12-11",
+        "strTime": "01:00:00",
+        "strTimestamp": "2026-12-12T01:00:00Z",
+        "strLeague": "NBA",
+        "strVenue": "Hinkle Fieldhouse",
+        "strStatus": "NS",
+        "strTVStation": "Prime Video",
+        "updatedAt": "2026-12-09T19:59:42.673Z",
+        "source": "scraped",
+        "idHomeTeam": "134860",
+        "idAwayTeam": "134879"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-espn-401909834",
       "uid": "sportsdb-scraped-espn-401909834@makeics.local",
       "source": "lib/data/sports/supplemental/134880.json",
