@@ -1,26 +1,8 @@
 {
   "teamId": "134846",
   "teamName": "Anaheim Ducks",
-  "updatedAt": "2026-12-11T15:22:40.717Z",
+  "updatedAt": "2026-12-13T04:40:09.476Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020518",
-      "strEvent": "Buffalo Sabres vs Anaheim Ducks",
-      "strHomeTeam": "Buffalo Sabres",
-      "strAwayTeam": "Anaheim Ducks",
-      "dateEvent": "2026-12-12",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-13T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "KeyBank Center",
-      "strStatus": "NS",
-      "strTVStation": "FOXLA+, MSG-B, Prime Video",
-      "updatedAt": "2026-10-15T21:31:03.866Z",
-      "source": "scraped",
-      "sourceEventId": "2026020518",
-      "idHomeTeam": "134831",
-      "idAwayTeam": "134846"
-    },
     {
       "idEvent": "nhl-2026020529",
       "strEvent": "Toronto Maple Leafs vs Anaheim Ducks",

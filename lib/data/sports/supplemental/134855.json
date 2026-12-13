@@ -1,26 +1,8 @@
 {
   "teamId": "134855",
   "teamName": "Colorado Avalanche",
-  "updatedAt": "2026-12-09T11:40:38.691Z",
+  "updatedAt": "2026-12-13T04:40:09.476Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020524",
-      "strEvent": "Colorado Avalanche vs Washington Capitals",
-      "strHomeTeam": "Colorado Avalanche",
-      "strAwayTeam": "Washington Capitals",
-      "dateEvent": "2026-12-12",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-13T02:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Ball Arena",
-      "strStatus": "NS",
-      "strTVStation": "ALT2, KTVD, MNMT2, TVAS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020524",
-      "idHomeTeam": "134855",
-      "idAwayTeam": "134845"
-    },
     {
       "idEvent": "nhl-2026020534",
       "strEvent": "Colorado Avalanche vs Utah Mammoth",

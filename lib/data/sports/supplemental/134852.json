@@ -1,26 +1,8 @@
 {
   "teamId": "134852",
   "teamName": "Los Angeles Kings",
-  "updatedAt": "2026-12-12T09:44:39.992Z",
+  "updatedAt": "2026-12-13T04:40:09.476Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020525",
-      "strEvent": "Los Angeles Kings vs Vancouver Canucks",
-      "strHomeTeam": "Los Angeles Kings",
-      "strAwayTeam": "Vancouver Canucks",
-      "dateEvent": "2026-12-12",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-13T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Crypto.com Arena",
-      "strStatus": "NS",
-      "strTVStation": "ABTV , SN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020525",
-      "idHomeTeam": "134852",
-      "idAwayTeam": "134850"
-    },
     {
       "idEvent": "nhl-2026020538",
       "strEvent": "Detroit Red Wings vs Los Angeles Kings",

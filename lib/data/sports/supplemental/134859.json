@@ -1,26 +1,8 @@
 {
   "teamId": "134859",
   "teamName": "St. Louis Blues",
-  "updatedAt": "2026-12-11T15:22:40.717Z",
+  "updatedAt": "2026-12-13T04:40:09.476Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020523",
-      "strEvent": "Dallas Stars vs St. Louis Blues",
-      "strHomeTeam": "Dallas Stars",
-      "strAwayTeam": "St. Louis Blues",
-      "dateEvent": "2026-12-12",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-13T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "American Airlines Center",
-      "strStatus": "NS",
-      "strTVStation": "BN+, Prime Video, STLNHL",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020523",
-      "idHomeTeam": "134856",
-      "idAwayTeam": "134859"
-    },
     {
       "idEvent": "nhl-2026020530",
       "strEvent": "St. Louis Blues vs Tampa Bay Lightning",

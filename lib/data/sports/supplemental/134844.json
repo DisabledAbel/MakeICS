@@ -1,26 +1,8 @@
 {
   "teamId": "134844",
   "teamName": "Pittsburgh Penguins",
-  "updatedAt": "2026-12-11T15:22:40.717Z",
+  "updatedAt": "2026-12-13T04:40:09.476Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020516",
-      "strEvent": "Tampa Bay Lightning vs Pittsburgh Penguins",
-      "strHomeTeam": "Tampa Bay Lightning",
-      "strAwayTeam": "Pittsburgh Penguins",
-      "dateEvent": "2026-12-12",
-      "strTime": "20:30:00",
-      "strTimestamp": "2026-12-12T20:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Benchmark International Arena",
-      "strStatus": "NS",
-      "strTVStation": "SN-PIT, TVAS, The Spot",
-      "updatedAt": "2026-10-07T06:09:51.884Z",
-      "source": "scraped",
-      "sourceEventId": "2026020516",
-      "idHomeTeam": "134836",
-      "idAwayTeam": "134844"
-    },
     {
       "idEvent": "nhl-2026020540",
       "strEvent": "Pittsburgh Penguins vs Tampa Bay Lightning",

@@ -1,26 +1,8 @@
 {
   "teamId": "134833",
   "teamName": "Florida Panthers",
-  "updatedAt": "2026-12-11T15:22:40.717Z",
+  "updatedAt": "2026-12-13T04:40:09.476Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020521",
-      "strEvent": "Detroit Red Wings vs Florida Panthers",
-      "strHomeTeam": "Detroit Red Wings",
-      "strAwayTeam": "Florida Panthers",
-      "dateEvent": "2026-12-12",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-13T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Little Caesars Arena",
-      "strStatus": "NS",
-      "strTVStation": "DSN, SCRIPPS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020521",
-      "idHomeTeam": "134832",
-      "idAwayTeam": "134833"
-    },
     {
       "idEvent": "nhl-2026020532",
       "strEvent": "Philadelphia Flyers vs Florida Panthers",

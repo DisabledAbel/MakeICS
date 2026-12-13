@@ -1,26 +1,8 @@
 {
   "teamId": "134854",
   "teamName": "Chicago Blackhawks",
-  "updatedAt": "2026-12-11T15:22:40.717Z",
+  "updatedAt": "2026-12-13T04:40:09.476Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020522",
-      "strEvent": "Chicago Blackhawks vs Utah Mammoth",
-      "strHomeTeam": "Chicago Blackhawks",
-      "strAwayTeam": "Utah Mammoth",
-      "dateEvent": "2026-12-12",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-13T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "United Center",
-      "strStatus": "NS",
-      "strTVStation": "CHSN, Mammoth+, Utah16",
-      "updatedAt": "2026-10-12T15:42:26.679Z",
-      "source": "scraped",
-      "sourceEventId": "2026020522",
-      "idHomeTeam": "134854",
-      "idAwayTeam": "148494"
-    },
     {
       "idEvent": "nhl-2026020560",
       "strEvent": "Ottawa Senators vs Chicago Blackhawks",
