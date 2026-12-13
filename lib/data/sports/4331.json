@@ -4903,8 +4903,8 @@
       "strBanner": "",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
-      "strStatus": "NS",
+      "strVideo": "https://www.youtube.com/watch?v=WD0b98tV_2c",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -4949,7 +4949,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -4994,7 +4994,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -5039,7 +5039,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -5084,7 +5084,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -5129,7 +5129,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
@@ -5460,7 +5460,7 @@
       "strLeague": "German Bundesliga",
       "strLeagueBadge": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
       "strSeason": "2026-2027",
-      "strDescriptionEN": "",
+      "strDescriptionEN": "RB Leipzig host Borussia Dortmund in a high-profile Bundesliga encounter at the Red Bull Arena. Both sides will be looking to strengthen their position in the race for Champions League qualification and finish the calendar year on a positive note.",
       "strHomeTeam": "RB Leipzig",
       "strAwayTeam": "Borussia Dortmund",
       "intRound": "14",
@@ -5479,7 +5479,7 @@
       "idVenue": "30824",
       "strVenue": "Red Bull Arena Leipzig",
       "strCountry": "Germany",
-      "strCity": "",
+      "strCity": "Leipzig",
       "strPoster": "https://r2.thesportsdb.com/images/media/event/poster/jz0w3f1754047878.jpg",
       "strSquare": "",
       "strFanart": null,

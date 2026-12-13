@@ -4634,9 +4634,9 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
-      "strLocked": "unlocked"
+      "strLocked": "locked"
     },
     {
       "idEvent": "2494516",
@@ -4679,9 +4679,9 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
-      "strLocked": "unlocked"
+      "strLocked": "locked"
     },
     {
       "idEvent": "2494517",
@@ -4724,9 +4724,9 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
-      "strLocked": "unlocked"
+      "strLocked": "locked"
     },
     {
       "idEvent": "2494512",
@@ -4860,7 +4860,7 @@
       "strTweet1": "",
       "strVideo": "",
       "strStatus": "NS",
-      "strPostponed": "no",
+      "strPostponed": "yes",
       "strLocked": "unlocked"
     },
     {
