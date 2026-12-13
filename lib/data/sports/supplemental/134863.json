@@ -1,25 +1,8 @@
 {
   "teamId": "134863",
   "teamName": "Philadelphia 76ers",
-  "updatedAt": "2026-12-11T08:55:08.534Z",
+  "updatedAt": "2026-12-13T11:48:45.434Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910092",
-      "strEvent": "Philadelphia 76ers vs Orlando Magic",
-      "strHomeTeam": "Philadelphia 76ers",
-      "strAwayTeam": "Orlando Magic",
-      "dateEvent": "2026-12-12",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-13T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Xfinity Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134863",
-      "idAwayTeam": "134883"
-    },
     {
       "idEvent": "scraped-espn-401910106",
       "strEvent": "Orlando Magic vs Philadelphia 76ers",

@@ -1,25 +1,8 @@
 {
   "teamId": "134877",
   "teamName": "Memphis Grizzlies",
-  "updatedAt": "2026-12-09T03:16:15.869Z",
+  "updatedAt": "2026-12-13T11:48:45.434Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910090",
-      "strEvent": "Memphis Grizzlies vs Milwaukee Bucks",
-      "strHomeTeam": "Memphis Grizzlies",
-      "strAwayTeam": "Milwaukee Bucks",
-      "dateEvent": "2026-12-12",
-      "strTime": "22:00:00",
-      "strTimestamp": "2026-12-12T22:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "FedExForum",
-      "strStatus": "NS",
-      "strTVStation": "NBA TV",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134877",
-      "idAwayTeam": "134874"
-    },
     {
       "idEvent": "scraped-espn-401910110",
       "strEvent": "Memphis Grizzlies vs Golden State Warriors",

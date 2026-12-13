@@ -1,25 +1,8 @@
 {
   "teamId": "134862",
   "teamName": "New York Knicks",
-  "updatedAt": "2026-12-11T08:55:08.534Z",
+  "updatedAt": "2026-12-13T11:48:45.434Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910094",
-      "strEvent": "Miami Heat vs New York Knicks",
-      "strHomeTeam": "Miami Heat",
-      "strAwayTeam": "New York Knicks",
-      "dateEvent": "2026-12-12",
-      "strTime": "01:30:00",
-      "strTimestamp": "2026-12-13T01:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Kaseya Center",
-      "strStatus": "NS",
-      "strTVStation": "ABC",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134882",
-      "idAwayTeam": "134862"
-    },
     {
       "idEvent": "scraped-espn-401910111",
       "strEvent": "Houston Rockets vs New York Knicks",

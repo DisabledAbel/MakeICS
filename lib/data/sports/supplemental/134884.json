@@ -1,25 +1,8 @@
 {
   "teamId": "134884",
   "teamName": "Washington Wizards",
-  "updatedAt": "2026-12-11T08:55:08.534Z",
+  "updatedAt": "2026-12-13T11:48:45.434Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910091",
-      "strEvent": "Washington Wizards vs Charlotte Hornets",
-      "strHomeTeam": "Washington Wizards",
-      "strAwayTeam": "Charlotte Hornets",
-      "dateEvent": "2026-12-12",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-13T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Capital One Arena",
-      "strStatus": "NS",
-      "strTVStation": "MNMT",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134884",
-      "idAwayTeam": "134881"
-    },
     {
       "idEvent": "scraped-espn-401910107",
       "strEvent": "Boston Celtics vs Washington Wizards",
