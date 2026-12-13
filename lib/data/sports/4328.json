@@ -6343,7 +6343,7 @@
       "strBanner": "https://r2.thesportsdb.com/images/media/event/banner/3175wd1784549969.jpg",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
+      "strVideo": "https://www.youtube.com/watch?v=BA1TEAcJRaE",
       "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
@@ -6388,7 +6388,7 @@
       "strBanner": "https://r2.thesportsdb.com/images/media/event/banner/0ydnyz1784549969.jpg",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
+      "strVideo": "https://www.youtube.com/watch?v=z3wZz6T5z3A",
       "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
@@ -6409,7 +6409,7 @@
       "strHomeTeam": "Manchester City",
       "strAwayTeam": "Chelsea",
       "intRound": "15",
-      "intSpectators": null,
+      "intSpectators": "60356",
       "strOfficial": "",
       "strWeather": "",
       "dateEvent": "2026-12-12",
@@ -6424,7 +6424,7 @@
       "idVenue": "16119",
       "strVenue": "Etihad Stadium",
       "strCountry": "England",
-      "strCity": "",
+      "strCity": "Manchester",
       "strPoster": "https://r2.thesportsdb.com/images/media/event/poster/i2hb6l1785931608.jpg",
       "strSquare": "https://r2.thesportsdb.com/images/media/event/square/60smnp1785931705.jpg",
       "strFanart": null,
@@ -6433,7 +6433,7 @@
       "strBanner": "https://r2.thesportsdb.com/images/media/event/banner/v07t341785931657.jpg",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
+      "strVideo": "https://www.youtube.com/watch?v=vzFtX1wyCSA",
       "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
@@ -6478,7 +6478,7 @@
       "strBanner": "https://r2.thesportsdb.com/images/media/event/banner/sf2ipt1793220325.jpg",
       "strMap": null,
       "strTweet1": "",
-      "strVideo": "",
+      "strVideo": "https://www.youtube.com/watch?v=fkllJpTk5Gk",
       "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
