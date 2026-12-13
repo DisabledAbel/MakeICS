@@ -1,26 +1,8 @@
 {
   "teamId": "134838",
   "teamName": "Carolina Hurricanes",
-  "updatedAt": "2026-12-12T09:44:39.992Z",
+  "updatedAt": "2026-12-13T21:55:45.177Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020527",
-      "strEvent": "Carolina Hurricanes vs Boston Bruins",
-      "strHomeTeam": "Carolina Hurricanes",
-      "strAwayTeam": "Boston Bruins",
-      "dateEvent": "2026-12-13",
-      "strTime": "18:00:00",
-      "strTimestamp": "2026-12-13T18:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Lenovo Center",
-      "strStatus": "NS",
-      "strTVStation": "CARNHL, HHN, NESN, NHLN, SN, TVAS",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
-      "source": "scraped",
-      "sourceEventId": "2026020527",
-      "idHomeTeam": "134838",
-      "idAwayTeam": "134830"
-    },
     {
       "idEvent": "nhl-2026020541",
       "strEvent": "Columbus Blue Jackets vs Carolina Hurricanes",
