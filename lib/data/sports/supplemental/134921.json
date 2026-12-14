@@ -1,24 +1,10 @@
 {
   "teamId": "134921",
   "teamName": "New York Jets",
-  "updatedAt": "2026-11-29T20:34:15.163Z",
+  "updatedAt": "2026-12-14T03:48:16.526Z",
   "generatedAt": "2026-07-18T06:13:33.255Z",
   "generateAt": "2026-07-18T06:13:33.255Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac2094c8-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "New York Jets vs Denver Broncos",
-      "strHomeTeam": "New York Jets",
-      "strAwayTeam": "Denver Broncos",
-      "dateEvent": "2026-12-13",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-13T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "MetLife Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac60617b-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Arizona Cardinals vs New York Jets",

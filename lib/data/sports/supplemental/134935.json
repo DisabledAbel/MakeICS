@@ -1,24 +1,10 @@
 {
   "teamId": "134935",
   "teamName": "New York Giants",
-  "updatedAt": "2026-12-06T20:34:20.750Z",
+  "updatedAt": "2026-12-14T03:48:16.546Z",
   "generatedAt": "2026-07-18T06:13:33.274Z",
   "generateAt": "2026-07-18T06:13:33.274Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac413167-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Seattle Seahawks vs New York Giants",
-      "strHomeTeam": "Seattle Seahawks",
-      "strAwayTeam": "New York Giants",
-      "dateEvent": "2026-12-13",
-      "strTime": "21:25:00Z",
-      "strTimestamp": "2026-12-13T21:25:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Lumen Field",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac6051b9-4feb-11f1-abca-2c54536568a9",
       "strEvent": "New York Giants vs Cleveland Browns",

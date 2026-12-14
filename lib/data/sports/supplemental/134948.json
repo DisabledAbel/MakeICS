@@ -1,24 +1,10 @@
 {
   "teamId": "134948",
   "teamName": "San Francisco 49ers",
-  "updatedAt": "2026-12-06T20:34:20.760Z",
+  "updatedAt": "2026-12-14T03:48:16.559Z",
   "generatedAt": "2026-07-18T06:13:33.288Z",
   "generateAt": "2026-07-18T06:13:33.288Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac4134f5-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "San Francisco 49ers vs Los Angeles Rams",
-      "strHomeTeam": "San Francisco 49ers",
-      "strAwayTeam": "Los Angeles Rams",
-      "dateEvent": "2026-12-13",
-      "strTime": "21:25:00Z",
-      "strTimestamp": "2026-12-13T21:25:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Levi's® Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac413e34-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Los Angeles Chargers vs San Francisco 49ers",
