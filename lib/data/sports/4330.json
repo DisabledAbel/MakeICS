@@ -4770,7 +4770,7 @@
       "strTweet1": "",
       "strVideo": "",
       "strStatus": "NS",
-      "strPostponed": "no",
+      "strPostponed": "yes",
       "strLocked": "unlocked"
     },
     {
@@ -4814,7 +4814,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "1H",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
