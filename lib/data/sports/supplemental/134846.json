@@ -1,26 +1,8 @@
 {
   "teamId": "134846",
   "teamName": "Anaheim Ducks",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-14T14:29:28.361Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020529",
-      "strEvent": "Toronto Maple Leafs vs Anaheim Ducks",
-      "strHomeTeam": "Toronto Maple Leafs",
-      "strAwayTeam": "Anaheim Ducks",
-      "dateEvent": "2026-12-13",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-14T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Scotiabank Arena",
-      "strStatus": "NS",
-      "strTVStation": "FOXLA+, Prime Video, SN, TVAS",
-      "updatedAt": "2026-10-15T21:31:03.866Z",
-      "source": "scraped",
-      "sourceEventId": "2026020529",
-      "idHomeTeam": "134837",
-      "idAwayTeam": "134846"
-    },
     {
       "idEvent": "nhl-2026020549",
       "strEvent": "Anaheim Ducks vs Vancouver Canucks",

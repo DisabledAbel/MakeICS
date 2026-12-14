@@ -1,26 +1,8 @@
 {
   "teamId": "134839",
   "teamName": "Columbus Blue Jackets",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-14T14:29:28.361Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020528",
-      "strEvent": "New York Rangers vs Columbus Blue Jackets",
-      "strHomeTeam": "New York Rangers",
-      "strAwayTeam": "Columbus Blue Jackets",
-      "dateEvent": "2026-12-13",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-12-13T23:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": "CBJHN, CBJNHL, MSG",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020528",
-      "idHomeTeam": "134842",
-      "idAwayTeam": "134839"
-    },
     {
       "idEvent": "nhl-2026020541",
       "strEvent": "Columbus Blue Jackets vs Carolina Hurricanes",

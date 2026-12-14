@@ -1,26 +1,8 @@
 {
   "teamId": "134859",
   "teamName": "St. Louis Blues",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-14T14:29:28.361Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020530",
-      "strEvent": "St. Louis Blues vs Tampa Bay Lightning",
-      "strHomeTeam": "St. Louis Blues",
-      "strAwayTeam": "Tampa Bay Lightning",
-      "dateEvent": "2026-12-13",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-14T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Enterprise Center",
-      "strStatus": "NS",
-      "strTVStation": "BN+, SN+, STLNHL, The Spot",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020530",
-      "idHomeTeam": "134859",
-      "idAwayTeam": "134836"
-    },
     {
       "idEvent": "nhl-2026020542",
       "strEvent": "St. Louis Blues vs Winnipeg Jets",
