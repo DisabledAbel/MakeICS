@@ -1,25 +1,8 @@
 {
   "teamId": "134872",
   "teamName": "Detroit Pistons",
-  "updatedAt": "2026-12-11T08:55:08.534Z",
+  "updatedAt": "2026-12-14T03:19:15.011Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910100",
-      "strEvent": "Indiana Pacers vs Detroit Pistons",
-      "strHomeTeam": "Indiana Pacers",
-      "strAwayTeam": "Detroit Pistons",
-      "dateEvent": "2026-12-13",
-      "strTime": "22:00:00",
-      "strTimestamp": "2026-12-13T22:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Gainbridge Fieldhouse",
-      "strStatus": "NS",
-      "strTVStation": "DAZN IND",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
-      "source": "scraped",
-      "idHomeTeam": "134873",
-      "idAwayTeam": "134872"
-    },
     {
       "idEvent": "scraped-espn-401910105",
       "strEvent": "Detroit Pistons vs Brooklyn Nets",

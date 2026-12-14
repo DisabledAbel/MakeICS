@@ -1,25 +1,8 @@
 {
   "teamId": "134878",
   "teamName": "New Orleans Pelicans",
-  "updatedAt": "2026-12-11T08:55:08.534Z",
+  "updatedAt": "2026-12-14T03:19:15.011Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910103",
-      "strEvent": "Sacramento Kings vs New Orleans Pelicans",
-      "strHomeTeam": "Sacramento Kings",
-      "strAwayTeam": "New Orleans Pelicans",
-      "dateEvent": "2026-12-13",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-14T02:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Golden 1 Center",
-      "strStatus": "NS",
-      "strTVStation": "GCSEN",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
-      "source": "scraped",
-      "idHomeTeam": "134869",
-      "idAwayTeam": "134878"
-    },
     {
       "idEvent": "scraped-espn-401910114",
       "strEvent": "Los Angeles Lakers vs New Orleans Pelicans",
