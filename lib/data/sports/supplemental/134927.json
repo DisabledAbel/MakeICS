@@ -1,7 +1,7 @@
 {
   "teamId": "134927",
   "teamName": "Indianapolis Colts",
-  "updatedAt": "2026-12-14T03:48:16.535Z",
+  "updatedAt": "2026-12-15T10:07:16.001Z",
   "generatedAt": "2026-07-18T06:13:33.265Z",
   "generateAt": "2026-07-18T06:13:33.265Z",
   "events": [
@@ -15,6 +15,20 @@
       "strTimestamp": "2026-12-20T18:00:00Z",
       "strLeague": "NFL",
       "strVenue": "Nissan Stadium",
+      "strTVStation": null,
+      "strStatus": "NS",
+      "source": "sportsdataverse"
+    },
+    {
+      "idEvent": "sdv-nfl-ac7f7ddf-4feb-11f1-abca-2c54536568a9",
+      "strEvent": "Indianapolis Colts vs Cincinnati Bengals",
+      "strHomeTeam": "Indianapolis Colts",
+      "strAwayTeam": "Cincinnati Bengals",
+      "dateEvent": "2026-12-26",
+      "strTime": "21:30:00Z",
+      "strTimestamp": "2026-12-26T21:30:00Z",
+      "strLeague": "NFL",
+      "strVenue": "Lucas Oil Stadium",
       "strTVStation": null,
       "strStatus": "NS",
       "source": "sportsdataverse"

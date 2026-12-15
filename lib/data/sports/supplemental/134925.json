@@ -1,24 +1,10 @@
 {
   "teamId": "134925",
   "teamName": "Pittsburgh Steelers",
-  "updatedAt": "2026-12-07T08:17:03.285Z",
+  "updatedAt": "2026-12-15T10:07:15.999Z",
   "generatedAt": "2026-07-18T06:13:33.261Z",
   "generateAt": "2026-07-18T06:13:33.261Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac413b2b-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Jacksonville Jaguars vs Pittsburgh Steelers",
-      "strHomeTeam": "Jacksonville Jaguars",
-      "strAwayTeam": "Pittsburgh Steelers",
-      "dateEvent": "2026-12-15",
-      "strTime": "01:15:00Z",
-      "strTimestamp": "2026-12-15T01:15:00Z",
-      "strLeague": "NFL",
-      "strVenue": "EverBank Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac60550d-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Pittsburgh Steelers vs Baltimore Ravens",
@@ -27,6 +13,20 @@
       "dateEvent": "2026-12-20",
       "strTime": "18:00:00Z",
       "strTimestamp": "2026-12-20T18:00:00Z",
+      "strLeague": "NFL",
+      "strVenue": "Acrisure Stadium",
+      "strTVStation": null,
+      "strStatus": "NS",
+      "source": "sportsdataverse"
+    },
+    {
+      "idEvent": "sdv-nfl-ac9e330f-4feb-11f1-abca-2c54536568a9",
+      "strEvent": "Pittsburgh Steelers vs Carolina Panthers",
+      "strHomeTeam": "Pittsburgh Steelers",
+      "strAwayTeam": "Carolina Panthers",
+      "dateEvent": "2026-12-27",
+      "strTime": "18:00:00Z",
+      "strTimestamp": "2026-12-27T18:00:00Z",
       "strLeague": "NFL",
       "strVenue": "Acrisure Stadium",
       "strTVStation": null,

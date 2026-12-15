@@ -105930,6 +105930,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac413b2b-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac413b2b-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134925.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac413b2b-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Jacksonville Jaguars vs Pittsburgh Steelers",
+        "strHomeTeam": "Jacksonville Jaguars",
+        "strAwayTeam": "Pittsburgh Steelers",
+        "dateEvent": "2026-12-15",
+        "strTime": "01:15:00Z",
+        "strTimestamp": "2026-12-15T01:15:00Z",
+        "strLeague": "NFL",
+        "strVenue": "EverBank Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac603d57-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac603d57-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134918.json",
