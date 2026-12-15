@@ -1,25 +1,8 @@
 {
   "teamId": "134881",
   "teamName": "Charlotte Hornets",
-  "updatedAt": "2026-12-13T11:48:45.434Z",
+  "updatedAt": "2026-12-15T00:38:06.272Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910104",
-      "strEvent": "Charlotte Hornets vs Toronto Raptors",
-      "strHomeTeam": "Charlotte Hornets",
-      "strAwayTeam": "Toronto Raptors",
-      "dateEvent": "2026-12-14",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-15T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Spectrum Center",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134881",
-      "idAwayTeam": "134864"
-    },
     {
       "idEvent": "scraped-espn-401910118",
       "strEvent": "Charlotte Hornets vs Los Angeles Clippers",
