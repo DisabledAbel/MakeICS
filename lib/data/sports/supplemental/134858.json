@@ -1,7 +1,7 @@
 {
   "teamId": "134858",
   "teamName": "Nashville Predators",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-15T14:08:50.758Z",
   "events": [
     {
       "idEvent": "nhl-2026020543",
@@ -14,8 +14,8 @@
       "strLeague": "NHL",
       "strVenue": "Bridgestone Arena",
       "strStatus": "NS",
-      "strTVStation": "KONG, Prime Video, SCRIPPS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "KING, KONG, Prime Video, SCRIPPS",
+      "updatedAt": "2026-12-15T14:08:50.758Z",
       "source": "scraped",
       "sourceEventId": "2026020543",
       "idHomeTeam": "134858",

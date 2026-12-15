@@ -1,26 +1,8 @@
 {
   "teamId": "134835",
   "teamName": "Ottawa Senators",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-15T14:08:50.758Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020531",
-      "strEvent": "Ottawa Senators vs Buffalo Sabres",
-      "strHomeTeam": "Ottawa Senators",
-      "strAwayTeam": "Buffalo Sabres",
-      "dateEvent": "2026-12-14",
-      "strTime": "19:00:00",
-      "strTimestamp": "2026-12-14T19:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Canadian Tire Centre",
-      "strStatus": "NS",
-      "strTVStation": "MSG-B, NHLN, RDS, TSN5",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
-      "source": "scraped",
-      "sourceEventId": "2026020531",
-      "idHomeTeam": "134835",
-      "idAwayTeam": "134831"
-    },
     {
       "idEvent": "nhl-2026020560",
       "strEvent": "Ottawa Senators vs Chicago Blackhawks",

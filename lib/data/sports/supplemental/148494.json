@@ -1,26 +1,8 @@
 {
   "teamId": "148494",
   "teamName": "Utah Mammoth",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-15T14:08:50.758Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020534",
-      "strEvent": "Colorado Avalanche vs Utah Mammoth",
-      "strHomeTeam": "Colorado Avalanche",
-      "strAwayTeam": "Utah Mammoth",
-      "dateEvent": "2026-12-14",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-15T02:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Ball Arena",
-      "strStatus": "NS",
-      "strTVStation": "ALT, Mammoth+, Utah16",
-      "updatedAt": "2026-10-12T15:42:26.679Z",
-      "source": "scraped",
-      "sourceEventId": "2026020534",
-      "idHomeTeam": "134855",
-      "idAwayTeam": "148494"
-    },
     {
       "idEvent": "nhl-2026020545",
       "strEvent": "Utah Mammoth vs New York Islanders",

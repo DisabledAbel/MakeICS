@@ -1,26 +1,8 @@
 {
   "teamId": "134850",
   "teamName": "Vancouver Canucks",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-15T14:08:50.758Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020535",
-      "strEvent": "San Jose Sharks vs Vancouver Canucks",
-      "strHomeTeam": "San Jose Sharks",
-      "strAwayTeam": "Vancouver Canucks",
-      "dateEvent": "2026-12-14",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-15T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "SAP Center at San Jose",
-      "strStatus": "NS",
-      "strTVStation": "NBCSCA, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020535",
-      "idHomeTeam": "134853",
-      "idAwayTeam": "134850"
-    },
     {
       "idEvent": "nhl-2026020549",
       "strEvent": "Anaheim Ducks vs Vancouver Canucks",
