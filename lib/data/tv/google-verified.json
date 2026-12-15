@@ -24,53 +24,48 @@
     "name": "Montreal Mayhem",
     "verifiedAt": "2026-12-08T23:56:42.475Z"
   },
-  "The Voice-30-17": {
-    "airdate": "2026-12-14",
-    "name": "The Voice 30th Season Celebration",
-    "verifiedAt": "2026-12-10T03:58:39.851Z"
-  },
   "WWE Friday Night SmackDown-28-3": {
-    "airdate": "2027-01-15",
+    "airdate": "2026-01-16",
     "name": "London Calling",
     "verifiedAt": "2026-12-14T04:09:37.969Z"
   },
   "WWE Friday Night SmackDown-28-5": {
-    "airdate": "2027-01-29",
+    "airdate": "2026-01-30",
     "name": "Rumble Eve Chaos",
     "verifiedAt": "2026-12-14T04:09:42.764Z"
   },
   "WWE Friday Night SmackDown-28-6": {
-    "airdate": "2027-02-05",
+    "airdate": "2026-02-06",
     "name": "Royal Rumble 2026 Fallout",
     "verifiedAt": "2026-12-14T04:09:45.196Z"
   },
   "WWE Friday Night SmackDown-28-7": {
-    "airdate": "2027-02-12",
+    "airdate": "2026-02-13",
     "name": "Chamber Bound",
     "verifiedAt": "2026-12-14T04:09:47.761Z"
   },
   "WWE Friday Night SmackDown-28-8": {
-    "airdate": "2027-02-19",
+    "airdate": "2026-02-20",
     "name": "Chamber Doors Crack Open",
     "verifiedAt": "2026-12-14T04:09:50.302Z"
   },
   "WWE Friday Night SmackDown-28-9": {
-    "airdate": "2027-02-26",
+    "airdate": "2026-02-27",
     "name": "Ambush & Opportunism",
     "verifiedAt": "2026-12-14T04:09:52.607Z"
   },
   "WWE Friday Night SmackDown-28-10": {
-    "airdate": "2027-03-05",
+    "airdate": "2026-03-06",
     "name": "Elimination Chamber 2026 Fallout",
     "verifiedAt": "2026-12-14T04:09:55.161Z"
   },
   "WWE Friday Night SmackDown-28-11": {
-    "airdate": "2027-03-12",
+    "airdate": "2026-03-13",
     "name": "Viper's Venom Unleashed",
     "verifiedAt": "2026-12-14T04:09:57.697Z"
   },
   "WWE Friday Night SmackDown-28-12": {
-    "airdate": "2027-03-19",
+    "airdate": "2026-03-20",
     "name": "Chaos in Carolina",
     "verifiedAt": "2026-12-14T04:10:00.241Z"
   },
@@ -83,5 +78,15 @@
     "airdate": "2026-12-16",
     "name": "Episode #16.9",
     "verifiedAt": "2026-12-14T04:11:57.444Z"
+  },
+  "WWE Friday Night SmackDown-28-1": {
+    "airdate": "2026-01-02",
+    "name": "Happy New Year 2026",
+    "verifiedAt": "2026-12-15T10:35:41.916Z"
+  },
+  "WWE Friday Night SmackDown-28-2": {
+    "airdate": "2026-01-09",
+    "name": "Three Stages of Hell in Berlin",
+    "verifiedAt": "2026-12-15T10:35:44.446Z"
   }
 }
