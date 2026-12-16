@@ -1,25 +1,8 @@
 {
   "teamId": "134888",
   "teamName": "Portland Trail Blazers",
-  "updatedAt": "2026-12-13T11:48:45.434Z",
+  "updatedAt": "2026-12-16T16:43:27.165Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910116",
-      "strEvent": "Portland Trail Blazers vs Denver Nuggets",
-      "strHomeTeam": "Portland Trail Blazers",
-      "strAwayTeam": "Denver Nuggets",
-      "dateEvent": "2026-12-15",
-      "strTime": "04:00:00",
-      "strTimestamp": "2026-12-16T04:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Moda Center",
-      "strStatus": "NS",
-      "strTVStation": "NBC",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134888",
-      "idAwayTeam": "134885"
-    },
     {
       "idEvent": "scraped-espn-401910130",
       "strEvent": "Indiana Pacers vs Portland Trail Blazers",

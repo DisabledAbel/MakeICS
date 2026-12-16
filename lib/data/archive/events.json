@@ -36551,6 +36551,29 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:scraped-espn-401910116",
+      "uid": "sportsdb-scraped-espn-401910116@makeics.local",
+      "source": "lib/data/sports/supplemental/134885.json",
+      "record": {
+        "idEvent": "scraped-espn-401910116",
+        "strEvent": "Portland Trail Blazers vs Denver Nuggets",
+        "strHomeTeam": "Portland Trail Blazers",
+        "strAwayTeam": "Denver Nuggets",
+        "dateEvent": "2026-12-15",
+        "strTime": "04:00:00",
+        "strTimestamp": "2026-12-16T04:00:00Z",
+        "strLeague": "NBA",
+        "strVenue": "Moda Center",
+        "strStatus": "NS",
+        "strTVStation": "NBC",
+        "updatedAt": "2026-10-10T06:13:46.235Z",
+        "source": "scraped",
+        "idHomeTeam": "134888",
+        "idAwayTeam": "134885"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-espn-401914101",
       "uid": "sportsdb-scraped-espn-401914101@makeics.local",
       "source": "lib/data/sports/supplemental/134862.json",
