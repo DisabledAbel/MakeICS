@@ -1,25 +1,8 @@
 {
   "teamId": "134862",
   "teamName": "New York Knicks",
-  "updatedAt": "2026-12-13T11:48:45.434Z",
+  "updatedAt": "2026-12-16T01:56:01.418Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910111",
-      "strEvent": "Houston Rockets vs New York Knicks",
-      "strHomeTeam": "Houston Rockets",
-      "strAwayTeam": "New York Knicks",
-      "dateEvent": "2026-12-14",
-      "strTime": "01:30:00",
-      "strTimestamp": "2026-12-15T01:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Toyota Center (Houston)",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134876",
-      "idAwayTeam": "134862"
-    },
     {
       "idEvent": "scraped-espn-401910126",
       "strEvent": "New Orleans Pelicans vs New York Knicks",

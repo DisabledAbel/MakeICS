@@ -1,25 +1,8 @@
 {
   "teamId": "134871",
   "teamName": "Cleveland Cavaliers",
-  "updatedAt": "2026-12-13T11:48:45.434Z",
+  "updatedAt": "2026-12-16T01:56:01.418Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910115",
-      "strEvent": "Cleveland Cavaliers vs San Antonio Spurs",
-      "strHomeTeam": "Cleveland Cavaliers",
-      "strAwayTeam": "San Antonio Spurs",
-      "dateEvent": "2026-12-15",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-16T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Rocket Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBC",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134871",
-      "idAwayTeam": "134879"
-    },
     {
       "idEvent": "scraped-espn-401910121",
       "strEvent": "Orlando Magic vs Cleveland Cavaliers",

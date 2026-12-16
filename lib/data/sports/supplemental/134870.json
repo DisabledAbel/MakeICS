@@ -1,25 +1,8 @@
 {
   "teamId": "134870",
   "teamName": "Chicago Bulls",
-  "updatedAt": "2026-12-14T03:19:15.011Z",
+  "updatedAt": "2026-12-16T01:56:01.418Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910108",
-      "strEvent": "Chicago Bulls vs Miami Heat",
-      "strHomeTeam": "Chicago Bulls",
-      "strAwayTeam": "Miami Heat",
-      "dateEvent": "2026-12-14",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-15T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "United Center",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134870",
-      "idAwayTeam": "134882"
-    },
     {
       "idEvent": "scraped-espn-401910124",
       "strEvent": "Chicago Bulls vs Utah Jazz",

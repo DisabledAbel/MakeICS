@@ -1,25 +1,8 @@
 {
   "teamId": "134882",
   "teamName": "Miami Heat",
-  "updatedAt": "2026-12-13T11:48:45.434Z",
+  "updatedAt": "2026-12-16T01:56:01.418Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910108",
-      "strEvent": "Chicago Bulls vs Miami Heat",
-      "strHomeTeam": "Chicago Bulls",
-      "strAwayTeam": "Miami Heat",
-      "dateEvent": "2026-12-14",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-15T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "United Center",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134870",
-      "idAwayTeam": "134882"
-    },
     {
       "idEvent": "scraped-espn-401910125",
       "strEvent": "Memphis Grizzlies vs Miami Heat",

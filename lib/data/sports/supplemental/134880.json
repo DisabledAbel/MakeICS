@@ -1,25 +1,8 @@
 {
   "teamId": "134880",
   "teamName": "Atlanta Hawks",
-  "updatedAt": "2026-12-13T11:48:45.434Z",
+  "updatedAt": "2026-12-16T01:56:01.418Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910112",
-      "strEvent": "Phoenix Suns vs Atlanta Hawks",
-      "strHomeTeam": "Phoenix Suns",
-      "strAwayTeam": "Atlanta Hawks",
-      "dateEvent": "2026-12-14",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-15T02:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Mortgage Matchup Center",
-      "strStatus": "NS",
-      "strTVStation": "Suns Live",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
-      "source": "scraped",
-      "idHomeTeam": "134868",
-      "idAwayTeam": "134880"
-    },
     {
       "idEvent": "scraped-espn-401910132",
       "strEvent": "Denver Nuggets vs Atlanta Hawks",
