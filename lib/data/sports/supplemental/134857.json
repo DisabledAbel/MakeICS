@@ -1,26 +1,8 @@
 {
   "teamId": "134857",
   "teamName": "Minnesota Wild",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-16T08:41:51.618Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020544",
-      "strEvent": "Minnesota Wild vs Toronto Maple Leafs",
-      "strHomeTeam": "Minnesota Wild",
-      "strAwayTeam": "Toronto Maple Leafs",
-      "dateEvent": "2026-12-15",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-16T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Grand Casino Arena",
-      "strStatus": "NS",
-      "strTVStation": "MINNHL, TSN4, Wild+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020544",
-      "idHomeTeam": "134857",
-      "idAwayTeam": "134837"
-    },
     {
       "idEvent": "nhl-2026020564",
       "strEvent": "Minnesota Wild vs Anaheim Ducks",

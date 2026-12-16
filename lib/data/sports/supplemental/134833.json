@@ -1,26 +1,8 @@
 {
   "teamId": "134833",
   "teamName": "Florida Panthers",
-  "updatedAt": "2026-12-15T14:08:50.758Z",
+  "updatedAt": "2026-12-16T08:41:51.618Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020536",
-      "strEvent": "Boston Bruins vs Florida Panthers",
-      "strHomeTeam": "Boston Bruins",
-      "strAwayTeam": "Florida Panthers",
-      "dateEvent": "2026-12-15",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-16T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "TD Garden",
-      "strStatus": "NS",
-      "strTVStation": "HBO MAX, SN, TNT, TVAS",
-      "updatedAt": "2026-11-07T06:12:09.014Z",
-      "source": "scraped",
-      "sourceEventId": "2026020536",
-      "idHomeTeam": "134830",
-      "idAwayTeam": "134833"
-    },
     {
       "idEvent": "nhl-2026020568",
       "strEvent": "Florida Panthers vs Calgary Flames",

@@ -1,26 +1,8 @@
 {
   "teamId": "134859",
   "teamName": "St. Louis Blues",
-  "updatedAt": "2026-12-14T14:29:28.361Z",
+  "updatedAt": "2026-12-16T08:41:51.618Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020542",
-      "strEvent": "St. Louis Blues vs Winnipeg Jets",
-      "strHomeTeam": "St. Louis Blues",
-      "strAwayTeam": "Winnipeg Jets",
-      "dateEvent": "2026-12-15",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-16T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Enterprise Center",
-      "strStatus": "NS",
-      "strTVStation": "BN+, STLNHL, TSN3",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020542",
-      "idHomeTeam": "134859",
-      "idAwayTeam": "134851"
-    },
     {
       "idEvent": "nhl-2026020551",
       "strEvent": "Boston Bruins vs St. Louis Blues",

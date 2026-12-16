@@ -1,26 +1,8 @@
 {
   "teamId": "140082",
   "teamName": "Seattle Kraken",
-  "updatedAt": "2026-12-15T14:08:50.758Z",
+  "updatedAt": "2026-12-16T08:41:51.618Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020543",
-      "strEvent": "Nashville Predators vs Seattle Kraken",
-      "strHomeTeam": "Nashville Predators",
-      "strAwayTeam": "Seattle Kraken",
-      "dateEvent": "2026-12-15",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-16T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Bridgestone Arena",
-      "strStatus": "NS",
-      "strTVStation": "KING, KONG, Prime Video, SCRIPPS",
-      "updatedAt": "2026-12-15T14:08:50.758Z",
-      "source": "scraped",
-      "sourceEventId": "2026020543",
-      "idHomeTeam": "134858",
-      "idAwayTeam": "140082"
-    },
     {
       "idEvent": "nhl-2026020556",
       "strEvent": "Columbus Blue Jackets vs Seattle Kraken",

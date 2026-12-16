@@ -1,26 +1,8 @@
 {
   "teamId": "134831",
   "teamName": "Buffalo Sabres",
-  "updatedAt": "2026-12-15T14:08:50.758Z",
+  "updatedAt": "2026-12-16T08:41:51.618Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020537",
-      "strEvent": "Buffalo Sabres vs Calgary Flames",
-      "strHomeTeam": "Buffalo Sabres",
-      "strAwayTeam": "Calgary Flames",
-      "dateEvent": "2026-12-15",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-16T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "KeyBank Center",
-      "strStatus": "NS",
-      "strTVStation": "MSG-B, SNW",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020537",
-      "idHomeTeam": "134831",
-      "idAwayTeam": "134848"
-    },
     {
       "idEvent": "nhl-2026020559",
       "strEvent": "Buffalo Sabres vs Montreal Canadiens",

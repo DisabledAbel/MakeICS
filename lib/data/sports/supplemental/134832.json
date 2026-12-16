@@ -1,26 +1,8 @@
 {
   "teamId": "134832",
   "teamName": "Detroit Red Wings",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-16T08:41:51.618Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020538",
-      "strEvent": "Detroit Red Wings vs Los Angeles Kings",
-      "strHomeTeam": "Detroit Red Wings",
-      "strAwayTeam": "Los Angeles Kings",
-      "dateEvent": "2026-12-15",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-16T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Little Caesars Arena",
-      "strStatus": "NS",
-      "strTVStation": "Disney+, ESPN+, HULU, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020538",
-      "idHomeTeam": "134832",
-      "idAwayTeam": "134852"
-    },
     {
       "idEvent": "nhl-2026020555",
       "strEvent": "Washington Capitals vs Detroit Red Wings",

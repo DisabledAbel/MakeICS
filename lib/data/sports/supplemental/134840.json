@@ -1,26 +1,8 @@
 {
   "teamId": "134840",
   "teamName": "New Jersey Devils",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-16T08:41:51.618Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020539",
-      "strEvent": "New Jersey Devils vs New York Rangers",
-      "strHomeTeam": "New Jersey Devils",
-      "strAwayTeam": "New York Rangers",
-      "dateEvent": "2026-12-15",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-16T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Prudential Center",
-      "strStatus": "NS",
-      "strTVStation": "MSG, MSGSN2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020539",
-      "idHomeTeam": "134840",
-      "idAwayTeam": "134842"
-    },
     {
       "idEvent": "nhl-2026020553",
       "strEvent": "New Jersey Devils vs Toronto Maple Leafs",

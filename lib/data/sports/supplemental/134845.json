@@ -1,26 +1,8 @@
 {
   "teamId": "134845",
   "teamName": "Washington Capitals",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-16T08:41:51.618Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020546",
-      "strEvent": "Dallas Stars vs Washington Capitals",
-      "strHomeTeam": "Dallas Stars",
-      "strAwayTeam": "Washington Capitals",
-      "dateEvent": "2026-12-15",
-      "strTime": "02:30:00",
-      "strTimestamp": "2026-12-16T02:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "American Airlines Center",
-      "strStatus": "NS",
-      "strTVStation": "HBO MAX, MNMT, SN360, TNT, TVAS, truTV",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020546",
-      "idHomeTeam": "134856",
-      "idAwayTeam": "134845"
-    },
     {
       "idEvent": "nhl-2026020555",
       "strEvent": "Washington Capitals vs Detroit Red Wings",

@@ -1,26 +1,8 @@
 {
   "teamId": "134842",
   "teamName": "New York Rangers",
-  "updatedAt": "2026-12-14T14:29:28.361Z",
+  "updatedAt": "2026-12-16T08:41:51.618Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020539",
-      "strEvent": "New Jersey Devils vs New York Rangers",
-      "strHomeTeam": "New Jersey Devils",
-      "strAwayTeam": "New York Rangers",
-      "dateEvent": "2026-12-15",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-16T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Prudential Center",
-      "strStatus": "NS",
-      "strTVStation": "MSG, MSGSN2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020539",
-      "idHomeTeam": "134840",
-      "idAwayTeam": "134842"
-    },
     {
       "idEvent": "nhl-2026020547",
       "strEvent": "Philadelphia Flyers vs New York Rangers",
