@@ -1,26 +1,8 @@
 {
   "teamId": "134843",
   "teamName": "Philadelphia Flyers",
-  "updatedAt": "2026-12-15T14:08:50.758Z",
+  "updatedAt": "2026-12-17T06:06:03.667Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020547",
-      "strEvent": "Philadelphia Flyers vs New York Rangers",
-      "strHomeTeam": "Philadelphia Flyers",
-      "strAwayTeam": "New York Rangers",
-      "dateEvent": "2026-12-16",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-17T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Xfinity Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "HBO MAX, TNT, truTV",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020547",
-      "idHomeTeam": "134843",
-      "idAwayTeam": "134842"
-    },
     {
       "idEvent": "nhl-2026020562",
       "strEvent": "Philadelphia Flyers vs Detroit Red Wings",

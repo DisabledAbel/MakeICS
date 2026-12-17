@@ -1,26 +1,8 @@
 {
   "teamId": "134841",
   "teamName": "New York Islanders",
-  "updatedAt": "2026-12-16T08:41:51.618Z",
+  "updatedAt": "2026-12-17T06:06:03.667Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020548",
-      "strEvent": "Colorado Avalanche vs New York Islanders",
-      "strHomeTeam": "Colorado Avalanche",
-      "strAwayTeam": "New York Islanders",
-      "dateEvent": "2026-12-16",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-17T02:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Ball Arena",
-      "strStatus": "NS",
-      "strTVStation": "ALT, KTVD, KUSA, MSGSN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020548",
-      "idHomeTeam": "134855",
-      "idAwayTeam": "134841"
-    },
     {
       "idEvent": "nhl-2026020566",
       "strEvent": "Vegas Golden Knights vs New York Islanders",

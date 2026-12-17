@@ -1,26 +1,8 @@
 {
   "teamId": "134850",
   "teamName": "Vancouver Canucks",
-  "updatedAt": "2026-12-15T14:08:50.758Z",
+  "updatedAt": "2026-12-17T06:06:03.667Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020549",
-      "strEvent": "Anaheim Ducks vs Vancouver Canucks",
-      "strHomeTeam": "Anaheim Ducks",
-      "strAwayTeam": "Vancouver Canucks",
-      "dateEvent": "2026-12-16",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-17T02:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Honda Center",
-      "strStatus": "NS",
-      "strTVStation": "FOXLA+, Prime, Prime Video",
-      "updatedAt": "2026-10-15T21:31:03.866Z",
-      "source": "scraped",
-      "sourceEventId": "2026020549",
-      "idHomeTeam": "134846",
-      "idAwayTeam": "134850"
-    },
     {
       "idEvent": "nhl-2026020575",
       "strEvent": "Vancouver Canucks vs San Jose Sharks",

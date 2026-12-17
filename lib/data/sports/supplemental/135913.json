@@ -1,26 +1,8 @@
 {
   "teamId": "135913",
   "teamName": "Vegas Golden Knights",
-  "updatedAt": "2026-12-13T04:40:09.476Z",
+  "updatedAt": "2026-12-17T06:06:03.667Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020550",
-      "strEvent": "Vegas Golden Knights vs San Jose Sharks",
-      "strHomeTeam": "Vegas Golden Knights",
-      "strAwayTeam": "San Jose Sharks",
-      "dateEvent": "2026-12-16",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-17T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "T-Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "HBO MAX, TNT, truTV",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020550",
-      "idHomeTeam": "135913",
-      "idAwayTeam": "134853"
-    },
     {
       "idEvent": "nhl-2026020566",
       "strEvent": "Vegas Golden Knights vs New York Islanders",
