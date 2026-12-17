@@ -1,25 +1,8 @@
 {
   "teamId": "134866",
   "teamName": "Los Angeles Clippers",
-  "updatedAt": "2026-12-14T03:19:15.011Z",
+  "updatedAt": "2026-12-17T04:44:44.861Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910118",
-      "strEvent": "Charlotte Hornets vs Los Angeles Clippers",
-      "strHomeTeam": "Charlotte Hornets",
-      "strAwayTeam": "Los Angeles Clippers",
-      "dateEvent": "2026-12-16",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-17T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Spectrum Center",
-      "strStatus": "NS",
-      "strTVStation": "ClipperVision",
-      "updatedAt": "2026-10-21T21:16:59.037Z",
-      "source": "scraped",
-      "idHomeTeam": "134881",
-      "idAwayTeam": "134866"
-    },
     {
       "idEvent": "scraped-espn-401910134",
       "strEvent": "Miami Heat vs Los Angeles Clippers",

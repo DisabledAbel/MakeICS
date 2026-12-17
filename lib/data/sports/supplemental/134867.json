@@ -1,25 +1,8 @@
 {
   "teamId": "134867",
   "teamName": "Los Angeles Lakers",
-  "updatedAt": "2026-12-16T01:56:01.418Z",
+  "updatedAt": "2026-12-17T04:44:44.861Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910129",
-      "strEvent": "Minnesota Timberwolves vs Los Angeles Lakers",
-      "strHomeTeam": "Minnesota Timberwolves",
-      "strAwayTeam": "Los Angeles Lakers",
-      "dateEvent": "2026-12-16",
-      "strTime": "02:30:00",
-      "strTimestamp": "2026-12-17T02:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Target Center",
-      "strStatus": "NS",
-      "strTVStation": "ESPN",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134886",
-      "idAwayTeam": "134867"
-    },
     {
       "idEvent": "scraped-espn-401910142",
       "strEvent": "Minnesota Timberwolves vs Los Angeles Lakers",

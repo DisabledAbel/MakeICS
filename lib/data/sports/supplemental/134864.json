@@ -1,25 +1,8 @@
 {
   "teamId": "134864",
   "teamName": "Toronto Raptors",
-  "updatedAt": "2026-12-15T00:38:06.272Z",
+  "updatedAt": "2026-12-17T04:44:44.861Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910123",
-      "strEvent": "Toronto Raptors vs San Antonio Spurs",
-      "strHomeTeam": "Toronto Raptors",
-      "strAwayTeam": "San Antonio Spurs",
-      "dateEvent": "2026-12-16",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-17T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Scotiabank Arena",
-      "strStatus": "NS",
-      "strTVStation": "DAZN SAS",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
-      "source": "scraped",
-      "idHomeTeam": "134864",
-      "idAwayTeam": "134879"
-    },
     {
       "idEvent": "scraped-espn-401910139",
       "strEvent": "Toronto Raptors vs Golden State Warriors",

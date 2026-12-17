@@ -1,25 +1,8 @@
 {
   "teamId": "134873",
   "teamName": "Indiana Pacers",
-  "updatedAt": "2026-12-14T03:19:15.011Z",
+  "updatedAt": "2026-12-17T04:44:44.861Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910120",
-      "strEvent": "Indiana Pacers vs Golden State Warriors",
-      "strHomeTeam": "Indiana Pacers",
-      "strAwayTeam": "Golden State Warriors",
-      "dateEvent": "2026-12-16",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-17T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Gainbridge Fieldhouse",
-      "strStatus": "NS",
-      "strTVStation": "DAZN IND",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
-      "source": "scraped",
-      "idHomeTeam": "134873",
-      "idAwayTeam": "134865"
-    },
     {
       "idEvent": "scraped-espn-401910130",
       "strEvent": "Indiana Pacers vs Portland Trail Blazers",

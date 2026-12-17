@@ -1,25 +1,8 @@
 {
   "teamId": "134882",
   "teamName": "Miami Heat",
-  "updatedAt": "2026-12-16T01:56:01.418Z",
+  "updatedAt": "2026-12-17T04:44:44.861Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910125",
-      "strEvent": "Memphis Grizzlies vs Miami Heat",
-      "strHomeTeam": "Memphis Grizzlies",
-      "strAwayTeam": "Miami Heat",
-      "dateEvent": "2026-12-16",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-17T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "FedExForum",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134877",
-      "idAwayTeam": "134882"
-    },
     {
       "idEvent": "scraped-espn-401910134",
       "strEvent": "Miami Heat vs Los Angeles Clippers",
