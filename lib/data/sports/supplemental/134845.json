@@ -1,7 +1,7 @@
 {
   "teamId": "134845",
   "teamName": "Washington Capitals",
-  "updatedAt": "2026-12-16T08:41:51.618Z",
+  "updatedAt": "2026-12-17T22:14:39.410Z",
   "events": [
     {
       "idEvent": "nhl-2026020555",
@@ -338,8 +338,8 @@
       "strLeague": "NHL",
       "strVenue": "Prudential Center",
       "strStatus": "NS",
-      "strTVStation": "MNMT, MSGSN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "MNMT, MNMT2, MSGSN",
+      "updatedAt": "2026-12-17T22:14:39.410Z",
       "source": "scraped",
       "sourceEventId": "2026020828",
       "idHomeTeam": "134840",
