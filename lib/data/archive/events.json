@@ -87032,6 +87032,30 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:nhl-2026020560",
+      "uid": "sportsdb-nhl-2026020560@makeics.local",
+      "source": "lib/data/sports/supplemental/134835.json",
+      "record": {
+        "idEvent": "nhl-2026020560",
+        "strEvent": "Ottawa Senators vs Chicago Blackhawks",
+        "strHomeTeam": "Ottawa Senators",
+        "strAwayTeam": "Chicago Blackhawks",
+        "dateEvent": "2026-12-18",
+        "strTime": "18:00:00",
+        "strTimestamp": "2026-12-18T18:00:00Z",
+        "strLeague": "NHL",
+        "strVenue": "PSD Bank Dome",
+        "strStatus": "NS",
+        "strTVStation": "CHSN, NHLN, RDS, TSN5",
+        "updatedAt": "2026-11-19T20:47:33.577Z",
+        "source": "scraped",
+        "sourceEventId": "2026020560",
+        "idHomeTeam": "134835",
+        "idAwayTeam": "134854"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-2026-04-30t02-00z-seattle-storm-vs-portland-fire",
       "uid": "sportsdb-scraped-2026-04-30t02-00z-seattle-storm-vs-portland-fire@makeics.local",
       "source": "lib/data/sports/supplemental/152565.json",

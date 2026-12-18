@@ -1,7 +1,7 @@
 {
   "teamId": "134845",
   "teamName": "Washington Capitals",
-  "updatedAt": "2026-12-18T05:36:50.723Z",
+  "updatedAt": "2026-12-18T22:09:52.442Z",
   "events": [
     {
       "idEvent": "nhl-2026020571",
@@ -32,8 +32,8 @@
       "strLeague": "NHL",
       "strVenue": "Scotiabank Arena",
       "strStatus": "NS",
-      "strTVStation": "MNMT, NHLN, SN+",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
+      "strTVStation": "ESPN+, MNMT, NHLN, SN+",
+      "updatedAt": "2026-12-18T22:09:52.442Z",
       "source": "scraped",
       "sourceEventId": "2026020585",
       "idHomeTeam": "134837",
@@ -680,8 +680,8 @@
       "strLeague": "NHL",
       "strVenue": "Capital One Arena",
       "strStatus": "NS",
-      "strTVStation": "MNMT, SN+, The Spot",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "ESPN+, MNMT, SN+, The Spot",
+      "updatedAt": "2026-12-18T22:09:52.442Z",
       "source": "scraped",
       "sourceEventId": "2026021138",
       "idHomeTeam": "134845",

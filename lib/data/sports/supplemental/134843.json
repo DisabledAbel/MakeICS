@@ -1,7 +1,7 @@
 {
   "teamId": "134843",
   "teamName": "Philadelphia Flyers",
-  "updatedAt": "2026-12-17T06:06:03.667Z",
+  "updatedAt": "2026-12-18T22:09:52.442Z",
   "events": [
     {
       "idEvent": "nhl-2026020562",
@@ -482,8 +482,8 @@
       "strLeague": "NHL",
       "strVenue": "Xfinity Mobile Arena",
       "strStatus": "NS",
-      "strTVStation": "NBCSP, RDS, TSN2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "ESPN+, NBCSP, RDS, TSN2",
+      "updatedAt": "2026-12-18T22:09:52.442Z",
       "source": "scraped",
       "sourceEventId": "2026020986",
       "idHomeTeam": "134843",
@@ -824,8 +824,8 @@
       "strLeague": "NHL",
       "strVenue": "Lenovo Center",
       "strStatus": "NS",
-      "strTVStation": "CARNHL, HHN, NBCSP, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "CARNHL, ESPN+, HHN, NBCSP, SN+",
+      "updatedAt": "2026-12-18T22:09:52.442Z",
       "source": "scraped",
       "sourceEventId": "2026021296",
       "idHomeTeam": "134838",

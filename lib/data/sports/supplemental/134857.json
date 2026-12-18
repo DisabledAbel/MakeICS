@@ -1,7 +1,7 @@
 {
   "teamId": "134857",
   "teamName": "Minnesota Wild",
-  "updatedAt": "2026-12-16T08:41:51.618Z",
+  "updatedAt": "2026-12-18T22:09:52.442Z",
   "events": [
     {
       "idEvent": "nhl-2026020564",
@@ -86,8 +86,8 @@
       "strLeague": "NHL",
       "strVenue": "Grand Casino Arena",
       "strStatus": "NS",
-      "strTVStation": "MINNHL, SCRIPPS, SN, TVAS, Wild+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "ESPN+, MINNHL, SCRIPPS, SN, TVAS, Wild+",
+      "updatedAt": "2026-12-18T22:09:52.442Z",
       "source": "scraped",
       "sourceEventId": "2026020619",
       "idHomeTeam": "134857",
