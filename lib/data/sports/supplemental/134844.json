@@ -1,26 +1,8 @@
 {
   "teamId": "134844",
   "teamName": "Pittsburgh Penguins",
-  "updatedAt": "2026-12-16T08:41:51.618Z",
+  "updatedAt": "2026-12-18T05:36:50.723Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020554",
-      "strEvent": "Pittsburgh Penguins vs Los Angeles Kings",
-      "strHomeTeam": "Pittsburgh Penguins",
-      "strAwayTeam": "Los Angeles Kings",
-      "dateEvent": "2026-12-17",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-18T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "PPG Paints Arena",
-      "strStatus": "NS",
-      "strTVStation": "ABTV , SN-PIT",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020554",
-      "idHomeTeam": "134844",
-      "idAwayTeam": "134852"
-    },
     {
       "idEvent": "nhl-2026020563",
       "strEvent": "Pittsburgh Penguins vs Seattle Kraken",

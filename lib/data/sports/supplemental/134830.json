@@ -1,26 +1,8 @@
 {
   "teamId": "134830",
   "teamName": "Boston Bruins",
-  "updatedAt": "2026-12-16T08:41:51.618Z",
+  "updatedAt": "2026-12-18T05:36:50.723Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020551",
-      "strEvent": "Boston Bruins vs St. Louis Blues",
-      "strHomeTeam": "Boston Bruins",
-      "strAwayTeam": "St. Louis Blues",
-      "dateEvent": "2026-12-17",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-18T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "TD Garden",
-      "strStatus": "NS",
-      "strTVStation": "ABC32, BN+, NESN, STLNHL, TVAS",
-      "updatedAt": "2026-10-13T14:22:30.078Z",
-      "source": "scraped",
-      "sourceEventId": "2026020551",
-      "idHomeTeam": "134830",
-      "idAwayTeam": "134859"
-    },
     {
       "idEvent": "nhl-2026020567",
       "strEvent": "New Jersey Devils vs Boston Bruins",

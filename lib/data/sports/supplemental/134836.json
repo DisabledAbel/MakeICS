@@ -1,26 +1,8 @@
 {
   "teamId": "134836",
   "teamName": "Tampa Bay Lightning",
-  "updatedAt": "2026-12-16T08:41:51.618Z",
+  "updatedAt": "2026-12-18T05:36:50.723Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020552",
-      "strEvent": "Tampa Bay Lightning vs Calgary Flames",
-      "strHomeTeam": "Tampa Bay Lightning",
-      "strAwayTeam": "Calgary Flames",
-      "dateEvent": "2026-12-17",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-18T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Benchmark International Arena",
-      "strStatus": "NS",
-      "strTVStation": "SNW, The Spot",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020552",
-      "idHomeTeam": "134836",
-      "idAwayTeam": "134848"
-    },
     {
       "idEvent": "nhl-2026020570",
       "strEvent": "Toronto Maple Leafs vs Tampa Bay Lightning",

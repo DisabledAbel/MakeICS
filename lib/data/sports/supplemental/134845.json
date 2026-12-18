@@ -1,26 +1,8 @@
 {
   "teamId": "134845",
   "teamName": "Washington Capitals",
-  "updatedAt": "2026-12-17T22:14:39.410Z",
+  "updatedAt": "2026-12-18T05:36:50.723Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020555",
-      "strEvent": "Washington Capitals vs Detroit Red Wings",
-      "strHomeTeam": "Washington Capitals",
-      "strAwayTeam": "Detroit Red Wings",
-      "dateEvent": "2026-12-17",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-18T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Capital One Arena",
-      "strStatus": "NS",
-      "strTVStation": "DSN, MNMT",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020555",
-      "idHomeTeam": "134845",
-      "idAwayTeam": "134832"
-    },
     {
       "idEvent": "nhl-2026020571",
       "strEvent": "Washington Capitals vs St. Louis Blues",

@@ -1,26 +1,8 @@
 {
   "teamId": "134840",
   "teamName": "New Jersey Devils",
-  "updatedAt": "2026-12-17T22:14:39.410Z",
+  "updatedAt": "2026-12-18T05:36:50.723Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020553",
-      "strEvent": "New Jersey Devils vs Toronto Maple Leafs",
-      "strHomeTeam": "New Jersey Devils",
-      "strAwayTeam": "Toronto Maple Leafs",
-      "dateEvent": "2026-12-17",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-18T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Prudential Center",
-      "strStatus": "NS",
-      "strTVStation": "Disney+, ESPN+, HULU, TSN4",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020553",
-      "idHomeTeam": "134840",
-      "idAwayTeam": "134837"
-    },
     {
       "idEvent": "nhl-2026020567",
       "strEvent": "New Jersey Devils vs Boston Bruins",

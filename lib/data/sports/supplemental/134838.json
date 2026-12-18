@@ -1,26 +1,8 @@
 {
   "teamId": "134838",
   "teamName": "Carolina Hurricanes",
-  "updatedAt": "2026-12-16T08:41:51.618Z",
+  "updatedAt": "2026-12-18T05:36:50.723Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020558",
-      "strEvent": "Utah Mammoth vs Carolina Hurricanes",
-      "strHomeTeam": "Utah Mammoth",
-      "strAwayTeam": "Carolina Hurricanes",
-      "dateEvent": "2026-12-17",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-18T02:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Delta Center",
-      "strStatus": "NS",
-      "strTVStation": "CARNHL, HHN, Mammoth+, SN+, TVAS, Utah16",
-      "updatedAt": "2026-10-12T15:42:26.679Z",
-      "source": "scraped",
-      "sourceEventId": "2026020558",
-      "idHomeTeam": "148494",
-      "idAwayTeam": "134838"
-    },
     {
       "idEvent": "nhl-2026020565",
       "strEvent": "Colorado Avalanche vs Carolina Hurricanes",

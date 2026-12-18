@@ -1,26 +1,8 @@
 {
   "teamId": "134849",
   "teamName": "Edmonton Oilers",
-  "updatedAt": "2026-12-15T14:08:50.758Z",
+  "updatedAt": "2026-12-18T05:36:50.723Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020557",
-      "strEvent": "Edmonton Oilers vs Dallas Stars",
-      "strHomeTeam": "Edmonton Oilers",
-      "strAwayTeam": "Dallas Stars",
-      "dateEvent": "2026-12-17",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-18T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Rogers Place",
-      "strStatus": "NS",
-      "strTVStation": "Prime Video, SN1",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020557",
-      "idHomeTeam": "134849",
-      "idAwayTeam": "134856"
-    },
     {
       "idEvent": "nhl-2026020569",
       "strEvent": "Edmonton Oilers vs Utah Mammoth",
