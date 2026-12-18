@@ -1,25 +1,8 @@
 {
   "teamId": "134880",
   "teamName": "Atlanta Hawks",
-  "updatedAt": "2026-12-16T01:56:01.418Z",
+  "updatedAt": "2026-12-18T04:01:27.768Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910132",
-      "strEvent": "Denver Nuggets vs Atlanta Hawks",
-      "strHomeTeam": "Denver Nuggets",
-      "strAwayTeam": "Atlanta Hawks",
-      "dateEvent": "2026-12-17",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-18T02:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Ball Arena",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-21T21:16:59.037Z",
-      "source": "scraped",
-      "idHomeTeam": "134885",
-      "idAwayTeam": "134880"
-    },
     {
       "idEvent": "scraped-espn-401910146",
       "strEvent": "Atlanta Hawks vs Orlando Magic",
