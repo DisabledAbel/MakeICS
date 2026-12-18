@@ -1,7 +1,7 @@
 {
   "teamId": "134885",
   "teamName": "Denver Nuggets",
-  "updatedAt": "2026-12-18T04:01:27.768Z",
+  "updatedAt": "2026-12-18T21:38:04.196Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910148",
@@ -31,8 +31,8 @@
       "strLeague": "NBA",
       "strVenue": "Intuit Dome",
       "strStatus": "NS",
-      "strTVStation": "ClipperVision",
-      "updatedAt": "2026-10-21T21:16:59.037Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134866",
       "idAwayTeam": "134885"
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Ball Arena",
       "strStatus": "NS",
-      "strTVStation": "DAZN IND",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134885",
       "idAwayTeam": "134873"
@@ -213,13 +213,13 @@
       "strHomeTeam": "New York Knicks",
       "strAwayTeam": "Denver Nuggets",
       "dateEvent": "2027-01-11",
-      "strTime": "00:30:00",
-      "strTimestamp": "2027-01-12T00:30:00Z",
+      "strTime": "00:00:00",
+      "strTimestamp": "2027-01-12T00:00:00Z",
       "strLeague": "NBA",
       "strVenue": "Madison Square Garden",
       "strStatus": "NS",
       "strTVStation": "NBCSN",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134862",
       "idAwayTeam": "134885"

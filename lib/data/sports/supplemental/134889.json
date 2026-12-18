@@ -1,7 +1,7 @@
 {
   "teamId": "134889",
   "teamName": "Utah Jazz",
-  "updatedAt": "2026-12-17T04:44:44.861Z",
+  "updatedAt": "2026-12-18T21:38:04.196Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910136",
@@ -14,8 +14,8 @@
       "strLeague": "NBA",
       "strVenue": "TD Garden",
       "strStatus": "NS",
-      "strTVStation": "KJZZ-TV",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134860",
       "idAwayTeam": "134889"
@@ -31,8 +31,8 @@
       "strLeague": "NBA",
       "strVenue": "Rocket Arena",
       "strStatus": "NS",
-      "strTVStation": "DAZN CLE",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134871",
       "idAwayTeam": "134889"
@@ -48,8 +48,8 @@
       "strLeague": "NBA",
       "strVenue": "Madison Square Garden",
       "strStatus": "NS",
-      "strTVStation": "KJZZ-TV",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134862",
       "idAwayTeam": "134889"
@@ -65,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Delta Center",
       "strStatus": "NS",
-      "strTVStation": "KJZZ-TV",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134889",
       "idAwayTeam": "134873"
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Golden 1 Center",
       "strStatus": "NS",
-      "strTVStation": "KJZZ-TV",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134869",
       "idAwayTeam": "134889"
@@ -99,8 +99,8 @@
       "strLeague": "NBA",
       "strVenue": "Delta Center",
       "strStatus": "NS",
-      "strTVStation": "KJZZ-TV",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134889",
       "idAwayTeam": "134862"

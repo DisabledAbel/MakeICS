@@ -1,7 +1,7 @@
 {
   "teamId": "134875",
   "teamName": "Dallas Mavericks",
-  "updatedAt": "2026-12-18T04:01:27.768Z",
+  "updatedAt": "2026-12-18T21:38:04.196Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910147",
@@ -14,8 +14,8 @@
       "strLeague": "NBA",
       "strVenue": "American Airlines Center",
       "strStatus": "NS",
-      "strTVStation": "KFAA-TV",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134875",
       "idAwayTeam": "134870"
@@ -48,8 +48,8 @@
       "strLeague": "NBA",
       "strVenue": "Golden 1 Center",
       "strStatus": "NS",
-      "strTVStation": "KFAA-TV",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134869",
       "idAwayTeam": "134875"

@@ -1,7 +1,7 @@
 {
   "teamId": "134886",
   "teamName": "Minnesota Timberwolves",
-  "updatedAt": "2026-12-17T04:44:44.861Z",
+  "updatedAt": "2026-12-18T21:38:04.196Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910142",
@@ -14,8 +14,8 @@
       "strLeague": "NBA",
       "strVenue": "Target Center",
       "strStatus": "NS",
-      "strTVStation": "Spectrum Sports Net",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134886",
       "idAwayTeam": "134867"
@@ -31,8 +31,8 @@
       "strLeague": "NBA",
       "strVenue": "Target Center",
       "strStatus": "NS",
-      "strTVStation": "Suns Live",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134886",
       "idAwayTeam": "134868"
@@ -48,8 +48,8 @@
       "strLeague": "NBA",
       "strVenue": "Fiserv Forum",
       "strStatus": "NS",
-      "strTVStation": "MyMi",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134874",
       "idAwayTeam": "134886"
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Chase Center",
       "strStatus": "NS",
-      "strTVStation": "DAZN MIN",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134865",
       "idAwayTeam": "134886"
@@ -213,13 +213,13 @@
       "strHomeTeam": "Minnesota Timberwolves",
       "strAwayTeam": "Cleveland Cavaliers",
       "dateEvent": "2027-01-11",
-      "strTime": "01:00:00",
-      "strTimestamp": "2027-01-12T01:00:00Z",
+      "strTime": "02:30:00",
+      "strTimestamp": "2027-01-12T02:30:00Z",
       "strLeague": "NBA",
       "strVenue": "Target Center",
       "strStatus": "NS",
-      "strTVStation": "DAZN MIN",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBCSN",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134886",
       "idAwayTeam": "134871"

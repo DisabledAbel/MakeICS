@@ -1,7 +1,7 @@
 {
   "teamId": "134862",
   "teamName": "New York Knicks",
-  "updatedAt": "2026-12-17T04:44:44.861Z",
+  "updatedAt": "2026-12-18T21:38:04.196Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910135",
@@ -14,8 +14,8 @@
       "strLeague": "NBA",
       "strVenue": "Capital One Arena",
       "strStatus": "NS",
-      "strTVStation": "MNMT",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134884",
       "idAwayTeam": "134862"
@@ -48,8 +48,8 @@
       "strLeague": "NBA",
       "strVenue": "Madison Square Garden",
       "strStatus": "NS",
-      "strTVStation": "KJZZ-TV",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134862",
       "idAwayTeam": "134889"
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Madison Square Garden",
       "strStatus": "NS",
-      "strTVStation": "DAZN (YES)",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134862",
       "idAwayTeam": "134861"
@@ -99,8 +99,8 @@
       "strLeague": "NBA",
       "strVenue": "Delta Center",
       "strStatus": "NS",
-      "strTVStation": "KJZZ-TV",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134889",
       "idAwayTeam": "134862"
@@ -196,13 +196,13 @@
       "strHomeTeam": "New York Knicks",
       "strAwayTeam": "Denver Nuggets",
       "dateEvent": "2027-01-11",
-      "strTime": "00:30:00",
-      "strTimestamp": "2027-01-12T00:30:00Z",
+      "strTime": "00:00:00",
+      "strTimestamp": "2027-01-12T00:00:00Z",
       "strLeague": "NBA",
       "strVenue": "Madison Square Garden",
       "strStatus": "NS",
       "strTVStation": "NBCSN",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134862",
       "idAwayTeam": "134885"

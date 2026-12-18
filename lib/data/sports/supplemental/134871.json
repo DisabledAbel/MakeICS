@@ -1,7 +1,7 @@
 {
   "teamId": "134871",
   "teamName": "Cleveland Cavaliers",
-  "updatedAt": "2026-12-17T04:44:44.861Z",
+  "updatedAt": "2026-12-18T21:38:04.196Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910138",
@@ -14,8 +14,8 @@
       "strLeague": "NBA",
       "strVenue": "Little Caesars Arena",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-10T06:13:46.235Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134872",
       "idAwayTeam": "134871"
@@ -31,8 +31,8 @@
       "strLeague": "NBA",
       "strVenue": "Rocket Arena",
       "strStatus": "NS",
-      "strTVStation": "DAZN CLE",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134871",
       "idAwayTeam": "134889"
@@ -65,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Capital One Arena",
       "strStatus": "NS",
-      "strTVStation": "MNMT",
-      "updatedAt": "2026-10-25T20:24:35.981Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134884",
       "idAwayTeam": "134871"
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Rocket Arena",
       "strStatus": "NS",
-      "strTVStation": "DAZN CLE",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134871",
       "idAwayTeam": "134884"
@@ -116,8 +116,8 @@
       "strLeague": "NBA",
       "strVenue": "Rocket Arena",
       "strStatus": "NS",
-      "strTVStation": "DAZN CLE",
-      "updatedAt": "2026-10-21T21:16:59.037Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134871",
       "idAwayTeam": "134866"
@@ -213,13 +213,13 @@
       "strHomeTeam": "Minnesota Timberwolves",
       "strAwayTeam": "Cleveland Cavaliers",
       "dateEvent": "2027-01-11",
-      "strTime": "01:00:00",
-      "strTimestamp": "2027-01-12T01:00:00Z",
+      "strTime": "02:30:00",
+      "strTimestamp": "2027-01-12T02:30:00Z",
       "strLeague": "NBA",
       "strVenue": "Target Center",
       "strStatus": "NS",
-      "strTVStation": "DAZN MIN",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBCSN",
+      "updatedAt": "2026-12-18T21:38:04.196Z",
       "source": "scraped",
       "idHomeTeam": "134886",
       "idAwayTeam": "134871"
