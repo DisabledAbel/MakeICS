@@ -1,26 +1,8 @@
 {
   "teamId": "134846",
   "teamName": "Anaheim Ducks",
-  "updatedAt": "2026-12-18T22:09:52.442Z",
+  "updatedAt": "2026-12-19T05:27:06.441Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020564",
-      "strEvent": "Minnesota Wild vs Anaheim Ducks",
-      "strHomeTeam": "Minnesota Wild",
-      "strAwayTeam": "Anaheim Ducks",
-      "dateEvent": "2026-12-18",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-19T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Grand Casino Arena",
-      "strStatus": "NS",
-      "strTVStation": "FOXLA+, KSTP, MINNHL, Prime Video, SN+, Wild+",
-      "updatedAt": "2026-10-15T21:31:03.866Z",
-      "source": "scraped",
-      "sourceEventId": "2026020564",
-      "idHomeTeam": "134857",
-      "idAwayTeam": "134846"
-    },
     {
       "idEvent": "nhl-2026020583",
       "strEvent": "Edmonton Oilers vs Anaheim Ducks",

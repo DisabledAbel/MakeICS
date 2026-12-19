@@ -1,26 +1,8 @@
 {
   "teamId": "134842",
   "teamName": "New York Rangers",
-  "updatedAt": "2026-12-17T06:06:03.667Z",
+  "updatedAt": "2026-12-19T05:27:06.441Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020561",
-      "strEvent": "New York Rangers vs Nashville Predators",
-      "strHomeTeam": "New York Rangers",
-      "strAwayTeam": "Nashville Predators",
-      "dateEvent": "2026-12-18",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-19T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": "MSG 2, MSGSN, SCRIPPS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020561",
-      "idHomeTeam": "134842",
-      "idAwayTeam": "134858"
-    },
     {
       "idEvent": "nhl-2026020582",
       "strEvent": "New York Islanders vs New York Rangers",

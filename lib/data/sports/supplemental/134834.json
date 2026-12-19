@@ -1,26 +1,8 @@
 {
   "teamId": "134834",
   "teamName": "Montreal Canadiens",
-  "updatedAt": "2026-12-18T22:09:52.442Z",
+  "updatedAt": "2026-12-19T05:27:06.441Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020559",
-      "strEvent": "Buffalo Sabres vs Montreal Canadiens",
-      "strHomeTeam": "Buffalo Sabres",
-      "strAwayTeam": "Montreal Canadiens",
-      "dateEvent": "2026-12-18",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-19T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "KeyBank Center",
-      "strStatus": "NS",
-      "strTVStation": "Disney+, ESPN+, HULU, RDS, TSN2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020559",
-      "idHomeTeam": "134831",
-      "idAwayTeam": "134834"
-    },
     {
       "idEvent": "nhl-2026020573",
       "strEvent": "Minnesota Wild vs Montreal Canadiens",

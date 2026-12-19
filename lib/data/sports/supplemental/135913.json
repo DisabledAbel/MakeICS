@@ -1,26 +1,8 @@
 {
   "teamId": "135913",
   "teamName": "Vegas Golden Knights",
-  "updatedAt": "2026-12-18T22:09:52.442Z",
+  "updatedAt": "2026-12-19T05:27:06.441Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020566",
-      "strEvent": "Vegas Golden Knights vs New York Islanders",
-      "strHomeTeam": "Vegas Golden Knights",
-      "strAwayTeam": "New York Islanders",
-      "dateEvent": "2026-12-18",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-19T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "T-Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN, SCRIPPS, SN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020566",
-      "idHomeTeam": "135913",
-      "idAwayTeam": "134841"
-    },
     {
       "idEvent": "nhl-2026020589",
       "strEvent": "Vegas Golden Knights vs Carolina Hurricanes",
