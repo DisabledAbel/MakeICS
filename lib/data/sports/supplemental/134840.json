@@ -1,26 +1,8 @@
 {
   "teamId": "134840",
   "teamName": "New Jersey Devils",
-  "updatedAt": "2026-12-18T05:36:50.723Z",
+  "updatedAt": "2026-12-19T21:28:31.794Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020567",
-      "strEvent": "New Jersey Devils vs Boston Bruins",
-      "strHomeTeam": "New Jersey Devils",
-      "strAwayTeam": "Boston Bruins",
-      "dateEvent": "2026-12-19",
-      "strTime": "17:00:00",
-      "strTimestamp": "2026-12-19T17:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Prudential Center",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN, NESN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020567",
-      "idHomeTeam": "134840",
-      "idAwayTeam": "134830"
-    },
     {
       "idEvent": "nhl-2026020581",
       "strEvent": "New Jersey Devils vs Nashville Predators",

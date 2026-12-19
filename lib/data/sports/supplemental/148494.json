@@ -1,26 +1,8 @@
 {
   "teamId": "148494",
   "teamName": "Utah Mammoth",
-  "updatedAt": "2026-12-18T05:36:50.723Z",
+  "updatedAt": "2026-12-19T21:28:31.794Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020569",
-      "strEvent": "Edmonton Oilers vs Utah Mammoth",
-      "strHomeTeam": "Edmonton Oilers",
-      "strAwayTeam": "Utah Mammoth",
-      "dateEvent": "2026-12-19",
-      "strTime": "20:30:00",
-      "strTimestamp": "2026-12-19T20:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Rogers Place",
-      "strStatus": "NS",
-      "strTVStation": "Mammoth+, SN, SN1, TVAS, Utah16",
-      "updatedAt": "2026-10-12T15:42:26.679Z",
-      "source": "scraped",
-      "sourceEventId": "2026020569",
-      "idHomeTeam": "134849",
-      "idAwayTeam": "148494"
-    },
     {
       "idEvent": "nhl-2026020588",
       "strEvent": "Vancouver Canucks vs Utah Mammoth",

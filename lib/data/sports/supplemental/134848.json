@@ -1,26 +1,8 @@
 {
   "teamId": "134848",
   "teamName": "Calgary Flames",
-  "updatedAt": "2026-12-18T05:36:50.723Z",
+  "updatedAt": "2026-12-19T21:28:31.794Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020568",
-      "strEvent": "Florida Panthers vs Calgary Flames",
-      "strHomeTeam": "Florida Panthers",
-      "strAwayTeam": "Calgary Flames",
-      "dateEvent": "2026-12-19",
-      "strTime": "18:00:00",
-      "strTimestamp": "2026-12-19T18:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Amerant Bank Arena",
-      "strStatus": "NS",
-      "strTVStation": "NHLN, SCRIPPS, SN",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
-      "source": "scraped",
-      "sourceEventId": "2026020568",
-      "idHomeTeam": "134833",
-      "idAwayTeam": "134848"
-    },
     {
       "idEvent": "nhl-2026020597",
       "strEvent": "Dallas Stars vs Calgary Flames",

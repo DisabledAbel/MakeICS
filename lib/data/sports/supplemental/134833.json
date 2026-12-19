@@ -1,26 +1,8 @@
 {
   "teamId": "134833",
   "teamName": "Florida Panthers",
-  "updatedAt": "2026-12-18T22:09:52.442Z",
+  "updatedAt": "2026-12-19T21:28:31.794Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020568",
-      "strEvent": "Florida Panthers vs Calgary Flames",
-      "strHomeTeam": "Florida Panthers",
-      "strAwayTeam": "Calgary Flames",
-      "dateEvent": "2026-12-19",
-      "strTime": "18:00:00",
-      "strTimestamp": "2026-12-19T18:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Amerant Bank Arena",
-      "strStatus": "NS",
-      "strTVStation": "NHLN, SCRIPPS, SN",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
-      "source": "scraped",
-      "sourceEventId": "2026020568",
-      "idHomeTeam": "134833",
-      "idAwayTeam": "134848"
-    },
     {
       "idEvent": "nhl-2026020586",
       "strEvent": "Florida Panthers vs St. Louis Blues",
