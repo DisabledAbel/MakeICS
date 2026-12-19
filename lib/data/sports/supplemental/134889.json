@@ -1,25 +1,8 @@
 {
   "teamId": "134889",
   "teamName": "Utah Jazz",
-  "updatedAt": "2026-12-18T21:38:04.196Z",
+  "updatedAt": "2026-12-19T03:57:21.342Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910136",
-      "strEvent": "Boston Celtics vs Utah Jazz",
-      "strHomeTeam": "Boston Celtics",
-      "strAwayTeam": "Utah Jazz",
-      "dateEvent": "2026-12-18",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-19T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "TD Garden",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134860",
-      "idAwayTeam": "134889"
-    },
     {
       "idEvent": "scraped-espn-401910152",
       "strEvent": "Cleveland Cavaliers vs Utah Jazz",

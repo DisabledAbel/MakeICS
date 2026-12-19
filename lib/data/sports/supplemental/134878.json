@@ -1,25 +1,8 @@
 {
   "teamId": "134878",
   "teamName": "New Orleans Pelicans",
-  "updatedAt": "2026-12-18T21:38:04.196Z",
+  "updatedAt": "2026-12-19T03:57:21.342Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910143",
-      "strEvent": "New Orleans Pelicans vs Sacramento Kings",
-      "strHomeTeam": "New Orleans Pelicans",
-      "strAwayTeam": "Sacramento Kings",
-      "dateEvent": "2026-12-18",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-19T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Smoothie King Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134878",
-      "idAwayTeam": "134869"
-    },
     {
       "idEvent": "scraped-espn-401910155",
       "strEvent": "New Orleans Pelicans vs San Antonio Spurs",

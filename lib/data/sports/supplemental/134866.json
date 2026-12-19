@@ -1,25 +1,8 @@
 {
   "teamId": "134866",
   "teamName": "Los Angeles Clippers",
-  "updatedAt": "2026-12-18T21:38:04.196Z",
+  "updatedAt": "2026-12-19T03:57:21.342Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910134",
-      "strEvent": "Miami Heat vs Los Angeles Clippers",
-      "strHomeTeam": "Miami Heat",
-      "strAwayTeam": "Los Angeles Clippers",
-      "dateEvent": "2026-12-18",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-19T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Kaseya Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134882",
-      "idAwayTeam": "134866"
-    },
     {
       "idEvent": "scraped-espn-401910158",
       "strEvent": "Los Angeles Clippers vs Indiana Pacers",

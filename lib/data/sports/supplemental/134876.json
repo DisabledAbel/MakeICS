@@ -1,25 +1,8 @@
 {
   "teamId": "134876",
   "teamName": "Houston Rockets",
-  "updatedAt": "2026-12-18T21:38:04.196Z",
+  "updatedAt": "2026-12-19T03:57:21.342Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910140",
-      "strEvent": "Memphis Grizzlies vs Houston Rockets",
-      "strHomeTeam": "Memphis Grizzlies",
-      "strAwayTeam": "Houston Rockets",
-      "dateEvent": "2026-12-18",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-19T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "FedExForum",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134877",
-      "idAwayTeam": "134876"
-    },
     {
       "idEvent": "scraped-espn-401910150",
       "strEvent": "Toronto Raptors vs Houston Rockets",

@@ -1,25 +1,8 @@
 {
   "teamId": "134870",
   "teamName": "Chicago Bulls",
-  "updatedAt": "2026-12-18T21:38:04.196Z",
+  "updatedAt": "2026-12-19T03:57:21.342Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910144",
-      "strEvent": "San Antonio Spurs vs Chicago Bulls",
-      "strHomeTeam": "San Antonio Spurs",
-      "strAwayTeam": "Chicago Bulls",
-      "dateEvent": "2026-12-18",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-19T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Frost Bank Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134879",
-      "idAwayTeam": "134870"
-    },
     {
       "idEvent": "scraped-espn-401910147",
       "strEvent": "Dallas Mavericks vs Chicago Bulls",

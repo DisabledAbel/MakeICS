@@ -1,25 +1,8 @@
 {
   "teamId": "134874",
   "teamName": "Milwaukee Bucks",
-  "updatedAt": "2026-12-18T21:38:04.196Z",
+  "updatedAt": "2026-12-19T03:57:21.342Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910141",
-      "strEvent": "Milwaukee Bucks vs Phoenix Suns",
-      "strHomeTeam": "Milwaukee Bucks",
-      "strAwayTeam": "Phoenix Suns",
-      "dateEvent": "2026-12-18",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-19T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Fiserv Forum",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134874",
-      "idAwayTeam": "134868"
-    },
     {
       "idEvent": "scraped-espn-401910157",
       "strEvent": "Milwaukee Bucks vs Golden State Warriors",

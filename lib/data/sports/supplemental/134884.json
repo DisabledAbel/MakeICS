@@ -1,25 +1,8 @@
 {
   "teamId": "134884",
   "teamName": "Washington Wizards",
-  "updatedAt": "2026-12-18T21:38:04.196Z",
+  "updatedAt": "2026-12-19T03:57:21.342Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910135",
-      "strEvent": "Washington Wizards vs New York Knicks",
-      "strHomeTeam": "Washington Wizards",
-      "strAwayTeam": "New York Knicks",
-      "dateEvent": "2026-12-18",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-19T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Capital One Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134884",
-      "idAwayTeam": "134862"
-    },
     {
       "idEvent": "scraped-espn-401910149",
       "strEvent": "Brooklyn Nets vs Washington Wizards",
