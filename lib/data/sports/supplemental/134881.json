@@ -1,25 +1,8 @@
 {
   "teamId": "134881",
   "teamName": "Charlotte Hornets",
-  "updatedAt": "2026-12-19T03:57:21.342Z",
+  "updatedAt": "2026-12-20T03:45:33.592Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910145",
-      "strEvent": "Charlotte Hornets vs Portland Trail Blazers",
-      "strHomeTeam": "Charlotte Hornets",
-      "strAwayTeam": "Portland Trail Blazers",
-      "dateEvent": "2026-12-19",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-12-19T23:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Spectrum Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134881",
-      "idAwayTeam": "134888"
-    },
     {
       "idEvent": "scraped-espn-401910159",
       "strEvent": "Charlotte Hornets vs Philadelphia 76ers",

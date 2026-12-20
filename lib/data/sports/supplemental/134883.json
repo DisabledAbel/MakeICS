@@ -1,25 +1,8 @@
 {
   "teamId": "134883",
   "teamName": "Orlando Magic",
-  "updatedAt": "2026-12-19T03:57:21.342Z",
+  "updatedAt": "2026-12-20T03:45:33.592Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910146",
-      "strEvent": "Atlanta Hawks vs Orlando Magic",
-      "strHomeTeam": "Atlanta Hawks",
-      "strAwayTeam": "Orlando Magic",
-      "dateEvent": "2026-12-19",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-20T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "State Farm Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134880",
-      "idAwayTeam": "134883"
-    },
     {
       "idEvent": "scraped-espn-401910161",
       "strEvent": "Orlando Magic vs Sacramento Kings",
