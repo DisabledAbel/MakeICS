@@ -1,7 +1,7 @@
 {
   "teamId": "134869",
   "teamName": "Sacramento Kings",
-  "updatedAt": "2026-12-19T03:57:21.342Z",
+  "updatedAt": "2026-12-20T21:07:31.609Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910153",
@@ -213,13 +213,13 @@
       "strHomeTeam": "Golden State Warriors",
       "strAwayTeam": "Sacramento Kings",
       "dateEvent": "2027-01-12",
-      "strTime": "04:00:00",
-      "strTimestamp": "2027-01-13T04:00:00Z",
+      "strTime": "03:00:00",
+      "strTimestamp": "2027-01-13T03:00:00Z",
       "strLeague": "NBA",
       "strVenue": "Chase Center",
       "strStatus": "NS",
       "strTVStation": "NBC",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
+      "updatedAt": "2026-12-20T21:07:31.609Z",
       "source": "scraped",
       "idHomeTeam": "134865",
       "idAwayTeam": "134869"

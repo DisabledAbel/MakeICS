@@ -1,25 +1,8 @@
 {
   "teamId": "134884",
   "teamName": "Washington Wizards",
-  "updatedAt": "2026-12-19T03:57:21.342Z",
+  "updatedAt": "2026-12-20T21:07:31.609Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910149",
-      "strEvent": "Brooklyn Nets vs Washington Wizards",
-      "strHomeTeam": "Brooklyn Nets",
-      "strAwayTeam": "Washington Wizards",
-      "dateEvent": "2026-12-20",
-      "strTime": "20:00:00",
-      "strTimestamp": "2026-12-20T20:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Barclays Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134861",
-      "idAwayTeam": "134884"
-    },
     {
       "idEvent": "scraped-espn-401910169",
       "strEvent": "Washington Wizards vs Toronto Raptors",
