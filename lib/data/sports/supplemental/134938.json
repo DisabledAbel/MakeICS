@@ -1,24 +1,10 @@
 {
   "teamId": "134938",
   "teamName": "Chicago Bears",
-  "updatedAt": "2026-12-19T17:08:34.395Z",
+  "updatedAt": "2026-12-20T05:04:14.184Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac603d57-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Buffalo Bills vs Chicago Bears",
-      "strHomeTeam": "Buffalo Bills",
-      "strAwayTeam": "Chicago Bears",
-      "dateEvent": "2026-12-20",
-      "strTime": "01:20:00Z",
-      "strTimestamp": "2026-12-20T01:20:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Highmark Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac7f71a4-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Chicago Bears vs Green Bay Packers",

@@ -1,24 +1,10 @@
 {
   "teamId": "134949",
   "teamName": "Seattle Seahawks",
-  "updatedAt": "2026-12-14T03:48:16.559Z",
+  "updatedAt": "2026-12-20T05:04:14.190Z",
   "generatedAt": "2026-07-18T06:13:33.289Z",
   "generateAt": "2026-07-18T06:13:33.289Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac414151-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Philadelphia Eagles vs Seattle Seahawks",
-      "strHomeTeam": "Philadelphia Eagles",
-      "strAwayTeam": "Seattle Seahawks",
-      "dateEvent": "2026-12-19",
-      "strTime": "22:00:00Z",
-      "strTimestamp": "2026-12-19T22:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Lincoln Financial Field",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac7f77ed-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Seattle Seahawks vs Los Angeles Rams",

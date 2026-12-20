@@ -177392,6 +177392,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac414151-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac414151-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134936.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac414151-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Philadelphia Eagles vs Seattle Seahawks",
+        "strHomeTeam": "Philadelphia Eagles",
+        "strAwayTeam": "Seattle Seahawks",
+        "dateEvent": "2026-12-19",
+        "strTime": "22:00:00Z",
+        "strTimestamp": "2026-12-19T22:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Lincoln Financial Field",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac603d57-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac603d57-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134918.json",

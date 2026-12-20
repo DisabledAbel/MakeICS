@@ -1,24 +1,10 @@
 {
   "teamId": "134918",
   "teamName": "Buffalo Bills",
-  "updatedAt": "2026-12-19T17:08:34.380Z",
+  "updatedAt": "2026-12-20T05:04:14.165Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac603d57-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Buffalo Bills vs Chicago Bears",
-      "strHomeTeam": "Buffalo Bills",
-      "strAwayTeam": "Chicago Bears",
-      "dateEvent": "2026-12-20",
-      "strTime": "01:20:00Z",
-      "strTimestamp": "2026-12-20T01:20:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Highmark Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac7f74ca-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Denver Broncos vs Buffalo Bills",
