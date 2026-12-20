@@ -1,26 +1,8 @@
 {
   "teamId": "134854",
   "teamName": "Chicago Blackhawks",
-  "updatedAt": "2026-12-18T22:09:52.442Z",
+  "updatedAt": "2026-12-20T21:45:25.182Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020577",
-      "strEvent": "Chicago Blackhawks vs Ottawa Senators",
-      "strHomeTeam": "Chicago Blackhawks",
-      "strAwayTeam": "Ottawa Senators",
-      "dateEvent": "2026-12-20",
-      "strTime": "13:00:00",
-      "strTimestamp": "2026-12-20T13:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "PSD Bank Dome",
-      "strStatus": "NS",
-      "strTVStation": "CHSN, ESPN+, NHLN, RDS, TSN5",
-      "updatedAt": "2026-12-18T22:09:52.442Z",
-      "source": "scraped",
-      "sourceEventId": "2026020577",
-      "idHomeTeam": "134854",
-      "idAwayTeam": "134835"
-    },
     {
       "idEvent": "nhl-2026020612",
       "strEvent": "Chicago Blackhawks vs Philadelphia Flyers",
