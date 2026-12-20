@@ -1,26 +1,8 @@
 {
   "teamId": "134837",
   "teamName": "Toronto Maple Leafs",
-  "updatedAt": "2026-12-18T22:09:52.442Z",
+  "updatedAt": "2026-12-20T05:16:56.587Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020570",
-      "strEvent": "Toronto Maple Leafs vs Tampa Bay Lightning",
-      "strHomeTeam": "Toronto Maple Leafs",
-      "strAwayTeam": "Tampa Bay Lightning",
-      "dateEvent": "2026-12-19",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-20T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Scotiabank Arena",
-      "strStatus": "NS",
-      "strTVStation": "SN, The Spot",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020570",
-      "idHomeTeam": "134837",
-      "idAwayTeam": "134836"
-    },
     {
       "idEvent": "nhl-2026020585",
       "strEvent": "Toronto Maple Leafs vs Washington Capitals",

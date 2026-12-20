@@ -1,26 +1,8 @@
 {
   "teamId": "134850",
   "teamName": "Vancouver Canucks",
-  "updatedAt": "2026-12-17T06:06:03.667Z",
+  "updatedAt": "2026-12-20T05:16:56.587Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020575",
-      "strEvent": "Vancouver Canucks vs San Jose Sharks",
-      "strHomeTeam": "Vancouver Canucks",
-      "strAwayTeam": "San Jose Sharks",
-      "dateEvent": "2026-12-19",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-20T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Rogers Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBCSCA, SN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020575",
-      "idHomeTeam": "134850",
-      "idAwayTeam": "134853"
-    },
     {
       "idEvent": "nhl-2026020588",
       "strEvent": "Vancouver Canucks vs Utah Mammoth",
