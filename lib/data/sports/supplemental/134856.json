@@ -1,26 +1,8 @@
 {
   "teamId": "134856",
   "teamName": "Dallas Stars",
-  "updatedAt": "2026-12-20T05:16:56.587Z",
+  "updatedAt": "2026-12-21T05:53:33.705Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020580",
-      "strEvent": "Winnipeg Jets vs Dallas Stars",
-      "strHomeTeam": "Winnipeg Jets",
-      "strAwayTeam": "Dallas Stars",
-      "dateEvent": "2026-12-20",
-      "strTime": "22:00:00",
-      "strTimestamp": "2026-12-20T22:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Canada Life Centre",
-      "strStatus": "NS",
-      "strTVStation": "Prime Video, TSN3",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020580",
-      "idHomeTeam": "134851",
-      "idAwayTeam": "134856"
-    },
     {
       "idEvent": "nhl-2026020597",
       "strEvent": "Dallas Stars vs Calgary Flames",

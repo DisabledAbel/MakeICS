@@ -1,26 +1,8 @@
 {
   "teamId": "140082",
   "teamName": "Seattle Kraken",
-  "updatedAt": "2026-12-19T05:27:06.441Z",
+  "updatedAt": "2026-12-21T05:53:33.705Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020584",
-      "strEvent": "Colorado Avalanche vs Seattle Kraken",
-      "strHomeTeam": "Colorado Avalanche",
-      "strAwayTeam": "Seattle Kraken",
-      "dateEvent": "2026-12-20",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-21T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Ball Arena",
-      "strStatus": "NS",
-      "strTVStation": "ALT, KONG, Prime Video",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020584",
-      "idHomeTeam": "134855",
-      "idAwayTeam": "140082"
-    },
     {
       "idEvent": "nhl-2026020599",
       "strEvent": "Seattle Kraken vs San Jose Sharks",

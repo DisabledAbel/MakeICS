@@ -1,26 +1,8 @@
 {
   "teamId": "134831",
   "teamName": "Buffalo Sabres",
-  "updatedAt": "2026-12-19T05:27:06.441Z",
+  "updatedAt": "2026-12-21T05:53:33.705Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020579",
-      "strEvent": "Buffalo Sabres vs Los Angeles Kings",
-      "strHomeTeam": "Buffalo Sabres",
-      "strAwayTeam": "Los Angeles Kings",
-      "dateEvent": "2026-12-20",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-12-20T23:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "KeyBank Center",
-      "strStatus": "NS",
-      "strTVStation": "ABTV , MSG-B, NHLN, SN+",
-      "updatedAt": "2026-11-19T20:47:33.577Z",
-      "source": "scraped",
-      "sourceEventId": "2026020579",
-      "idHomeTeam": "134831",
-      "idAwayTeam": "134852"
-    },
     {
       "idEvent": "nhl-2026020593",
       "strEvent": "Pittsburgh Penguins vs Buffalo Sabres",

@@ -1,26 +1,8 @@
 {
   "teamId": "134836",
   "teamName": "Tampa Bay Lightning",
-  "updatedAt": "2026-12-20T05:16:56.587Z",
+  "updatedAt": "2026-12-21T05:53:33.705Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020578",
-      "strEvent": "Detroit Red Wings vs Tampa Bay Lightning",
-      "strHomeTeam": "Detroit Red Wings",
-      "strAwayTeam": "Tampa Bay Lightning",
-      "dateEvent": "2026-12-20",
-      "strTime": "22:00:00",
-      "strTimestamp": "2026-12-20T22:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Little Caesars Arena",
-      "strStatus": "NS",
-      "strTVStation": "DSN, SN1, TVAS, The Spot",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020578",
-      "idHomeTeam": "134832",
-      "idAwayTeam": "134836"
-    },
     {
       "idEvent": "nhl-2026020590",
       "strEvent": "Tampa Bay Lightning vs St. Louis Blues",
