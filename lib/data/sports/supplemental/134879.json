@@ -1,25 +1,8 @@
 {
   "teamId": "134879",
   "teamName": "San Antonio Spurs",
-  "updatedAt": "2026-12-19T03:57:21.342Z",
+  "updatedAt": "2026-12-21T04:04:53.868Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910155",
-      "strEvent": "New Orleans Pelicans vs San Antonio Spurs",
-      "strHomeTeam": "New Orleans Pelicans",
-      "strAwayTeam": "San Antonio Spurs",
-      "dateEvent": "2026-12-20",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-21T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Smoothie King Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134878",
-      "idAwayTeam": "134879"
-    },
     {
       "idEvent": "scraped-espn-401910166",
       "strEvent": "San Antonio Spurs vs Milwaukee Bucks",

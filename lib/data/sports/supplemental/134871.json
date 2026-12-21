@@ -1,25 +1,8 @@
 {
   "teamId": "134871",
   "teamName": "Cleveland Cavaliers",
-  "updatedAt": "2026-12-19T03:57:21.342Z",
+  "updatedAt": "2026-12-21T04:04:53.868Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910152",
-      "strEvent": "Cleveland Cavaliers vs Utah Jazz",
-      "strHomeTeam": "Cleveland Cavaliers",
-      "strAwayTeam": "Utah Jazz",
-      "dateEvent": "2026-12-20",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-12-20T23:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Rocket Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134871",
-      "idAwayTeam": "134889"
-    },
     {
       "idEvent": "scraped-espn-401910160",
       "strEvent": "Cleveland Cavaliers vs New York Knicks",

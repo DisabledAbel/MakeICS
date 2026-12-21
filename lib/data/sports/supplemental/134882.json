@@ -1,25 +1,8 @@
 {
   "teamId": "134882",
   "teamName": "Miami Heat",
-  "updatedAt": "2026-12-19T03:57:21.342Z",
+  "updatedAt": "2026-12-21T04:04:53.868Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910153",
-      "strEvent": "Miami Heat vs Sacramento Kings",
-      "strHomeTeam": "Miami Heat",
-      "strAwayTeam": "Sacramento Kings",
-      "dateEvent": "2026-12-20",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-12-20T23:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Kaseya Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134882",
-      "idAwayTeam": "134869"
-    },
     {
       "idEvent": "scraped-espn-401910163",
       "strEvent": "Miami Heat vs Chicago Bulls",

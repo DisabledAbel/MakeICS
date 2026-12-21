@@ -1,25 +1,8 @@
 {
   "teamId": "134869",
   "teamName": "Sacramento Kings",
-  "updatedAt": "2026-12-20T21:07:31.609Z",
+  "updatedAt": "2026-12-21T04:04:53.868Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910153",
-      "strEvent": "Miami Heat vs Sacramento Kings",
-      "strHomeTeam": "Miami Heat",
-      "strAwayTeam": "Sacramento Kings",
-      "dateEvent": "2026-12-20",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-12-20T23:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Kaseya Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134882",
-      "idAwayTeam": "134869"
-    },
     {
       "idEvent": "scraped-espn-401910161",
       "strEvent": "Orlando Magic vs Sacramento Kings",
@@ -218,8 +201,8 @@
       "strLeague": "NBA",
       "strVenue": "Chase Center",
       "strStatus": "NS",
-      "strTVStation": "NBC",
-      "updatedAt": "2026-12-20T21:07:31.609Z",
+      "strTVStation": null,
+      "updatedAt": "2026-12-21T04:04:53.868Z",
       "source": "scraped",
       "idHomeTeam": "134865",
       "idAwayTeam": "134869"
