@@ -5084,9 +5084,9 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
-      "strLocked": "unlocked"
+      "strLocked": "locked"
     },
     {
       "idEvent": "2494522",
@@ -5129,7 +5129,7 @@
       "strMap": null,
       "strTweet1": "",
       "strVideo": "",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "strPostponed": "no",
       "strLocked": "unlocked"
     },
