@@ -1,24 +1,10 @@
 {
   "teamId": "134941",
   "teamName": "Minnesota Vikings",
-  "updatedAt": "2026-12-15T10:07:16.010Z",
+  "updatedAt": "2026-12-21T05:44:01.326Z",
   "generatedAt": "2026-07-18T06:13:33.281Z",
   "generateAt": "2026-07-18T06:13:33.281Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac7f6703-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Minnesota Vikings vs Detroit Lions",
-      "strHomeTeam": "Minnesota Vikings",
-      "strAwayTeam": "Detroit Lions",
-      "dateEvent": "2026-12-21",
-      "strTime": "01:20:00Z",
-      "strTimestamp": "2026-12-21T01:20:00Z",
-      "strLeague": "NFL",
-      "strVenue": "U.S. Bank Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac9e2a00-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Minnesota Vikings vs Washington Commanders",

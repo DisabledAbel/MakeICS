@@ -1,24 +1,10 @@
 {
   "teamId": "134943",
   "teamName": "Carolina Panthers",
-  "updatedAt": "2026-12-20T17:22:00.819Z",
+  "updatedAt": "2026-12-21T05:44:01.328Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac6046a8-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Carolina Panthers vs Cincinnati Bengals",
-      "strHomeTeam": "Carolina Panthers",
-      "strAwayTeam": "Cincinnati Bengals",
-      "dateEvent": "2026-12-20",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-20T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Bank of America Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac9e330f-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Pittsburgh Steelers vs Carolina Panthers",

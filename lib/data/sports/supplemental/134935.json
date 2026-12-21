@@ -1,24 +1,10 @@
 {
   "teamId": "134935",
   "teamName": "New York Giants",
-  "updatedAt": "2026-12-14T03:48:16.546Z",
+  "updatedAt": "2026-12-21T05:44:01.322Z",
   "generatedAt": "2026-07-18T06:13:33.274Z",
   "generateAt": "2026-07-18T06:13:33.274Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac6051b9-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "New York Giants vs Cleveland Browns",
-      "strHomeTeam": "New York Giants",
-      "strAwayTeam": "Cleveland Browns",
-      "dateEvent": "2026-12-20",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-20T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "MetLife Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac9e4d51-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Detroit Lions vs New York Giants",

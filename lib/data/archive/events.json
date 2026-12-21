@@ -177874,6 +177874,226 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac604a6e-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac604a6e-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134919.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac604a6e-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Green Bay Packers vs Miami Dolphins",
+        "strHomeTeam": "Green Bay Packers",
+        "strAwayTeam": "Miami Dolphins",
+        "dateEvent": "2026-12-20",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-20T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Lambeau Field",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac604e37-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac604e37-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134926.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac604e37-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Houston Texans vs Jacksonville Jaguars",
+        "strHomeTeam": "Houston Texans",
+        "strAwayTeam": "Jacksonville Jaguars",
+        "dateEvent": "2026-12-20",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-20T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Reliant Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac6051b9-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac6051b9-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134924.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac6051b9-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "New York Giants vs Cleveland Browns",
+        "strHomeTeam": "New York Giants",
+        "strAwayTeam": "Cleveland Browns",
+        "dateEvent": "2026-12-20",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-20T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "MetLife Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac60550d-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac60550d-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134922.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac60550d-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Pittsburgh Steelers vs Baltimore Ravens",
+        "strHomeTeam": "Pittsburgh Steelers",
+        "strAwayTeam": "Baltimore Ravens",
+        "dateEvent": "2026-12-20",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-20T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Acrisure Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac60584b-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac60584b-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134944.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac60584b-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Tampa Bay Buccaneers vs New Orleans Saints",
+        "strHomeTeam": "Tampa Bay Buccaneers",
+        "strAwayTeam": "New Orleans Saints",
+        "dateEvent": "2026-12-20",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-20T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Raymond James Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac605b63-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac605b63-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134927.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac605b63-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Tennessee Titans vs Indianapolis Colts",
+        "strHomeTeam": "Tennessee Titans",
+        "strAwayTeam": "Indianapolis Colts",
+        "dateEvent": "2026-12-20",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-20T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Nissan Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac605e66-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac605e66-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134937.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac605e66-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Washington Commanders vs Atlanta Falcons",
+        "strHomeTeam": "Washington Commanders",
+        "strAwayTeam": "Atlanta Falcons",
+        "dateEvent": "2026-12-20",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-20T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Northwest Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac60617b-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac60617b-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134921.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac60617b-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Arizona Cardinals vs New York Jets",
+        "strHomeTeam": "Arizona Cardinals",
+        "strAwayTeam": "New York Jets",
+        "dateEvent": "2026-12-20",
+        "strTime": "21:05:00Z",
+        "strTimestamp": "2026-12-20T21:05:00Z",
+        "strLeague": "NFL",
+        "strVenue": "State Farm Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac7f5336-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac7f5336-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134934.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac7f5336-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Los Angeles Rams vs Dallas Cowboys",
+        "strHomeTeam": "Los Angeles Rams",
+        "strAwayTeam": "Dallas Cowboys",
+        "dateEvent": "2026-12-20",
+        "strTime": "21:25:00Z",
+        "strTimestamp": "2026-12-20T21:25:00Z",
+        "strLeague": "NFL",
+        "strVenue": "SoFi Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac7f60fe-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac7f60fe-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134930.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac7f60fe-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Las Vegas Raiders vs Denver Broncos",
+        "strHomeTeam": "Las Vegas Raiders",
+        "strAwayTeam": "Denver Broncos",
+        "dateEvent": "2026-12-20",
+        "strTime": "21:25:00Z",
+        "strTimestamp": "2026-12-20T21:25:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Allegiant Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac7f6703-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac7f6703-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134939.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac7f6703-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Minnesota Vikings vs Detroit Lions",
+        "strHomeTeam": "Minnesota Vikings",
+        "strAwayTeam": "Detroit Lions",
+        "dateEvent": "2026-12-21",
+        "strTime": "01:20:00Z",
+        "strTimestamp": "2026-12-21T01:20:00Z",
+        "strLeague": "NFL",
+        "strVenue": "U.S. Bank Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac7f74ca-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac7f74ca-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134918.json",

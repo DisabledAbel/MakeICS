@@ -1,24 +1,10 @@
 {
   "teamId": "134919",
   "teamName": "Miami Dolphins",
-  "updatedAt": "2026-12-14T03:48:16.525Z",
+  "updatedAt": "2026-12-21T05:44:01.299Z",
   "generatedAt": "2026-07-18T06:13:33.252Z",
   "generateAt": "2026-07-18T06:13:33.252Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac604a6e-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Green Bay Packers vs Miami Dolphins",
-      "strHomeTeam": "Green Bay Packers",
-      "strAwayTeam": "Miami Dolphins",
-      "dateEvent": "2026-12-20",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-20T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Lambeau Field",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac9e3acb-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Miami Dolphins vs Los Angeles Chargers",

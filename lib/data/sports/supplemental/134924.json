@@ -1,24 +1,10 @@
 {
   "teamId": "134924",
   "teamName": "Cleveland Browns",
-  "updatedAt": "2026-12-20T17:22:00.787Z",
+  "updatedAt": "2026-12-21T05:44:01.307Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac6051b9-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "New York Giants vs Cleveland Browns",
-      "strHomeTeam": "New York Giants",
-      "strAwayTeam": "Cleveland Browns",
-      "dateEvent": "2026-12-20",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-20T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "MetLife Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac9e36ff-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Baltimore Ravens vs Cleveland Browns",

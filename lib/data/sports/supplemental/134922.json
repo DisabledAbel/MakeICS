@@ -1,24 +1,10 @@
 {
   "teamId": "134922",
   "teamName": "Baltimore Ravens",
-  "updatedAt": "2026-12-20T17:22:00.780Z",
+  "updatedAt": "2026-12-21T05:44:01.306Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac60550d-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Pittsburgh Steelers vs Baltimore Ravens",
-      "strHomeTeam": "Pittsburgh Steelers",
-      "strAwayTeam": "Baltimore Ravens",
-      "dateEvent": "2026-12-20",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-20T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Acrisure Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac9e36ff-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Baltimore Ravens vs Cleveland Browns",

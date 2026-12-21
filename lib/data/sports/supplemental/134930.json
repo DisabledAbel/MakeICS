@@ -1,24 +1,10 @@
 {
   "teamId": "134930",
   "teamName": "Denver Broncos",
-  "updatedAt": "2026-12-20T17:22:00.798Z",
+  "updatedAt": "2026-12-21T05:44:01.317Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac7f60fe-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Las Vegas Raiders vs Denver Broncos",
-      "strHomeTeam": "Las Vegas Raiders",
-      "strAwayTeam": "Denver Broncos",
-      "dateEvent": "2026-12-20",
-      "strTime": "21:25:00Z",
-      "strTimestamp": "2026-12-20T21:25:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Allegiant Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac7f74ca-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Denver Broncos vs Buffalo Bills",

@@ -1,24 +1,10 @@
 {
   "teamId": "134934",
   "teamName": "Dallas Cowboys",
-  "updatedAt": "2026-12-20T17:22:00.803Z",
+  "updatedAt": "2026-12-21T05:44:01.321Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac7f5336-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Los Angeles Rams vs Dallas Cowboys",
-      "strHomeTeam": "Los Angeles Rams",
-      "strAwayTeam": "Dallas Cowboys",
-      "dateEvent": "2026-12-20",
-      "strTime": "21:25:00Z",
-      "strTimestamp": "2026-12-20T21:25:00Z",
-      "strLeague": "NFL",
-      "strVenue": "SoFi Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac9e4a3a-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Dallas Cowboys vs Jacksonville Jaguars",

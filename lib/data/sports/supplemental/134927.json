@@ -1,24 +1,10 @@
 {
   "teamId": "134927",
   "teamName": "Indianapolis Colts",
-  "updatedAt": "2026-12-15T10:07:16.001Z",
+  "updatedAt": "2026-12-21T05:44:01.314Z",
   "generatedAt": "2026-07-18T06:13:33.265Z",
   "generateAt": "2026-07-18T06:13:33.265Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac605b63-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Tennessee Titans vs Indianapolis Colts",
-      "strHomeTeam": "Tennessee Titans",
-      "strAwayTeam": "Indianapolis Colts",
-      "dateEvent": "2026-12-20",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-20T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Nissan Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac7f7ddf-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Indianapolis Colts vs Cincinnati Bengals",

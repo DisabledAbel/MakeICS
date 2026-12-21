@@ -1,24 +1,10 @@
 {
   "teamId": "134942",
   "teamName": "Atlanta Falcons",
-  "updatedAt": "2026-12-20T17:22:00.816Z",
+  "updatedAt": "2026-12-21T05:44:01.327Z",
   "generatedAt": "2026-07-18T00:00:00.000Z",
   "generateAt": "2026-07-18T00:00:00.000Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac605e66-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Washington Commanders vs Atlanta Falcons",
-      "strHomeTeam": "Washington Commanders",
-      "strAwayTeam": "Atlanta Falcons",
-      "dateEvent": "2026-12-20",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-20T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Northwest Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ac7f7b15-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Atlanta Falcons vs Tampa Bay Buccaneers",
