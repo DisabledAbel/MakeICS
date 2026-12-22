@@ -1,7 +1,7 @@
 {
   "teamId": "134833",
   "teamName": "Florida Panthers",
-  "updatedAt": "2026-12-22T00:47:49.148Z",
+  "updatedAt": "2026-12-22T23:17:52.605Z",
   "events": [
     {
       "idEvent": "nhl-2026020601",
@@ -140,8 +140,8 @@
       "strLeague": "NHL",
       "strVenue": "Rogers Arena",
       "strStatus": "NS",
-      "strTVStation": "SCRIPPS, SN, TVAS2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "SCRIPPS, SN",
+      "updatedAt": "2026-12-22T23:17:52.605Z",
       "source": "scraped",
       "sourceEventId": "2026020719",
       "idHomeTeam": "134850",
@@ -302,8 +302,8 @@
       "strLeague": "NHL",
       "strVenue": "Little Caesars Arena",
       "strStatus": "NS",
-      "strTVStation": "DSN, SCRIPPS, SN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "DSN, NHLN, SCRIPPS, SN",
+      "updatedAt": "2026-12-22T23:17:52.605Z",
       "source": "scraped",
       "sourceEventId": "2026020861",
       "idHomeTeam": "134832",

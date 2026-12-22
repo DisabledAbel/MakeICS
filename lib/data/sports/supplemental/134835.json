@@ -1,7 +1,7 @@
 {
   "teamId": "134835",
   "teamName": "Ottawa Senators",
-  "updatedAt": "2026-12-20T21:45:25.182Z",
+  "updatedAt": "2026-12-22T23:17:52.605Z",
   "events": [
     {
       "idEvent": "nhl-2026020617",
@@ -248,8 +248,8 @@
       "strLeague": "NHL",
       "strVenue": "Canadian Tire Centre",
       "strStatus": "NS",
-      "strTVStation": "CARNHL, HHN, SN+, TVAS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "CARNHL, HHN, NHLN, SN+, TVAS",
+      "updatedAt": "2026-12-22T23:17:52.605Z",
       "source": "scraped",
       "sourceEventId": "2026020832",
       "idHomeTeam": "134835",
@@ -284,8 +284,8 @@
       "strLeague": "NHL",
       "strVenue": "Canadian Tire Centre",
       "strStatus": "NS",
-      "strTVStation": "MSG, SN1, TVAS2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "MSG, NHLN, SN1, TVAS2",
+      "updatedAt": "2026-12-22T23:17:52.605Z",
       "source": "scraped",
       "sourceEventId": "2026020870",
       "idHomeTeam": "134835",

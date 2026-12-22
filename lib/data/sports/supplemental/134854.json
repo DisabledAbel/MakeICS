@@ -1,7 +1,7 @@
 {
   "teamId": "134854",
   "teamName": "Chicago Blackhawks",
-  "updatedAt": "2026-12-20T21:45:25.182Z",
+  "updatedAt": "2026-12-22T23:17:52.605Z",
   "events": [
     {
       "idEvent": "nhl-2026020612",
@@ -122,8 +122,8 @@
       "strLeague": "NHL",
       "strVenue": "Prudential Center",
       "strStatus": "NS",
-      "strTVStation": "CHSN, MSG, SN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "CHSN, MSG, NHLN, SN, TVAS",
+      "updatedAt": "2026-12-22T23:17:52.605Z",
       "source": "scraped",
       "sourceEventId": "2026020709",
       "idHomeTeam": "134840",
@@ -140,8 +140,8 @@
       "strLeague": "NHL",
       "strVenue": "Xfinity Mobile Arena",
       "strStatus": "NS",
-      "strTVStation": "CHSN, NBCSP+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
+      "strTVStation": "CHSN, NBCSP+, NHLN",
+      "updatedAt": "2026-12-22T23:17:52.605Z",
       "source": "scraped",
       "sourceEventId": "2026020722",
       "idHomeTeam": "134843",

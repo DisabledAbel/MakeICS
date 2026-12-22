@@ -1,7 +1,7 @@
 {
   "teamId": "134836",
   "teamName": "Tampa Bay Lightning",
-  "updatedAt": "2026-12-21T05:53:33.705Z",
+  "updatedAt": "2026-12-22T23:17:52.605Z",
   "events": [
     {
       "idEvent": "nhl-2026020590",
@@ -266,8 +266,8 @@
       "strLeague": "NHL",
       "strVenue": "Little Caesars Arena",
       "strStatus": "NS",
-      "strTVStation": "DSN, SN, TVAS, The Spot",
-      "updatedAt": "2026-11-11T06:43:24.503Z",
+      "strTVStation": "DSN, NHLN, SN, TVAS, The Spot",
+      "updatedAt": "2026-12-22T23:17:52.605Z",
       "source": "scraped",
       "sourceEventId": "2026020812",
       "idHomeTeam": "134832",
