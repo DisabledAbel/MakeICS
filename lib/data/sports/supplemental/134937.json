@@ -1,7 +1,7 @@
 {
   "teamId": "134937",
   "teamName": "Washington Commanders",
-  "updatedAt": "2026-12-21T05:44:01.324Z",
+  "updatedAt": "2026-12-22T19:22:02.353Z",
   "generatedAt": "2026-07-18T06:13:33.276Z",
   "generateAt": "2026-07-18T06:13:33.276Z",
   "events": [
@@ -15,6 +15,20 @@
       "strTimestamp": "2026-12-27T01:00:00Z",
       "strLeague": "NFL",
       "strVenue": "U.S. Bank Stadium",
+      "strTVStation": null,
+      "strStatus": "NS",
+      "source": "sportsdataverse"
+    },
+    {
+      "idEvent": "sdv-nfl-acc1dc59-4feb-11f1-abca-2c54536568a9",
+      "strEvent": "Jacksonville Jaguars vs Washington Commanders",
+      "strHomeTeam": "Jacksonville Jaguars",
+      "strAwayTeam": "Washington Commanders",
+      "dateEvent": "2027-01-02",
+      "strTime": "21:30:00Z",
+      "strTimestamp": "2027-01-02T21:30:00Z",
+      "strLeague": "NFL",
+      "strVenue": "EverBank Stadium",
       "strTVStation": null,
       "strStatus": "NS",
       "source": "sportsdataverse"
