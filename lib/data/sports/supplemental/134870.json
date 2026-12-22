@@ -1,25 +1,8 @@
 {
   "teamId": "134870",
   "teamName": "Chicago Bulls",
-  "updatedAt": "2026-12-20T03:45:33.592Z",
+  "updatedAt": "2026-12-22T13:31:36.411Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910163",
-      "strEvent": "Miami Heat vs Chicago Bulls",
-      "strHomeTeam": "Miami Heat",
-      "strAwayTeam": "Chicago Bulls",
-      "dateEvent": "2026-12-21",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-22T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Kaseya Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134882",
-      "idAwayTeam": "134870"
-    },
     {
       "idEvent": "scraped-espn-401910177",
       "strEvent": "Miami Heat vs Chicago Bulls",

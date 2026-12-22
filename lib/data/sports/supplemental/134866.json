@@ -1,25 +1,8 @@
 {
   "teamId": "134866",
   "teamName": "Los Angeles Clippers",
-  "updatedAt": "2026-12-21T04:04:53.868Z",
+  "updatedAt": "2026-12-22T13:31:36.411Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910168",
-      "strEvent": "Los Angeles Clippers vs Denver Nuggets",
-      "strHomeTeam": "Los Angeles Clippers",
-      "strAwayTeam": "Denver Nuggets",
-      "dateEvent": "2026-12-21",
-      "strTime": "03:30:00",
-      "strTimestamp": "2026-12-22T03:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Intuit Dome",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134866",
-      "idAwayTeam": "134885"
-    },
     {
       "idEvent": "scraped-espn-401910186",
       "strEvent": "Los Angeles Clippers vs Golden State Warriors",
