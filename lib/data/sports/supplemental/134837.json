@@ -1,26 +1,8 @@
 {
   "teamId": "134837",
   "teamName": "Toronto Maple Leafs",
-  "updatedAt": "2026-12-20T05:16:56.587Z",
+  "updatedAt": "2026-12-22T00:47:49.148Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020585",
-      "strEvent": "Toronto Maple Leafs vs Washington Capitals",
-      "strHomeTeam": "Toronto Maple Leafs",
-      "strAwayTeam": "Washington Capitals",
-      "dateEvent": "2026-12-21",
-      "strTime": "19:00:00",
-      "strTimestamp": "2026-12-21T19:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Scotiabank Arena",
-      "strStatus": "NS",
-      "strTVStation": "ESPN+, MNMT, NHLN, SN+",
-      "updatedAt": "2026-12-18T22:09:52.442Z",
-      "source": "scraped",
-      "sourceEventId": "2026020585",
-      "idHomeTeam": "134837",
-      "idAwayTeam": "134845"
-    },
     {
       "idEvent": "nhl-2026020595",
       "strEvent": "Detroit Red Wings vs Toronto Maple Leafs",

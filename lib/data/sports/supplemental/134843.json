@@ -1,26 +1,8 @@
 {
   "teamId": "134843",
   "teamName": "Philadelphia Flyers",
-  "updatedAt": "2026-12-20T21:45:25.182Z",
+  "updatedAt": "2026-12-22T00:47:49.148Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020587",
-      "strEvent": "Philadelphia Flyers vs Columbus Blue Jackets",
-      "strHomeTeam": "Philadelphia Flyers",
-      "strAwayTeam": "Columbus Blue Jackets",
-      "dateEvent": "2026-12-21",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-22T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Xfinity Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "CBJHN, CBJNHL, NBCSP, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020587",
-      "idHomeTeam": "134843",
-      "idAwayTeam": "134839"
-    },
     {
       "idEvent": "nhl-2026020612",
       "strEvent": "Chicago Blackhawks vs Philadelphia Flyers",
