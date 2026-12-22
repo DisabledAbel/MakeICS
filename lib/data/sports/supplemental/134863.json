@@ -1,25 +1,8 @@
 {
   "teamId": "134863",
   "teamName": "Philadelphia 76ers",
-  "updatedAt": "2026-12-18T21:38:04.196Z",
+  "updatedAt": "2026-12-22T00:05:06.073Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910159",
-      "strEvent": "Charlotte Hornets vs Philadelphia 76ers",
-      "strHomeTeam": "Charlotte Hornets",
-      "strAwayTeam": "Philadelphia 76ers",
-      "dateEvent": "2026-12-21",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-22T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Spectrum Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134881",
-      "idAwayTeam": "134863"
-    },
     {
       "idEvent": "scraped-espn-401910179",
       "strEvent": "Philadelphia 76ers vs Houston Rockets",

@@ -1,25 +1,8 @@
 {
   "teamId": "134869",
   "teamName": "Sacramento Kings",
-  "updatedAt": "2026-12-21T04:04:53.868Z",
+  "updatedAt": "2026-12-22T00:05:06.073Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910161",
-      "strEvent": "Orlando Magic vs Sacramento Kings",
-      "strHomeTeam": "Orlando Magic",
-      "strAwayTeam": "Sacramento Kings",
-      "dateEvent": "2026-12-21",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-22T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Kia Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134883",
-      "idAwayTeam": "134869"
-    },
     {
       "idEvent": "scraped-espn-401910185",
       "strEvent": "Sacramento Kings vs Dallas Mavericks",
