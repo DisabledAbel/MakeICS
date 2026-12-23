@@ -9,23 +9,18 @@
     "name": "Montreal Mayhem",
     "verifiedAt": "2026-12-08T23:56:42.475Z"
   },
-  "The Real Housewives of New York City-16-15": {
-    "airdate": "2026-12-22",
-    "name": "Much Ado About Brunching",
-    "verifiedAt": "2026-12-14T04:10:57.225Z"
-  },
   "WWE Friday Night SmackDown-28-9": {
     "airdate": "2027-02-26",
     "name": "Ambush & Opportunism",
     "verifiedAt": "2026-12-19T17:28:52.325Z"
   },
   "WWE Friday Night SmackDown-28-12": {
-    "airdate": "2027-03-19",
+    "airdate": "2026-03-20",
     "name": "Chaos in Carolina",
     "verifiedAt": "2026-12-19T17:28:59.665Z"
   },
   "Untold Stories of the E.R.-16-10": {
-    "airdate": "2026-12-30",
+    "airdate": "2026-12-16",
     "name": "Episode #16.10",
     "verifiedAt": "2026-12-20T17:40:04.384Z"
   },
@@ -33,5 +28,55 @@
     "airdate": "2027-02-19",
     "name": "Chamber Doors Crack Open",
     "verifiedAt": "2026-12-22T19:50:49.468Z"
+  },
+  "WWE Friday Night SmackDown-28-1": {
+    "airdate": "2026-01-02",
+    "name": "Happy New Year 2026",
+    "verifiedAt": "2026-12-23T19:28:58.274Z"
+  },
+  "WWE Friday Night SmackDown-28-2": {
+    "airdate": "2026-01-09",
+    "name": "Three Stages of Hell in Berlin",
+    "verifiedAt": "2026-12-23T19:29:01.101Z"
+  },
+  "WWE Friday Night SmackDown-28-3": {
+    "airdate": "2026-01-16",
+    "name": "London Calling",
+    "verifiedAt": "2026-12-23T19:29:03.651Z"
+  },
+  "WWE Friday Night SmackDown-28-5": {
+    "airdate": "2027-01-29",
+    "name": "Rumble Eve Chaos",
+    "verifiedAt": "2026-12-23T19:29:08.879Z"
+  },
+  "WWE Friday Night SmackDown-28-6": {
+    "airdate": "2026-02-06",
+    "name": "Royal Rumble 2026 Fallout",
+    "verifiedAt": "2026-12-23T19:29:11.378Z"
+  },
+  "WWE Friday Night SmackDown-28-7": {
+    "airdate": "2026-02-13",
+    "name": "Chamber Bound",
+    "verifiedAt": "2026-12-23T19:29:13.777Z"
+  },
+  "WWE Friday Night SmackDown-28-10": {
+    "airdate": "2026-03-06",
+    "name": "Elimination Chamber 2026 Fallout",
+    "verifiedAt": "2026-12-23T19:29:21.299Z"
+  },
+  "WWE Friday Night SmackDown-28-11": {
+    "airdate": "2026-03-13",
+    "name": "Viper's Venom Unleashed",
+    "verifiedAt": "2026-12-23T19:29:23.708Z"
+  },
+  "The Real Housewives of Salt Lake City-7-16": {
+    "airdate": "2027-01-06",
+    "name": "Chosen Family",
+    "verifiedAt": "2026-12-23T19:30:18.155Z"
+  },
+  "48 Hours-39-11": {
+    "airdate": "2026-01-03",
+    "name": "Coached to Kill",
+    "verifiedAt": "2026-12-23T19:30:55.952Z"
   }
 }
