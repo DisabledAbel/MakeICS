@@ -1,25 +1,8 @@
 {
   "teamId": "134864",
   "teamName": "Toronto Raptors",
-  "updatedAt": "2026-12-20T21:07:31.609Z",
+  "updatedAt": "2026-12-23T04:53:01.667Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910169",
-      "strEvent": "Washington Wizards vs Toronto Raptors",
-      "strHomeTeam": "Washington Wizards",
-      "strAwayTeam": "Toronto Raptors",
-      "dateEvent": "2026-12-22",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-23T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Capital One Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134884",
-      "idAwayTeam": "134864"
-    },
     {
       "idEvent": "scraped-espn-401910180",
       "strEvent": "Memphis Grizzlies vs Toronto Raptors",

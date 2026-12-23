@@ -1,25 +1,8 @@
 {
   "teamId": "134865",
   "teamName": "Golden State Warriors",
-  "updatedAt": "2026-12-21T04:04:53.868Z",
+  "updatedAt": "2026-12-23T04:53:01.667Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910171",
-      "strEvent": "Golden State Warriors vs Dallas Mavericks",
-      "strHomeTeam": "Golden State Warriors",
-      "strAwayTeam": "Dallas Mavericks",
-      "dateEvent": "2026-12-22",
-      "strTime": "03:30:00",
-      "strTimestamp": "2026-12-23T03:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Chase Center",
-      "strStatus": "NS",
-      "strTVStation": "NBC",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134865",
-      "idAwayTeam": "134875"
-    },
     {
       "idEvent": "scraped-espn-401910186",
       "strEvent": "Los Angeles Clippers vs Golden State Warriors",

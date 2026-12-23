@@ -1,25 +1,8 @@
 {
   "teamId": "134872",
   "teamName": "Detroit Pistons",
-  "updatedAt": "2026-12-21T04:04:53.868Z",
+  "updatedAt": "2026-12-23T04:53:01.667Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910170",
-      "strEvent": "Oklahoma City Thunder vs Detroit Pistons",
-      "strHomeTeam": "Oklahoma City Thunder",
-      "strAwayTeam": "Detroit Pistons",
-      "dateEvent": "2026-12-22",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-23T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Paycom Center",
-      "strStatus": "NS",
-      "strTVStation": "NBC",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134887",
-      "idAwayTeam": "134872"
-    },
     {
       "idEvent": "scraped-espn-401910172",
       "strEvent": "Atlanta Hawks vs Detroit Pistons",
