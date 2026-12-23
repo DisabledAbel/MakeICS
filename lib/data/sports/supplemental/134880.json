@@ -1,7 +1,7 @@
 {
   "teamId": "134880",
   "teamName": "Atlanta Hawks",
-  "updatedAt": "2026-12-21T04:04:53.868Z",
+  "updatedAt": "2026-12-23T22:36:05.066Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910172",
@@ -133,8 +133,8 @@
       "strLeague": "NBA",
       "strVenue": "Spectrum Center",
       "strStatus": "NS",
-      "strTVStation": "DAZN CHA",
-      "updatedAt": "2026-10-21T21:16:59.037Z",
+      "strTVStation": null,
+      "updatedAt": "2026-12-23T22:36:05.066Z",
       "source": "scraped",
       "idHomeTeam": "134881",
       "idAwayTeam": "134880"

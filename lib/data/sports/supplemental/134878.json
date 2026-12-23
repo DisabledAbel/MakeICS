@@ -1,7 +1,7 @@
 {
   "teamId": "134878",
   "teamName": "New Orleans Pelicans",
-  "updatedAt": "2026-12-22T13:31:36.411Z",
+  "updatedAt": "2026-12-23T22:36:05.066Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910182",
@@ -609,8 +609,8 @@
       "strLeague": "NBA",
       "strVenue": "Spectrum Center",
       "strStatus": "NS",
-      "strTVStation": "DAZN CHA",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "GCSEN",
+      "updatedAt": "2026-12-23T22:36:05.066Z",
       "source": "scraped",
       "idHomeTeam": "134881",
       "idAwayTeam": "134878"

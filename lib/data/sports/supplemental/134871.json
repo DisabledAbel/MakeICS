@@ -1,7 +1,7 @@
 {
   "teamId": "134871",
   "teamName": "Cleveland Cavaliers",
-  "updatedAt": "2026-12-22T00:05:06.073Z",
+  "updatedAt": "2026-12-23T22:36:05.066Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910174",
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Spectrum Center",
       "strStatus": "NS",
-      "strTVStation": "DAZN CHA",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": null,
+      "updatedAt": "2026-12-23T22:36:05.066Z",
       "source": "scraped",
       "idHomeTeam": "134881",
       "idAwayTeam": "134871"

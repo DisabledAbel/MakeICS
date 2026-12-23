@@ -1,7 +1,7 @@
 {
   "teamId": "134860",
   "teamName": "Boston Celtics",
-  "updatedAt": "2026-12-21T04:04:53.868Z",
+  "updatedAt": "2026-12-23T22:36:05.066Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910175",
@@ -269,8 +269,8 @@
       "strLeague": "NBA",
       "strVenue": "TD Garden",
       "strStatus": "NS",
-      "strTVStation": "DAZN CHA",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": null,
+      "updatedAt": "2026-12-23T22:36:05.066Z",
       "source": "scraped",
       "idHomeTeam": "134860",
       "idAwayTeam": "134881"
