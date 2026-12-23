@@ -1,26 +1,8 @@
 {
   "teamId": "134841",
   "teamName": "New York Islanders",
-  "updatedAt": "2026-12-22T23:17:52.605Z",
+  "updatedAt": "2026-12-23T06:14:45.065Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020591",
-      "strEvent": "New York Islanders vs Boston Bruins",
-      "strHomeTeam": "New York Islanders",
-      "strAwayTeam": "Boston Bruins",
-      "dateEvent": "2026-12-22",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-23T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "UBS Arena",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN, NESN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020591",
-      "idHomeTeam": "134841",
-      "idAwayTeam": "134830"
-    },
     {
       "idEvent": "nhl-2026020602",
       "strEvent": "Boston Bruins vs New York Islanders",

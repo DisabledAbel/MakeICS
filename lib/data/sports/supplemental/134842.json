@@ -1,26 +1,8 @@
 {
   "teamId": "134842",
   "teamName": "New York Rangers",
-  "updatedAt": "2026-12-22T23:17:52.605Z",
+  "updatedAt": "2026-12-23T06:14:45.065Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020592",
-      "strEvent": "New York Rangers vs New Jersey Devils",
-      "strHomeTeam": "New York Rangers",
-      "strAwayTeam": "New Jersey Devils",
-      "dateEvent": "2026-12-22",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-23T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": "MSG, MSGSN2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020592",
-      "idHomeTeam": "134842",
-      "idAwayTeam": "134840"
-    },
     {
       "idEvent": "nhl-2026020614",
       "strEvent": "St. Louis Blues vs New York Rangers",

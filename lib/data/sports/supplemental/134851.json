@@ -1,26 +1,8 @@
 {
   "teamId": "134851",
   "teamName": "Winnipeg Jets",
-  "updatedAt": "2026-12-22T23:17:52.605Z",
+  "updatedAt": "2026-12-23T06:14:45.065Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020596",
-      "strEvent": "Nashville Predators vs Winnipeg Jets",
-      "strHomeTeam": "Nashville Predators",
-      "strAwayTeam": "Winnipeg Jets",
-      "dateEvent": "2026-12-22",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-23T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Bridgestone Arena",
-      "strStatus": "NS",
-      "strTVStation": "SCRIPPS, TSN3",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020596",
-      "idHomeTeam": "134858",
-      "idAwayTeam": "134851"
-    },
     {
       "idEvent": "nhl-2026020608",
       "strEvent": "Minnesota Wild vs Winnipeg Jets",

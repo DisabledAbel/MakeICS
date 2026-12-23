@@ -1,26 +1,8 @@
 {
   "teamId": "134857",
   "teamName": "Minnesota Wild",
-  "updatedAt": "2026-12-22T23:17:52.605Z",
+  "updatedAt": "2026-12-23T06:14:45.065Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020598",
-      "strEvent": "Minnesota Wild vs Los Angeles Kings",
-      "strHomeTeam": "Minnesota Wild",
-      "strAwayTeam": "Los Angeles Kings",
-      "dateEvent": "2026-12-22",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-23T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Grand Casino Arena",
-      "strStatus": "NS",
-      "strTVStation": "Disney+, ESPN+, HULU",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020598",
-      "idHomeTeam": "134857",
-      "idAwayTeam": "134852"
-    },
     {
       "idEvent": "nhl-2026020608",
       "strEvent": "Minnesota Wild vs Winnipeg Jets",

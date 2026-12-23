@@ -1,26 +1,8 @@
 {
   "teamId": "134836",
   "teamName": "Tampa Bay Lightning",
-  "updatedAt": "2026-12-22T23:17:52.605Z",
+  "updatedAt": "2026-12-23T06:14:45.065Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020590",
-      "strEvent": "Tampa Bay Lightning vs St. Louis Blues",
-      "strHomeTeam": "Tampa Bay Lightning",
-      "strAwayTeam": "St. Louis Blues",
-      "dateEvent": "2026-12-22",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-23T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Benchmark International Arena",
-      "strStatus": "NS",
-      "strTVStation": "HBO MAX, SN+, TNT, truTV",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020590",
-      "idHomeTeam": "134836",
-      "idAwayTeam": "134859"
-    },
     {
       "idEvent": "nhl-2026020601",
       "strEvent": "Florida Panthers vs Tampa Bay Lightning",

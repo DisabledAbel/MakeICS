@@ -1,26 +1,8 @@
 {
   "teamId": "135913",
   "teamName": "Vegas Golden Knights",
-  "updatedAt": "2026-12-22T23:17:52.605Z",
+  "updatedAt": "2026-12-23T06:14:45.065Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020600",
-      "strEvent": "Anaheim Ducks vs Vegas Golden Knights",
-      "strHomeTeam": "Anaheim Ducks",
-      "strAwayTeam": "Vegas Golden Knights",
-      "dateEvent": "2026-12-22",
-      "strTime": "02:30:00",
-      "strTimestamp": "2026-12-23T02:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Honda Center",
-      "strStatus": "NS",
-      "strTVStation": "HBO MAX, SN+, TNT, truTV",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020600",
-      "idHomeTeam": "134846",
-      "idAwayTeam": "135913"
-    },
     {
       "idEvent": "nhl-2026020611",
       "strEvent": "San Jose Sharks vs Vegas Golden Knights",

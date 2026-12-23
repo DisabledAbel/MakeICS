@@ -1,26 +1,8 @@
 {
   "teamId": "134848",
   "teamName": "Calgary Flames",
-  "updatedAt": "2026-12-22T23:17:52.605Z",
+  "updatedAt": "2026-12-23T06:14:45.065Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020597",
-      "strEvent": "Dallas Stars vs Calgary Flames",
-      "strHomeTeam": "Dallas Stars",
-      "strAwayTeam": "Calgary Flames",
-      "dateEvent": "2026-12-22",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-23T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "American Airlines Center",
-      "strStatus": "NS",
-      "strTVStation": "KDFW 4, Prime Video, SNW",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020597",
-      "idHomeTeam": "134856",
-      "idAwayTeam": "134848"
-    },
     {
       "idEvent": "nhl-2026020609",
       "strEvent": "Calgary Flames vs Vancouver Canucks",

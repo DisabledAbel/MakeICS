@@ -1,26 +1,8 @@
 {
   "teamId": "134853",
   "teamName": "San Jose Sharks",
-  "updatedAt": "2026-12-22T23:17:52.605Z",
+  "updatedAt": "2026-12-23T06:14:45.065Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020599",
-      "strEvent": "Seattle Kraken vs San Jose Sharks",
-      "strHomeTeam": "Seattle Kraken",
-      "strAwayTeam": "San Jose Sharks",
-      "dateEvent": "2026-12-22",
-      "strTime": "02:40:00",
-      "strTimestamp": "2026-12-23T02:40:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Climate Pledge Arena",
-      "strStatus": "NS",
-      "strTVStation": "KONG, NBCSCA, Prime Video, SN, SN360",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020599",
-      "idHomeTeam": "140082",
-      "idAwayTeam": "134853"
-    },
     {
       "idEvent": "nhl-2026020611",
       "strEvent": "San Jose Sharks vs Vegas Golden Knights",
