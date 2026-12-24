@@ -1,25 +1,8 @@
 {
   "teamId": "134869",
   "teamName": "Sacramento Kings",
-  "updatedAt": "2026-12-23T22:36:05.066Z",
+  "updatedAt": "2026-12-24T04:58:02.753Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910185",
-      "strEvent": "Sacramento Kings vs Dallas Mavericks",
-      "strHomeTeam": "Sacramento Kings",
-      "strAwayTeam": "Dallas Mavericks",
-      "dateEvent": "2026-12-23",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-24T03:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Golden 1 Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134869",
-      "idAwayTeam": "134875"
-    },
     {
       "idEvent": "scraped-espn-401910200",
       "strEvent": "Sacramento Kings vs Utah Jazz",

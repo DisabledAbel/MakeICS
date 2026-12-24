@@ -1,25 +1,8 @@
 {
   "teamId": "134876",
   "teamName": "Houston Rockets",
-  "updatedAt": "2026-12-23T22:36:05.066Z",
+  "updatedAt": "2026-12-24T04:58:02.753Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910179",
-      "strEvent": "Philadelphia 76ers vs Houston Rockets",
-      "strHomeTeam": "Philadelphia 76ers",
-      "strAwayTeam": "Houston Rockets",
-      "dateEvent": "2026-12-23",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-24T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Xfinity Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "Prime Video",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134863",
-      "idAwayTeam": "134876"
-    },
     {
       "idEvent": "scraped-espn-401910195",
       "strEvent": "Houston Rockets vs Oklahoma City Thunder",

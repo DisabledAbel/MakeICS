@@ -1,25 +1,8 @@
 {
   "teamId": "134887",
   "teamName": "Oklahoma City Thunder",
-  "updatedAt": "2026-12-23T04:53:01.667Z",
+  "updatedAt": "2026-12-24T04:58:02.753Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910182",
-      "strEvent": "New Orleans Pelicans vs Oklahoma City Thunder",
-      "strHomeTeam": "New Orleans Pelicans",
-      "strAwayTeam": "Oklahoma City Thunder",
-      "dateEvent": "2026-12-23",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-24T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Smoothie King Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134878",
-      "idAwayTeam": "134887"
-    },
     {
       "idEvent": "scraped-espn-401909100",
       "strEvent": "Minnesota Timberwolves vs Oklahoma City Thunder",

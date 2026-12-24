@@ -1,25 +1,8 @@
 {
   "teamId": "134860",
   "teamName": "Boston Celtics",
-  "updatedAt": "2026-12-23T22:36:05.066Z",
+  "updatedAt": "2026-12-24T04:58:02.753Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910175",
-      "strEvent": "Boston Celtics vs Portland Trail Blazers",
-      "strHomeTeam": "Boston Celtics",
-      "strAwayTeam": "Portland Trail Blazers",
-      "dateEvent": "2026-12-23",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-24T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "TD Garden",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134860",
-      "idAwayTeam": "134888"
-    },
     {
       "idEvent": "scraped-espn-401909098",
       "strEvent": "Boston Celtics vs Miami Heat",

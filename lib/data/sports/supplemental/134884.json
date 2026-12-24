@@ -1,25 +1,8 @@
 {
   "teamId": "134884",
   "teamName": "Washington Wizards",
-  "updatedAt": "2026-12-23T04:53:01.667Z",
+  "updatedAt": "2026-12-24T04:58:02.753Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910174",
-      "strEvent": "Washington Wizards vs Cleveland Cavaliers",
-      "strHomeTeam": "Washington Wizards",
-      "strAwayTeam": "Cleveland Cavaliers",
-      "dateEvent": "2026-12-23",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-24T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Capital One Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134884",
-      "idAwayTeam": "134871"
-    },
     {
       "idEvent": "scraped-espn-401910187",
       "strEvent": "Washington Wizards vs Portland Trail Blazers",

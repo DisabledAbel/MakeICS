@@ -1,25 +1,8 @@
 {
   "teamId": "134886",
   "teamName": "Minnesota Timberwolves",
-  "updatedAt": "2026-12-22T13:31:36.411Z",
+  "updatedAt": "2026-12-24T04:58:02.753Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910181",
-      "strEvent": "Milwaukee Bucks vs Minnesota Timberwolves",
-      "strHomeTeam": "Milwaukee Bucks",
-      "strAwayTeam": "Minnesota Timberwolves",
-      "dateEvent": "2026-12-23",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-24T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Fiserv Forum",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134874",
-      "idAwayTeam": "134886"
-    },
     {
       "idEvent": "scraped-espn-401909100",
       "strEvent": "Minnesota Timberwolves vs Oklahoma City Thunder",

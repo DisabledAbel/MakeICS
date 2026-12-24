@@ -1,25 +1,8 @@
 {
   "teamId": "134867",
   "teamName": "Los Angeles Lakers",
-  "updatedAt": "2026-12-22T13:31:36.411Z",
+  "updatedAt": "2026-12-24T04:58:02.753Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910184",
-      "strEvent": "Los Angeles Lakers vs Denver Nuggets",
-      "strHomeTeam": "Los Angeles Lakers",
-      "strAwayTeam": "Denver Nuggets",
-      "dateEvent": "2026-12-23",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-24T03:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "crypto.com Arena",
-      "strStatus": "NS",
-      "strTVStation": "Prime Video",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134867",
-      "idAwayTeam": "134885"
-    },
     {
       "idEvent": "scraped-espn-401909099",
       "strEvent": "Los Angeles Lakers vs Philadelphia 76ers",

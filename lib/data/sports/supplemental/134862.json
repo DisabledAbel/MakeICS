@@ -1,25 +1,8 @@
 {
   "teamId": "134862",
   "teamName": "New York Knicks",
-  "updatedAt": "2026-12-23T22:36:05.066Z",
+  "updatedAt": "2026-12-24T04:58:02.753Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910178",
-      "strEvent": "New York Knicks vs Utah Jazz",
-      "strHomeTeam": "New York Knicks",
-      "strAwayTeam": "Utah Jazz",
-      "dateEvent": "2026-12-23",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-24T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134862",
-      "idAwayTeam": "134889"
-    },
     {
       "idEvent": "scraped-espn-401909097",
       "strEvent": "New York Knicks vs San Antonio Spurs",

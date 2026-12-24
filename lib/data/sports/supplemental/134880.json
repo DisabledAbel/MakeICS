@@ -1,25 +1,8 @@
 {
   "teamId": "134880",
   "teamName": "Atlanta Hawks",
-  "updatedAt": "2026-12-23T22:36:05.066Z",
+  "updatedAt": "2026-12-24T04:58:02.753Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910172",
-      "strEvent": "Atlanta Hawks vs Detroit Pistons",
-      "strHomeTeam": "Atlanta Hawks",
-      "strAwayTeam": "Detroit Pistons",
-      "dateEvent": "2026-12-23",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-24T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "State Farm Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134880",
-      "idAwayTeam": "134872"
-    },
     {
       "idEvent": "scraped-espn-401910188",
       "strEvent": "Atlanta Hawks vs Charlotte Hornets",

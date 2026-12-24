@@ -1,25 +1,8 @@
 {
   "teamId": "134865",
   "teamName": "Golden State Warriors",
-  "updatedAt": "2026-12-23T22:36:05.066Z",
+  "updatedAt": "2026-12-24T04:58:02.753Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910186",
-      "strEvent": "Los Angeles Clippers vs Golden State Warriors",
-      "strHomeTeam": "Los Angeles Clippers",
-      "strAwayTeam": "Golden State Warriors",
-      "dateEvent": "2026-12-23",
-      "strTime": "03:30:00",
-      "strTimestamp": "2026-12-24T03:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Intuit Dome",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134866",
-      "idAwayTeam": "134865"
-    },
     {
       "idEvent": "scraped-espn-401909101",
       "strEvent": "Golden State Warriors vs Denver Nuggets",
