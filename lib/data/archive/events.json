@@ -179361,6 +179361,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac7f6e6e-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac7f6e6e-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134926.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac7f6e6e-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Philadelphia Eagles vs Houston Texans",
+        "strHomeTeam": "Philadelphia Eagles",
+        "strAwayTeam": "Houston Texans",
+        "dateEvent": "2026-12-25",
+        "strTime": "01:15:00Z",
+        "strTimestamp": "2026-12-25T01:15:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Lincoln Financial Field",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac7f74ca-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac7f74ca-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134918.json",
