@@ -1,25 +1,8 @@
 {
   "teamId": "134879",
   "teamName": "San Antonio Spurs",
-  "updatedAt": "2026-12-24T04:58:02.753Z",
+  "updatedAt": "2026-12-25T22:29:49.216Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401909097",
-      "strEvent": "New York Knicks vs San Antonio Spurs",
-      "strHomeTeam": "New York Knicks",
-      "strAwayTeam": "San Antonio Spurs",
-      "dateEvent": "2026-12-25",
-      "strTime": "17:00:00",
-      "strTimestamp": "2026-12-25T17:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": "ABC",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134862",
-      "idAwayTeam": "134879"
-    },
     {
       "idEvent": "scraped-espn-401910202",
       "strEvent": "San Antonio Spurs vs Atlanta Hawks",
