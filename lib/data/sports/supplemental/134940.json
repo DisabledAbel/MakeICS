@@ -1,24 +1,10 @@
 {
   "teamId": "134940",
   "teamName": "Green Bay Packers",
-  "updatedAt": "2026-12-21T05:44:01.326Z",
+  "updatedAt": "2026-12-25T18:45:12.876Z",
   "generatedAt": "2026-07-18T06:13:33.280Z",
   "generateAt": "2026-07-18T06:13:33.280Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac7f71a4-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Chicago Bears vs Green Bay Packers",
-      "strHomeTeam": "Chicago Bears",
-      "strAwayTeam": "Green Bay Packers",
-      "dateEvent": "2026-12-25",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-25T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Soldier Field",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ace0ae7b-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Green Bay Packers vs Houston Texans",

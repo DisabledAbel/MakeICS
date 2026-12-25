@@ -179381,6 +179381,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac7f71a4-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac7f71a4-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134940.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac7f71a4-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Chicago Bears vs Green Bay Packers",
+        "strHomeTeam": "Chicago Bears",
+        "strAwayTeam": "Green Bay Packers",
+        "dateEvent": "2026-12-25",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-25T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Soldier Field",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac7f74ca-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac7f74ca-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134918.json",
