@@ -1,25 +1,8 @@
 {
   "teamId": "134887",
   "teamName": "Oklahoma City Thunder",
-  "updatedAt": "2026-12-24T04:58:02.753Z",
+  "updatedAt": "2026-12-26T04:42:05.903Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401909100",
-      "strEvent": "Minnesota Timberwolves vs Oklahoma City Thunder",
-      "strHomeTeam": "Minnesota Timberwolves",
-      "strAwayTeam": "Oklahoma City Thunder",
-      "dateEvent": "2026-12-25",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-26T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Target Center",
-      "strStatus": "NS",
-      "strTVStation": "ABC",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134886",
-      "idAwayTeam": "134887"
-    },
     {
       "idEvent": "scraped-espn-401910195",
       "strEvent": "Houston Rockets vs Oklahoma City Thunder",
