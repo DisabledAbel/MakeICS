@@ -1,25 +1,8 @@
 {
   "teamId": "134881",
   "teamName": "Charlotte Hornets",
-  "updatedAt": "2026-12-24T04:58:02.753Z",
+  "updatedAt": "2026-12-26T21:24:53.443Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910188",
-      "strEvent": "Atlanta Hawks vs Charlotte Hornets",
-      "strHomeTeam": "Atlanta Hawks",
-      "strAwayTeam": "Charlotte Hornets",
-      "dateEvent": "2026-12-26",
-      "strTime": "20:30:00",
-      "strTimestamp": "2026-12-26T20:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "State Farm Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134880",
-      "idAwayTeam": "134881"
-    },
     {
       "idEvent": "scraped-espn-401910197",
       "strEvent": "Miami Heat vs Charlotte Hornets",

@@ -1,25 +1,8 @@
 {
   "teamId": "134888",
   "teamName": "Portland Trail Blazers",
-  "updatedAt": "2026-12-24T04:58:02.753Z",
+  "updatedAt": "2026-12-26T21:24:53.443Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910187",
-      "strEvent": "Washington Wizards vs Portland Trail Blazers",
-      "strHomeTeam": "Washington Wizards",
-      "strAwayTeam": "Portland Trail Blazers",
-      "dateEvent": "2026-12-26",
-      "strTime": "18:00:00",
-      "strTimestamp": "2026-12-26T18:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Capital One Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134884",
-      "idAwayTeam": "134888"
-    },
     {
       "idEvent": "scraped-espn-401910201",
       "strEvent": "Detroit Pistons vs Portland Trail Blazers",
