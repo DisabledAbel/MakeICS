@@ -1,25 +1,8 @@
 {
   "teamId": "134868",
   "teamName": "Phoenix Suns",
-  "updatedAt": "2026-12-24T04:58:02.753Z",
+  "updatedAt": "2026-12-27T04:28:35.953Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910193",
-      "strEvent": "Dallas Mavericks vs Phoenix Suns",
-      "strHomeTeam": "Dallas Mavericks",
-      "strAwayTeam": "Phoenix Suns",
-      "dateEvent": "2026-12-26",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-27T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "American Airlines Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA TV",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134875",
-      "idAwayTeam": "134868"
-    },
     {
       "idEvent": "scraped-espn-401910209",
       "strEvent": "Phoenix Suns vs Golden State Warriors",
@@ -82,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Mortgage Matchup Center",
       "strStatus": "NS",
-      "strTVStation": "Suns Live",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134868",
       "idAwayTeam": "134869"
@@ -99,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Mortgage Matchup Center",
       "strStatus": "NS",
-      "strTVStation": "Suns Live",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134868",
       "idAwayTeam": "134860"

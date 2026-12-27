@@ -1,7 +1,7 @@
 {
   "teamId": "134860",
   "teamName": "Boston Celtics",
-  "updatedAt": "2026-12-25T22:29:49.216Z",
+  "updatedAt": "2026-12-27T04:28:35.953Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910208",
@@ -48,8 +48,8 @@
       "strLeague": "NBA",
       "strVenue": "Delta Center",
       "strStatus": "NS",
-      "strTVStation": "KJZZ-TV",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134889",
       "idAwayTeam": "134860"
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Mortgage Matchup Center",
       "strStatus": "NS",
-      "strTVStation": "Suns Live",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134868",
       "idAwayTeam": "134860"

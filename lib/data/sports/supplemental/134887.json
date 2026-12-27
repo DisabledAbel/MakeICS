@@ -1,7 +1,7 @@
 {
   "teamId": "134887",
   "teamName": "Oklahoma City Thunder",
-  "updatedAt": "2026-12-26T04:42:05.903Z",
+  "updatedAt": "2026-12-27T04:28:35.953Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910195",
@@ -65,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Paycom Center",
       "strStatus": "NS",
-      "strTVStation": "KSBI",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134887",
       "idAwayTeam": "134889"
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Paycom Center",
       "strStatus": "NS",
-      "strTVStation": "KSBI",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134887",
       "idAwayTeam": "134869"

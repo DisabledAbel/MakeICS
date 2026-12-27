@@ -1,7 +1,7 @@
 {
   "teamId": "134862",
   "teamName": "New York Knicks",
-  "updatedAt": "2026-12-25T22:29:49.216Z",
+  "updatedAt": "2026-12-27T04:28:35.953Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910198",
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Moda Center",
       "strStatus": "NS",
-      "strTVStation": "KUNP 16",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134888",
       "idAwayTeam": "134862"

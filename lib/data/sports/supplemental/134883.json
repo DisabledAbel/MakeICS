@@ -1,25 +1,8 @@
 {
   "teamId": "134883",
   "teamName": "Orlando Magic",
-  "updatedAt": "2026-12-24T04:58:02.753Z",
+  "updatedAt": "2026-12-27T04:28:35.953Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910191",
-      "strEvent": "Orlando Magic vs Toronto Raptors",
-      "strHomeTeam": "Orlando Magic",
-      "strAwayTeam": "Toronto Raptors",
-      "dateEvent": "2026-12-26",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-27T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Kia Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134883",
-      "idAwayTeam": "134864"
-    },
     {
       "idEvent": "scraped-espn-401910199",
       "strEvent": "Orlando Magic vs Milwaukee Bucks",
@@ -99,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Kia Center",
       "strStatus": "NS",
-      "strTVStation": "DAZN MEM",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134883",
       "idAwayTeam": "134877"
@@ -116,8 +99,8 @@
       "strLeague": "NBA",
       "strVenue": "Kia Center",
       "strStatus": "NS",
-      "strTVStation": "ClipperVision",
-      "updatedAt": "2026-10-21T21:16:59.037Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134883",
       "idAwayTeam": "134866"

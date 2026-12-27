@@ -1,25 +1,8 @@
 {
   "teamId": "134878",
   "teamName": "New Orleans Pelicans",
-  "updatedAt": "2026-12-24T04:58:02.753Z",
+  "updatedAt": "2026-12-27T04:28:35.953Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910190",
-      "strEvent": "Brooklyn Nets vs New Orleans Pelicans",
-      "strHomeTeam": "Brooklyn Nets",
-      "strAwayTeam": "New Orleans Pelicans",
-      "dateEvent": "2026-12-26",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-12-26T23:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Barclays Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134861",
-      "idAwayTeam": "134878"
-    },
     {
       "idEvent": "scraped-espn-401910207",
       "strEvent": "Toronto Raptors vs New Orleans Pelicans",
@@ -82,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Smoothie King Center",
       "strStatus": "NS",
-      "strTVStation": "GCSEN",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134878",
       "idAwayTeam": "134882"
@@ -99,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Smoothie King Center",
       "strStatus": "NS",
-      "strTVStation": "GCSEN",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134878",
       "idAwayTeam": "134875"

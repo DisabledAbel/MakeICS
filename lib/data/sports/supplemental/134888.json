@@ -1,7 +1,7 @@
 {
   "teamId": "134888",
   "teamName": "Portland Trail Blazers",
-  "updatedAt": "2026-12-26T21:24:53.443Z",
+  "updatedAt": "2026-12-27T04:28:35.953Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910201",
@@ -65,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Moda Center",
       "strStatus": "NS",
-      "strTVStation": "KUNP 16",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134888",
       "idAwayTeam": "134862"

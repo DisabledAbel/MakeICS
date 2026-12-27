@@ -1,25 +1,8 @@
 {
   "teamId": "134873",
   "teamName": "Indiana Pacers",
-  "updatedAt": "2026-12-24T04:58:02.753Z",
+  "updatedAt": "2026-12-27T04:28:35.953Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910189",
-      "strEvent": "Utah Jazz vs Indiana Pacers",
-      "strHomeTeam": "Utah Jazz",
-      "strAwayTeam": "Indiana Pacers",
-      "dateEvent": "2026-12-26",
-      "strTime": "22:00:00",
-      "strTimestamp": "2026-12-26T22:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Delta Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134889",
-      "idAwayTeam": "134873"
-    },
     {
       "idEvent": "scraped-espn-401910203",
       "strEvent": "Denver Nuggets vs Indiana Pacers",
@@ -82,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Gainbridge Fieldhouse",
       "strStatus": "NS",
-      "strTVStation": "DAZN IND",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134873",
       "idAwayTeam": "134886"

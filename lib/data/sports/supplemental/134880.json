@@ -1,7 +1,7 @@
 {
   "teamId": "134880",
   "teamName": "Atlanta Hawks",
-  "updatedAt": "2026-12-26T21:24:53.443Z",
+  "updatedAt": "2026-12-27T04:28:35.953Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910202",
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Xfinity Mobile Arena",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-10T06:13:46.235Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134863",
       "idAwayTeam": "134880"
@@ -99,8 +99,8 @@
       "strLeague": "NBA",
       "strVenue": "Spectrum Center",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-12-23T22:36:05.066Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134881",
       "idAwayTeam": "134880"

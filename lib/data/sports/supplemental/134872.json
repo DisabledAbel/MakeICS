@@ -1,25 +1,8 @@
 {
   "teamId": "134872",
   "teamName": "Detroit Pistons",
-  "updatedAt": "2026-12-24T04:58:02.753Z",
+  "updatedAt": "2026-12-27T04:28:35.953Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910192",
-      "strEvent": "Chicago Bulls vs Detroit Pistons",
-      "strHomeTeam": "Chicago Bulls",
-      "strAwayTeam": "Detroit Pistons",
-      "dateEvent": "2026-12-26",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-27T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "United Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134870",
-      "idAwayTeam": "134872"
-    },
     {
       "idEvent": "scraped-espn-401910201",
       "strEvent": "Detroit Pistons vs Portland Trail Blazers",
@@ -82,8 +65,8 @@
       "strLeague": "NBA",
       "strVenue": "Ball Arena",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-10T06:13:46.235Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134885",
       "idAwayTeam": "134872"
@@ -99,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "Golden 1 Center",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "NBA League Pass",
+      "updatedAt": "2026-12-27T04:28:35.953Z",
       "source": "scraped",
       "idHomeTeam": "134869",
       "idAwayTeam": "134872"
