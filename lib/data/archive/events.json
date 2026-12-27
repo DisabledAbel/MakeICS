@@ -127610,6 +127610,29 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:scraped-espn-401910195",
+      "uid": "sportsdb-scraped-espn-401910195@makeics.local",
+      "source": "lib/data/sports/supplemental/134876.json",
+      "record": {
+        "idEvent": "scraped-espn-401910195",
+        "strEvent": "Houston Rockets vs Oklahoma City Thunder",
+        "strHomeTeam": "Houston Rockets",
+        "strAwayTeam": "Oklahoma City Thunder",
+        "dateEvent": "2026-12-27",
+        "strTime": "20:30:00",
+        "strTimestamp": "2026-12-27T20:30:00Z",
+        "strLeague": "NBA",
+        "strVenue": "Toyota Center (Houston)",
+        "strStatus": "NS",
+        "strTVStation": "NBA League Pass",
+        "updatedAt": "2026-12-18T21:38:04.196Z",
+        "source": "scraped",
+        "idHomeTeam": "134876",
+        "idAwayTeam": "134887"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-espn-401914101",
       "uid": "sportsdb-scraped-espn-401914101@makeics.local",
       "source": "lib/data/sports/supplemental/134862.json",

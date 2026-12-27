@@ -1,25 +1,8 @@
 {
   "teamId": "134887",
   "teamName": "Oklahoma City Thunder",
-  "updatedAt": "2026-12-27T04:28:35.953Z",
+  "updatedAt": "2026-12-27T21:54:01.540Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910195",
-      "strEvent": "Houston Rockets vs Oklahoma City Thunder",
-      "strHomeTeam": "Houston Rockets",
-      "strAwayTeam": "Oklahoma City Thunder",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:30:00",
-      "strTimestamp": "2026-12-27T20:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Toyota Center (Houston)",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134876",
-      "idAwayTeam": "134887"
-    },
     {
       "idEvent": "scraped-espn-401910216",
       "strEvent": "Oklahoma City Thunder vs Milwaukee Bucks",
