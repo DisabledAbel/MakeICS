@@ -1,26 +1,8 @@
 {
   "teamId": "134839",
   "teamName": "Columbus Blue Jackets",
-  "updatedAt": "2026-12-23T06:14:45.065Z",
+  "updatedAt": "2026-12-27T05:59:00.455Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020605",
-      "strEvent": "Washington Capitals vs Columbus Blue Jackets",
-      "strHomeTeam": "Washington Capitals",
-      "strAwayTeam": "Columbus Blue Jackets",
-      "dateEvent": "2026-12-26",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-27T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Capital One Arena",
-      "strStatus": "NS",
-      "strTVStation": "CBJHN, CBJNHL, MNMT",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020605",
-      "idHomeTeam": "134845",
-      "idAwayTeam": "134839"
-    },
     {
       "idEvent": "nhl-2026020613",
       "strEvent": "Columbus Blue Jackets vs Edmonton Oilers",

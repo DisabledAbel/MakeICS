@@ -1,26 +1,8 @@
 {
   "teamId": "134858",
   "teamName": "Nashville Predators",
-  "updatedAt": "2026-12-23T06:14:45.065Z",
+  "updatedAt": "2026-12-27T05:59:00.455Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020607",
-      "strEvent": "Nashville Predators vs Detroit Red Wings",
-      "strHomeTeam": "Nashville Predators",
-      "strAwayTeam": "Detroit Red Wings",
-      "dateEvent": "2026-12-26",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-27T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Bridgestone Arena",
-      "strStatus": "NS",
-      "strTVStation": "DSN, SCRIPPS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020607",
-      "idHomeTeam": "134858",
-      "idAwayTeam": "134832"
-    },
     {
       "idEvent": "nhl-2026020621",
       "strEvent": "Florida Panthers vs Nashville Predators",

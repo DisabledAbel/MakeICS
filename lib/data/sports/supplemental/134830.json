@@ -1,26 +1,8 @@
 {
   "teamId": "134830",
   "teamName": "Boston Bruins",
-  "updatedAt": "2026-12-23T06:14:45.065Z",
+  "updatedAt": "2026-12-27T05:59:00.455Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020602",
-      "strEvent": "Boston Bruins vs New York Islanders",
-      "strHomeTeam": "Boston Bruins",
-      "strAwayTeam": "New York Islanders",
-      "dateEvent": "2026-12-26",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-27T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "TD Garden",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN, NESN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020602",
-      "idHomeTeam": "134830",
-      "idAwayTeam": "134841"
-    },
     {
       "idEvent": "nhl-2026020616",
       "strEvent": "New Jersey Devils vs Boston Bruins",

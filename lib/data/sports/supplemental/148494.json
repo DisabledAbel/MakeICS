@@ -1,26 +1,8 @@
 {
   "teamId": "148494",
   "teamName": "Utah Mammoth",
-  "updatedAt": "2026-12-22T23:17:52.605Z",
+  "updatedAt": "2026-12-27T05:59:00.455Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020610",
-      "strEvent": "Los Angeles Kings vs Utah Mammoth",
-      "strHomeTeam": "Los Angeles Kings",
-      "strAwayTeam": "Utah Mammoth",
-      "dateEvent": "2026-12-26",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-27T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Crypto.com Arena",
-      "strStatus": "NS",
-      "strTVStation": "ABTV , Mammoth+, Utah16",
-      "updatedAt": "2026-10-12T15:42:26.679Z",
-      "source": "scraped",
-      "sourceEventId": "2026020610",
-      "idHomeTeam": "134852",
-      "idAwayTeam": "148494"
-    },
     {
       "idEvent": "nhl-2026020634",
       "strEvent": "Utah Mammoth vs New Jersey Devils",
