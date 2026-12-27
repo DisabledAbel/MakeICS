@@ -198763,6 +198763,46 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac7f7ddf-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac7f7ddf-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134927.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac7f7ddf-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Indianapolis Colts vs Cincinnati Bengals",
+        "strHomeTeam": "Indianapolis Colts",
+        "strAwayTeam": "Cincinnati Bengals",
+        "dateEvent": "2026-12-26",
+        "strTime": "21:30:00Z",
+        "strTimestamp": "2026-12-26T21:30:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Lucas Oil Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac9e2a00-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac9e2a00-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134937.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac9e2a00-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Minnesota Vikings vs Washington Commanders",
+        "strHomeTeam": "Minnesota Vikings",
+        "strAwayTeam": "Washington Commanders",
+        "dateEvent": "2026-12-27",
+        "strTime": "01:00:00Z",
+        "strTimestamp": "2026-12-27T01:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "U.S. Bank Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac9e36ff-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac9e36ff-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134922.json",

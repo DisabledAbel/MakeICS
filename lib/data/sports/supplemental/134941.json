@@ -1,24 +1,10 @@
 {
   "teamId": "134941",
   "teamName": "Minnesota Vikings",
-  "updatedAt": "2026-12-21T05:44:01.326Z",
+  "updatedAt": "2026-12-27T05:49:20.239Z",
   "generatedAt": "2026-07-18T06:13:33.281Z",
   "generateAt": "2026-07-18T06:13:33.281Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac9e2a00-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Minnesota Vikings vs Washington Commanders",
-      "strHomeTeam": "Minnesota Vikings",
-      "strAwayTeam": "Washington Commanders",
-      "dateEvent": "2026-12-27",
-      "strTime": "01:00:00Z",
-      "strTimestamp": "2026-12-27T01:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "U.S. Bank Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ace0969b-4feb-11f1-abca-2c54536568a9",
       "strEvent": "New York Jets vs Minnesota Vikings",
