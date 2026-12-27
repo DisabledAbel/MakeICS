@@ -199027,6 +199027,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac7f7b15-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac7f7b15-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134945.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac7f7b15-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Atlanta Falcons vs Tampa Bay Buccaneers",
+        "strHomeTeam": "Atlanta Falcons",
+        "strAwayTeam": "Tampa Bay Buccaneers",
+        "dateEvent": "2026-12-27",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-27T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Mercedes-Benz Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac7f7ddf-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac7f7ddf-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134927.json",
@@ -199067,6 +199087,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac9e330f-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac9e330f-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134925.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac9e330f-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Pittsburgh Steelers vs Carolina Panthers",
+        "strHomeTeam": "Pittsburgh Steelers",
+        "strAwayTeam": "Carolina Panthers",
+        "dateEvent": "2026-12-27",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-27T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Acrisure Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-ac9e36ff-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-ac9e36ff-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134922.json",
@@ -199080,6 +199120,66 @@
         "strTimestamp": "2026-12-27T18:00:00Z",
         "strLeague": "NFL",
         "strVenue": "M&T Bank Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac9e3acb-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac9e3acb-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134919.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac9e3acb-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Miami Dolphins vs Los Angeles Chargers",
+        "strHomeTeam": "Miami Dolphins",
+        "strAwayTeam": "Los Angeles Chargers",
+        "dateEvent": "2026-12-27",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-27T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Hard Rock Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac9e3e14-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac9e3e14-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134944.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac9e3e14-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "New Orleans Saints vs Arizona Cardinals",
+        "strHomeTeam": "New Orleans Saints",
+        "strAwayTeam": "Arizona Cardinals",
+        "dateEvent": "2026-12-27",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-27T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Caesars Superdome",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac9e4134-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac9e4134-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134920.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac9e4134-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "New York Jets vs New England Patriots",
+        "strHomeTeam": "New York Jets",
+        "strAwayTeam": "New England Patriots",
+        "dateEvent": "2026-12-27",
+        "strTime": "18:00:00Z",
+        "strTimestamp": "2026-12-27T18:00:00Z",
+        "strLeague": "NFL",
+        "strVenue": "MetLife Stadium",
         "strTVStation": null,
         "strStatus": "NS",
         "source": "sportsdataverse"

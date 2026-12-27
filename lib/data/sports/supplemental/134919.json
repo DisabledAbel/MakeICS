@@ -1,24 +1,10 @@
 {
   "teamId": "134919",
   "teamName": "Miami Dolphins",
-  "updatedAt": "2026-12-21T05:44:01.299Z",
+  "updatedAt": "2026-12-27T18:05:48.868Z",
   "generatedAt": "2026-07-18T06:13:33.252Z",
   "generateAt": "2026-07-18T06:13:33.252Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac9e3acb-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Miami Dolphins vs Los Angeles Chargers",
-      "strHomeTeam": "Miami Dolphins",
-      "strAwayTeam": "Los Angeles Chargers",
-      "dateEvent": "2026-12-27",
-      "strTime": "18:00:00Z",
-      "strTimestamp": "2026-12-27T18:00:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Hard Rock Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-acc1f6d4-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Miami Dolphins vs Buffalo Bills",
