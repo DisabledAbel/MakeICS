@@ -199511,6 +199511,66 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac9e442c-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac9e442c-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134929.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac9e442c-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Las Vegas Raiders vs Tennessee Titans",
+        "strHomeTeam": "Las Vegas Raiders",
+        "strAwayTeam": "Tennessee Titans",
+        "dateEvent": "2026-12-27",
+        "strTime": "21:05:00Z",
+        "strTimestamp": "2026-12-27T21:05:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Allegiant Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac9e473f-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac9e473f-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134931.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac9e473f-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Kansas City Chiefs vs San Francisco 49ers",
+        "strHomeTeam": "Kansas City Chiefs",
+        "strAwayTeam": "San Francisco 49ers",
+        "dateEvent": "2026-12-27",
+        "strTime": "21:25:00Z",
+        "strTimestamp": "2026-12-27T21:25:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Arrowhead Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:sdv-nfl-ac9e4a3a-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac9e4a3a-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134928.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac9e4a3a-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Dallas Cowboys vs Jacksonville Jaguars",
+        "strHomeTeam": "Dallas Cowboys",
+        "strAwayTeam": "Jacksonville Jaguars",
+        "dateEvent": "2026-12-28",
+        "strTime": "01:20:00Z",
+        "strTimestamp": "2026-12-28T01:20:00Z",
+        "strLeague": "NFL",
+        "strVenue": "AT&T Stadium",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-acc1d288-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-acc1d288-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134922.json",

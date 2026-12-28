@@ -1,24 +1,10 @@
 {
   "teamId": "134929",
   "teamName": "Tennessee Titans",
-  "updatedAt": "2026-12-21T05:44:01.316Z",
+  "updatedAt": "2026-12-28T06:40:24.041Z",
   "generatedAt": "2026-07-18T06:13:33.267Z",
   "generateAt": "2026-07-18T06:13:33.267Z",
   "events": [
-    {
-      "idEvent": "sdv-nfl-ac9e442c-4feb-11f1-abca-2c54536568a9",
-      "strEvent": "Las Vegas Raiders vs Tennessee Titans",
-      "strHomeTeam": "Las Vegas Raiders",
-      "strAwayTeam": "Tennessee Titans",
-      "dateEvent": "2026-12-27",
-      "strTime": "21:05:00Z",
-      "strTimestamp": "2026-12-27T21:05:00Z",
-      "strLeague": "NFL",
-      "strVenue": "Allegiant Stadium",
-      "strTVStation": null,
-      "strStatus": "NS",
-      "source": "sportsdataverse"
-    },
     {
       "idEvent": "sdv-nfl-ace0a08e-4feb-11f1-abca-2c54536568a9",
       "strEvent": "Tennessee Titans vs Pittsburgh Steelers",
