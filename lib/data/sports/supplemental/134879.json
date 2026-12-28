@@ -1,25 +1,8 @@
 {
   "teamId": "134879",
   "teamName": "San Antonio Spurs",
-  "updatedAt": "2026-12-25T22:29:49.216Z",
+  "updatedAt": "2026-12-28T04:53:56.861Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910202",
-      "strEvent": "San Antonio Spurs vs Atlanta Hawks",
-      "strHomeTeam": "San Antonio Spurs",
-      "strAwayTeam": "Atlanta Hawks",
-      "dateEvent": "2026-12-27",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-28T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Frost Bank Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134879",
-      "idAwayTeam": "134880"
-    },
     {
       "idEvent": "scraped-espn-401910215",
       "strEvent": "Memphis Grizzlies vs San Antonio Spurs",

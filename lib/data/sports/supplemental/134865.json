@@ -1,25 +1,8 @@
 {
   "teamId": "134865",
   "teamName": "Golden State Warriors",
-  "updatedAt": "2026-12-27T04:28:35.953Z",
+  "updatedAt": "2026-12-28T04:53:56.861Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910204",
-      "strEvent": "Golden State Warriors vs Minnesota Timberwolves",
-      "strHomeTeam": "Golden State Warriors",
-      "strAwayTeam": "Minnesota Timberwolves",
-      "dateEvent": "2026-12-27",
-      "strTime": "01:30:00",
-      "strTimestamp": "2026-12-28T01:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Chase Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134865",
-      "idAwayTeam": "134886"
-    },
     {
       "idEvent": "scraped-espn-401910209",
       "strEvent": "Phoenix Suns vs Golden State Warriors",
