@@ -1,26 +1,8 @@
 {
   "teamId": "134855",
   "teamName": "Colorado Avalanche",
-  "updatedAt": "2026-12-21T05:53:33.705Z",
+  "updatedAt": "2026-12-28T06:55:48.967Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020618",
-      "strEvent": "Anaheim Ducks vs Colorado Avalanche",
-      "strHomeTeam": "Anaheim Ducks",
-      "strAwayTeam": "Colorado Avalanche",
-      "dateEvent": "2026-12-27",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-28T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Honda Center",
-      "strStatus": "NS",
-      "strTVStation": "ALT2, KTTV, Prime Video, SN1",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020618",
-      "idHomeTeam": "134846",
-      "idAwayTeam": "134855"
-    },
     {
       "idEvent": "nhl-2026020633",
       "strEvent": "Colorado Avalanche vs St. Louis Blues",

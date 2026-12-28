@@ -107402,6 +107402,30 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:nhl-2026020613",
+      "uid": "sportsdb-nhl-2026020613@makeics.local",
+      "source": "lib/data/sports/supplemental/134839.json",
+      "record": {
+        "idEvent": "nhl-2026020613",
+        "strEvent": "Columbus Blue Jackets vs Edmonton Oilers",
+        "strHomeTeam": "Columbus Blue Jackets",
+        "strAwayTeam": "Edmonton Oilers",
+        "dateEvent": "2026-12-27",
+        "strTime": "23:00:00",
+        "strTimestamp": "2026-12-27T23:00:00Z",
+        "strLeague": "NHL",
+        "strVenue": "Nationwide Arena",
+        "strStatus": "NS",
+        "strTVStation": "CBJHN, CBJNHL, SN",
+        "updatedAt": "2026-10-01T23:56:52.194Z",
+        "source": "scraped",
+        "sourceEventId": "2026020613",
+        "idHomeTeam": "134839",
+        "idAwayTeam": "134849"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:nhl-2026020614",
       "uid": "sportsdb-nhl-2026020614@makeics.local",
       "source": "lib/data/sports/supplemental/134842.json",
@@ -107422,6 +107446,102 @@
         "sourceEventId": "2026020614",
         "idHomeTeam": "134859",
         "idAwayTeam": "134842"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:nhl-2026020615",
+      "uid": "sportsdb-nhl-2026020615@makeics.local",
+      "source": "lib/data/sports/supplemental/134834.json",
+      "record": {
+        "idEvent": "nhl-2026020615",
+        "strEvent": "Montreal Canadiens vs Dallas Stars",
+        "strHomeTeam": "Montreal Canadiens",
+        "strAwayTeam": "Dallas Stars",
+        "dateEvent": "2026-12-27",
+        "strTime": "00:00:00",
+        "strTimestamp": "2026-12-28T00:00:00Z",
+        "strLeague": "NHL",
+        "strVenue": "Centre Bell",
+        "strStatus": "NS",
+        "strTVStation": "Prime Video, RDS, TSN2",
+        "updatedAt": "2026-10-01T23:56:52.194Z",
+        "source": "scraped",
+        "sourceEventId": "2026020615",
+        "idHomeTeam": "134834",
+        "idAwayTeam": "134856"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:nhl-2026020616",
+      "uid": "sportsdb-nhl-2026020616@makeics.local",
+      "source": "lib/data/sports/supplemental/134830.json",
+      "record": {
+        "idEvent": "nhl-2026020616",
+        "strEvent": "New Jersey Devils vs Boston Bruins",
+        "strHomeTeam": "New Jersey Devils",
+        "strAwayTeam": "Boston Bruins",
+        "dateEvent": "2026-12-27",
+        "strTime": "00:00:00",
+        "strTimestamp": "2026-12-28T00:00:00Z",
+        "strLeague": "NHL",
+        "strVenue": "Prudential Center",
+        "strStatus": "NS",
+        "strTVStation": "MSGSN, NESN",
+        "updatedAt": "2026-10-01T23:56:52.194Z",
+        "source": "scraped",
+        "sourceEventId": "2026020616",
+        "idHomeTeam": "134840",
+        "idAwayTeam": "134830"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:nhl-2026020617",
+      "uid": "sportsdb-nhl-2026020617@makeics.local",
+      "source": "lib/data/sports/supplemental/134835.json",
+      "record": {
+        "idEvent": "nhl-2026020617",
+        "strEvent": "New York Islanders vs Ottawa Senators",
+        "strHomeTeam": "New York Islanders",
+        "strAwayTeam": "Ottawa Senators",
+        "dateEvent": "2026-12-27",
+        "strTime": "00:00:00",
+        "strTimestamp": "2026-12-28T00:00:00Z",
+        "strLeague": "NHL",
+        "strVenue": "UBS Arena",
+        "strStatus": "NS",
+        "strTVStation": "MSGSN2, TSN5",
+        "updatedAt": "2026-10-01T23:56:52.194Z",
+        "source": "scraped",
+        "sourceEventId": "2026020617",
+        "idHomeTeam": "134841",
+        "idAwayTeam": "134835"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:nhl-2026020618",
+      "uid": "sportsdb-nhl-2026020618@makeics.local",
+      "source": "lib/data/sports/supplemental/134846.json",
+      "record": {
+        "idEvent": "nhl-2026020618",
+        "strEvent": "Anaheim Ducks vs Colorado Avalanche",
+        "strHomeTeam": "Anaheim Ducks",
+        "strAwayTeam": "Colorado Avalanche",
+        "dateEvent": "2026-12-27",
+        "strTime": "01:00:00",
+        "strTimestamp": "2026-12-28T01:00:00Z",
+        "strLeague": "NHL",
+        "strVenue": "Honda Center",
+        "strStatus": "NS",
+        "strTVStation": "ALT2, KTTV, Prime Video, SN1",
+        "updatedAt": "2026-10-01T23:56:52.194Z",
+        "source": "scraped",
+        "sourceEventId": "2026020618",
+        "idHomeTeam": "134846",
+        "idAwayTeam": "134855"
       }
     },
     {

@@ -1,26 +1,8 @@
 {
   "teamId": "134834",
   "teamName": "Montreal Canadiens",
-  "updatedAt": "2026-12-27T05:59:00.455Z",
+  "updatedAt": "2026-12-28T06:55:48.967Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020615",
-      "strEvent": "Montreal Canadiens vs Dallas Stars",
-      "strHomeTeam": "Montreal Canadiens",
-      "strAwayTeam": "Dallas Stars",
-      "dateEvent": "2026-12-27",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-28T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Centre Bell",
-      "strStatus": "NS",
-      "strTVStation": "Prime Video, RDS, TSN2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020615",
-      "idHomeTeam": "134834",
-      "idAwayTeam": "134856"
-    },
     {
       "idEvent": "nhl-2026020626",
       "strEvent": "Montreal Canadiens vs Columbus Blue Jackets",

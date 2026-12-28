@@ -1,26 +1,8 @@
 {
   "teamId": "134856",
   "teamName": "Dallas Stars",
-  "updatedAt": "2026-12-23T06:14:45.065Z",
+  "updatedAt": "2026-12-28T06:55:48.967Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020615",
-      "strEvent": "Montreal Canadiens vs Dallas Stars",
-      "strHomeTeam": "Montreal Canadiens",
-      "strAwayTeam": "Dallas Stars",
-      "dateEvent": "2026-12-27",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-28T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Centre Bell",
-      "strStatus": "NS",
-      "strTVStation": "Prime Video, RDS, TSN2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020615",
-      "idHomeTeam": "134834",
-      "idAwayTeam": "134856"
-    },
     {
       "idEvent": "nhl-2026020627",
       "strEvent": "Ottawa Senators vs Dallas Stars",

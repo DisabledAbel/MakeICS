@@ -1,26 +1,8 @@
 {
   "teamId": "134839",
   "teamName": "Columbus Blue Jackets",
-  "updatedAt": "2026-12-27T05:59:00.455Z",
+  "updatedAt": "2026-12-28T06:55:48.967Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020613",
-      "strEvent": "Columbus Blue Jackets vs Edmonton Oilers",
-      "strHomeTeam": "Columbus Blue Jackets",
-      "strAwayTeam": "Edmonton Oilers",
-      "dateEvent": "2026-12-27",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-12-27T23:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Nationwide Arena",
-      "strStatus": "NS",
-      "strTVStation": "CBJHN, CBJNHL, SN",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020613",
-      "idHomeTeam": "134839",
-      "idAwayTeam": "134849"
-    },
     {
       "idEvent": "nhl-2026020626",
       "strEvent": "Montreal Canadiens vs Columbus Blue Jackets",

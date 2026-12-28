@@ -1,26 +1,8 @@
 {
   "teamId": "134835",
   "teamName": "Ottawa Senators",
-  "updatedAt": "2026-12-22T23:17:52.605Z",
+  "updatedAt": "2026-12-28T06:55:48.967Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020617",
-      "strEvent": "New York Islanders vs Ottawa Senators",
-      "strHomeTeam": "New York Islanders",
-      "strAwayTeam": "Ottawa Senators",
-      "dateEvent": "2026-12-27",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-28T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "UBS Arena",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN2, TSN5",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020617",
-      "idHomeTeam": "134841",
-      "idAwayTeam": "134835"
-    },
     {
       "idEvent": "nhl-2026020627",
       "strEvent": "Ottawa Senators vs Dallas Stars",
