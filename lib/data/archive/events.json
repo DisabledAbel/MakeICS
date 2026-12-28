@@ -107546,6 +107546,30 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:nhl-2026020619",
+      "uid": "sportsdb-nhl-2026020619@makeics.local",
+      "source": "lib/data/sports/supplemental/134857.json",
+      "record": {
+        "idEvent": "nhl-2026020619",
+        "strEvent": "Minnesota Wild vs Vegas Golden Knights",
+        "strHomeTeam": "Minnesota Wild",
+        "strAwayTeam": "Vegas Golden Knights",
+        "dateEvent": "2026-12-28",
+        "strTime": "19:00:00",
+        "strTimestamp": "2026-12-28T19:00:00Z",
+        "strLeague": "NHL",
+        "strVenue": "Grand Casino Arena",
+        "strStatus": "NS",
+        "strTVStation": "ESPN+, MINNHL, SCRIPPS, SN, TVAS, Wild+",
+        "updatedAt": "2026-12-18T22:09:52.442Z",
+        "source": "scraped",
+        "sourceEventId": "2026020619",
+        "idHomeTeam": "134857",
+        "idAwayTeam": "135913"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-2026-04-30t02-00z-seattle-storm-vs-portland-fire",
       "uid": "sportsdb-scraped-2026-04-30t02-00z-seattle-storm-vs-portland-fire@makeics.local",
       "source": "lib/data/sports/supplemental/152565.json",
