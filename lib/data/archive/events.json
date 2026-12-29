@@ -199761,6 +199761,26 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:sdv-nfl-ac9e4d51-4feb-11f1-abca-2c54536568a9",
+      "uid": "sportsdb-sdv-nfl-ac9e4d51-4feb-11f1-abca-2c54536568a9@makeics.local",
+      "source": "lib/data/sports/supplemental/134935.json",
+      "record": {
+        "idEvent": "sdv-nfl-ac9e4d51-4feb-11f1-abca-2c54536568a9",
+        "strEvent": "Detroit Lions vs New York Giants",
+        "strHomeTeam": "Detroit Lions",
+        "strAwayTeam": "New York Giants",
+        "dateEvent": "2026-12-29",
+        "strTime": "01:15:00Z",
+        "strTimestamp": "2026-12-29T01:15:00Z",
+        "strLeague": "NFL",
+        "strVenue": "Ford Field",
+        "strTVStation": null,
+        "strStatus": "NS",
+        "source": "sportsdataverse"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:sdv-nfl-acc1d288-4feb-11f1-abca-2c54536568a9",
       "uid": "sportsdb-sdv-nfl-acc1d288-4feb-11f1-abca-2c54536568a9@makeics.local",
       "source": "lib/data/sports/supplemental/134922.json",
