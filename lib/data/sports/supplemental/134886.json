@@ -1,25 +1,8 @@
 {
   "teamId": "134886",
   "teamName": "Minnesota Timberwolves",
-  "updatedAt": "2026-12-29T01:30:28.672Z",
+  "updatedAt": "2026-12-29T14:36:07.143Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910210",
-      "strEvent": "Denver Nuggets vs Minnesota Timberwolves",
-      "strHomeTeam": "Denver Nuggets",
-      "strAwayTeam": "Minnesota Timberwolves",
-      "dateEvent": "2026-12-28",
-      "strTime": "03:30:00",
-      "strTimestamp": "2026-12-29T03:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Ball Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBC",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134885",
-      "idAwayTeam": "134886"
-    },
     {
       "idEvent": "scraped-espn-401910230",
       "strEvent": "Minnesota Timberwolves vs Denver Nuggets",
