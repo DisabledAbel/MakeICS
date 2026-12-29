@@ -1,26 +1,8 @@
 {
   "teamId": "134831",
   "teamName": "Buffalo Sabres",
-  "updatedAt": "2026-12-27T05:59:00.455Z",
+  "updatedAt": "2026-12-29T07:23:06.962Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020620",
-      "strEvent": "Buffalo Sabres vs Detroit Red Wings",
-      "strHomeTeam": "Buffalo Sabres",
-      "strAwayTeam": "Detroit Red Wings",
-      "dateEvent": "2026-12-28",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-29T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "KeyBank Center",
-      "strStatus": "NS",
-      "strTVStation": "DSN, MSG-B",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020620",
-      "idHomeTeam": "134831",
-      "idAwayTeam": "134832"
-    },
     {
       "idEvent": "nhl-2026020638",
       "strEvent": "Florida Panthers vs Buffalo Sabres",

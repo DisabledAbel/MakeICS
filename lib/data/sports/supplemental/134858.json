@@ -1,26 +1,8 @@
 {
   "teamId": "134858",
   "teamName": "Nashville Predators",
-  "updatedAt": "2026-12-27T05:59:00.455Z",
+  "updatedAt": "2026-12-29T07:23:06.962Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020621",
-      "strEvent": "Florida Panthers vs Nashville Predators",
-      "strHomeTeam": "Florida Panthers",
-      "strAwayTeam": "Nashville Predators",
-      "dateEvent": "2026-12-28",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-29T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Amerant Bank Arena",
-      "strStatus": "NS",
-      "strTVStation": "SCRIPPS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020621",
-      "idHomeTeam": "134833",
-      "idAwayTeam": "134858"
-    },
     {
       "idEvent": "nhl-2026020628",
       "strEvent": "Tampa Bay Lightning vs Nashville Predators",

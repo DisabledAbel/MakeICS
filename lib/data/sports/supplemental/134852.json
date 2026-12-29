@@ -1,26 +1,8 @@
 {
   "teamId": "134852",
   "teamName": "Los Angeles Kings",
-  "updatedAt": "2026-12-27T05:59:00.455Z",
+  "updatedAt": "2026-12-29T07:23:06.962Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020625",
-      "strEvent": "Vancouver Canucks vs Los Angeles Kings",
-      "strHomeTeam": "Vancouver Canucks",
-      "strAwayTeam": "Los Angeles Kings",
-      "dateEvent": "2026-12-28",
-      "strTime": "02:30:00",
-      "strTimestamp": "2026-12-29T02:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Rogers Arena",
-      "strStatus": "NS",
-      "strTVStation": "ABTV , SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020625",
-      "idHomeTeam": "134850",
-      "idAwayTeam": "134852"
-    },
     {
       "idEvent": "nhl-2026020641",
       "strEvent": "Los Angeles Kings vs Toronto Maple Leafs",
