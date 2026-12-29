@@ -128078,6 +128078,52 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:scraped-espn-401910207",
+      "uid": "sportsdb-scraped-espn-401910207@makeics.local",
+      "source": "lib/data/sports/supplemental/134864.json",
+      "record": {
+        "idEvent": "scraped-espn-401910207",
+        "strEvent": "Toronto Raptors vs New Orleans Pelicans",
+        "strHomeTeam": "Toronto Raptors",
+        "strAwayTeam": "New Orleans Pelicans",
+        "dateEvent": "2026-12-28",
+        "strTime": "00:30:00",
+        "strTimestamp": "2026-12-29T00:30:00Z",
+        "strLeague": "NBA",
+        "strVenue": "Scotiabank Arena",
+        "strStatus": "NS",
+        "strTVStation": "NBA League Pass",
+        "updatedAt": "2026-12-18T21:38:04.196Z",
+        "source": "scraped",
+        "idHomeTeam": "134864",
+        "idAwayTeam": "134878"
+      }
+    },
+    {
+      "kind": "sports",
+      "identity": "sports:scraped-espn-401910208",
+      "uid": "sportsdb-scraped-espn-401910208@makeics.local",
+      "source": "lib/data/sports/supplemental/134860.json",
+      "record": {
+        "idEvent": "scraped-espn-401910208",
+        "strEvent": "Boston Celtics vs Cleveland Cavaliers",
+        "strHomeTeam": "Boston Celtics",
+        "strAwayTeam": "Cleveland Cavaliers",
+        "dateEvent": "2026-12-28",
+        "strTime": "01:00:00",
+        "strTimestamp": "2026-12-29T01:00:00Z",
+        "strLeague": "NBA",
+        "strVenue": "TD Garden",
+        "strStatus": "NS",
+        "strTVStation": "NBC",
+        "updatedAt": "2026-10-10T06:13:46.235Z",
+        "source": "scraped",
+        "idHomeTeam": "134860",
+        "idAwayTeam": "134871"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-espn-401914101",
       "uid": "sportsdb-scraped-espn-401914101@makeics.local",
       "source": "lib/data/sports/supplemental/134862.json",

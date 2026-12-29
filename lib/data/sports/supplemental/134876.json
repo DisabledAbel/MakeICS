@@ -1,7 +1,7 @@
 {
   "teamId": "134876",
   "teamName": "Houston Rockets",
-  "updatedAt": "2026-12-27T21:54:01.540Z",
+  "updatedAt": "2026-12-29T01:30:28.672Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910219",
@@ -48,8 +48,8 @@
       "strLeague": "NBA",
       "strVenue": "Toyota Center (Houston)",
       "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-27T04:28:35.953Z",
+      "strTVStation": "NBA TV",
+      "updatedAt": "2026-12-29T01:30:28.672Z",
       "source": "scraped",
       "idHomeTeam": "134876",
       "idAwayTeam": "134875"

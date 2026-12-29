@@ -1,7 +1,7 @@
 {
   "teamId": "134882",
   "teamName": "Miami Heat",
-  "updatedAt": "2026-12-28T04:53:56.861Z",
+  "updatedAt": "2026-12-29T01:30:28.672Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910214",
@@ -779,8 +779,8 @@
       "strLeague": "NBA",
       "strVenue": "Little Caesars Arena",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "NBA TV",
+      "updatedAt": "2026-12-29T01:30:28.672Z",
       "source": "scraped",
       "idHomeTeam": "134872",
       "idAwayTeam": "134882"

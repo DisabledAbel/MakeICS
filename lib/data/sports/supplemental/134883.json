@@ -1,7 +1,7 @@
 {
   "teamId": "134883",
   "teamName": "Orlando Magic",
-  "updatedAt": "2026-12-28T04:53:56.861Z",
+  "updatedAt": "2026-12-29T01:30:28.672Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910212",
@@ -48,8 +48,8 @@
       "strLeague": "NBA",
       "strVenue": "Little Caesars Arena",
       "strStatus": "NS",
-      "strTVStation": "NBA TV",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
+      "strTVStation": null,
+      "updatedAt": "2026-12-29T01:30:28.672Z",
       "source": "scraped",
       "idHomeTeam": "134872",
       "idAwayTeam": "134883"

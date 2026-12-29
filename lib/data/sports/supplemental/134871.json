@@ -1,25 +1,8 @@
 {
   "teamId": "134871",
   "teamName": "Cleveland Cavaliers",
-  "updatedAt": "2026-12-28T04:53:56.861Z",
+  "updatedAt": "2026-12-29T01:30:28.672Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910208",
-      "strEvent": "Boston Celtics vs Cleveland Cavaliers",
-      "strHomeTeam": "Boston Celtics",
-      "strAwayTeam": "Cleveland Cavaliers",
-      "dateEvent": "2026-12-28",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-29T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "TD Garden",
-      "strStatus": "NS",
-      "strTVStation": "NBC",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134860",
-      "idAwayTeam": "134871"
-    },
     {
       "idEvent": "scraped-espn-401910228",
       "strEvent": "Cleveland Cavaliers vs Los Angeles Clippers",
