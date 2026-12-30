@@ -1,25 +1,8 @@
 {
   "teamId": "134863",
   "teamName": "Philadelphia 76ers",
-  "updatedAt": "2026-12-28T04:53:56.861Z",
+  "updatedAt": "2026-12-30T05:02:03.312Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910218",
-      "strEvent": "Sacramento Kings vs Philadelphia 76ers",
-      "strHomeTeam": "Sacramento Kings",
-      "strAwayTeam": "Philadelphia 76ers",
-      "dateEvent": "2026-12-29",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-30T03:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Golden 1 Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134869",
-      "idAwayTeam": "134863"
-    },
     {
       "idEvent": "scraped-espn-401910223",
       "strEvent": "Phoenix Suns vs Philadelphia 76ers",

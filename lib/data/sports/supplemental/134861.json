@@ -1,25 +1,8 @@
 {
   "teamId": "134861",
   "teamName": "Brooklyn Nets",
-  "updatedAt": "2026-12-28T04:53:56.861Z",
+  "updatedAt": "2026-12-30T05:02:03.312Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910217",
-      "strEvent": "Portland Trail Blazers vs Brooklyn Nets",
-      "strHomeTeam": "Portland Trail Blazers",
-      "strAwayTeam": "Brooklyn Nets",
-      "dateEvent": "2026-12-29",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-30T03:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Moda Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134888",
-      "idAwayTeam": "134861"
-    },
     {
       "idEvent": "scraped-espn-401910231",
       "strEvent": "Sacramento Kings vs Brooklyn Nets",

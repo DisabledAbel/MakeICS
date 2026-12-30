@@ -1,25 +1,8 @@
 {
   "teamId": "134873",
   "teamName": "Indiana Pacers",
-  "updatedAt": "2026-12-28T04:53:56.861Z",
+  "updatedAt": "2026-12-30T05:02:03.312Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910213",
-      "strEvent": "Indiana Pacers vs Los Angeles Clippers",
-      "strHomeTeam": "Indiana Pacers",
-      "strAwayTeam": "Los Angeles Clippers",
-      "dateEvent": "2026-12-29",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-30T00:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Gainbridge Fieldhouse",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134873",
-      "idAwayTeam": "134866"
-    },
     {
       "idEvent": "scraped-espn-401910229",
       "strEvent": "Indiana Pacers vs Orlando Magic",

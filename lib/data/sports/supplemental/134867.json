@@ -1,25 +1,8 @@
 {
   "teamId": "134867",
   "teamName": "Los Angeles Lakers",
-  "updatedAt": "2026-12-28T04:53:56.861Z",
+  "updatedAt": "2026-12-30T05:02:03.312Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910219",
-      "strEvent": "Los Angeles Lakers vs Houston Rockets",
-      "strHomeTeam": "Los Angeles Lakers",
-      "strAwayTeam": "Houston Rockets",
-      "dateEvent": "2026-12-29",
-      "strTime": "03:30:00",
-      "strTimestamp": "2026-12-30T03:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "crypto.com Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBC",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134867",
-      "idAwayTeam": "134876"
-    },
     {
       "idEvent": "scraped-espn-401910232",
       "strEvent": "New Orleans Pelicans vs Los Angeles Lakers",
