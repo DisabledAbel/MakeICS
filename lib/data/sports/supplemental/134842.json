@@ -1,26 +1,8 @@
 {
   "teamId": "134842",
   "teamName": "New York Rangers",
-  "updatedAt": "2026-12-27T22:27:34.601Z",
+  "updatedAt": "2026-12-30T06:48:39.611Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020629",
-      "strEvent": "New York Rangers vs Detroit Red Wings",
-      "strHomeTeam": "New York Rangers",
-      "strAwayTeam": "Detroit Red Wings",
-      "dateEvent": "2026-12-29",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-30T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Madison Square Garden",
-      "strStatus": "NS",
-      "strTVStation": "DSN, MSG",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020629",
-      "idHomeTeam": "134842",
-      "idAwayTeam": "134832"
-    },
     {
       "idEvent": "nhl-2026020649",
       "strEvent": "Dallas Stars vs New York Rangers",

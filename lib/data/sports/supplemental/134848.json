@@ -1,26 +1,8 @@
 {
   "teamId": "134848",
   "teamName": "Calgary Flames",
-  "updatedAt": "2026-12-27T05:59:00.455Z",
+  "updatedAt": "2026-12-30T06:48:39.611Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020632",
-      "strEvent": "Calgary Flames vs San Jose Sharks",
-      "strHomeTeam": "Calgary Flames",
-      "strAwayTeam": "San Jose Sharks",
-      "dateEvent": "2026-12-29",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-30T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Scotiabank Saddledome",
-      "strStatus": "NS",
-      "strTVStation": "NBCSCA, SNW",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020632",
-      "idHomeTeam": "134848",
-      "idAwayTeam": "134853"
-    },
     {
       "idEvent": "nhl-2026020648",
       "strEvent": "Calgary Flames vs Winnipeg Jets",

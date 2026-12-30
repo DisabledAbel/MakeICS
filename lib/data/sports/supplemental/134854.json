@@ -1,26 +1,8 @@
 {
   "teamId": "134854",
   "teamName": "Chicago Blackhawks",
-  "updatedAt": "2026-12-27T22:27:34.601Z",
+  "updatedAt": "2026-12-30T06:48:39.611Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020631",
-      "strEvent": "Chicago Blackhawks vs Vegas Golden Knights",
-      "strHomeTeam": "Chicago Blackhawks",
-      "strAwayTeam": "Vegas Golden Knights",
-      "dateEvent": "2026-12-29",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-30T01:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "United Center",
-      "strStatus": "NS",
-      "strTVStation": "CHSN, SCRIPPS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020631",
-      "idHomeTeam": "134854",
-      "idAwayTeam": "135913"
-    },
     {
       "idEvent": "nhl-2026020651",
       "strEvent": "Chicago Blackhawks vs Boston Bruins",

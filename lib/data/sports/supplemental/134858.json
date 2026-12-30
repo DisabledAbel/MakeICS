@@ -1,26 +1,8 @@
 {
   "teamId": "134858",
   "teamName": "Nashville Predators",
-  "updatedAt": "2026-12-29T07:23:06.962Z",
+  "updatedAt": "2026-12-30T06:48:39.611Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020628",
-      "strEvent": "Tampa Bay Lightning vs Nashville Predators",
-      "strHomeTeam": "Tampa Bay Lightning",
-      "strAwayTeam": "Nashville Predators",
-      "dateEvent": "2026-12-29",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-30T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Benchmark International Arena",
-      "strStatus": "NS",
-      "strTVStation": "SCRIPPS, SN+, The Spot",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020628",
-      "idHomeTeam": "134836",
-      "idAwayTeam": "134858"
-    },
     {
       "idEvent": "nhl-2026020650",
       "strEvent": "Nashville Predators vs Florida Panthers",

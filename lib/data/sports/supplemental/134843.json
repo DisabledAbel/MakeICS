@@ -1,26 +1,8 @@
 {
   "teamId": "134843",
   "teamName": "Philadelphia Flyers",
-  "updatedAt": "2026-12-27T22:27:34.601Z",
+  "updatedAt": "2026-12-30T06:48:39.611Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020635",
-      "strEvent": "Seattle Kraken vs Philadelphia Flyers",
-      "strHomeTeam": "Seattle Kraken",
-      "strAwayTeam": "Philadelphia Flyers",
-      "dateEvent": "2026-12-29",
-      "strTime": "02:40:00",
-      "strTimestamp": "2026-12-30T02:40:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Climate Pledge Arena",
-      "strStatus": "NS",
-      "strTVStation": "KONG, NBCSP, Prime Video",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020635",
-      "idHomeTeam": "140082",
-      "idAwayTeam": "134843"
-    },
     {
       "idEvent": "nhl-2026020653",
       "strEvent": "San Jose Sharks vs Philadelphia Flyers",

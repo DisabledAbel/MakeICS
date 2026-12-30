@@ -1,26 +1,8 @@
 {
   "teamId": "134846",
   "teamName": "Anaheim Ducks",
-  "updatedAt": "2026-12-28T06:55:48.967Z",
+  "updatedAt": "2026-12-30T06:48:39.611Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020636",
-      "strEvent": "Anaheim Ducks vs Toronto Maple Leafs",
-      "strHomeTeam": "Anaheim Ducks",
-      "strAwayTeam": "Toronto Maple Leafs",
-      "dateEvent": "2026-12-29",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-30T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Honda Center",
-      "strStatus": "NS",
-      "strTVStation": "FOXLA+, Prime Video, SN, TVAS",
-      "updatedAt": "2026-10-15T21:31:03.866Z",
-      "source": "scraped",
-      "sourceEventId": "2026020636",
-      "idHomeTeam": "134846",
-      "idAwayTeam": "134837"
-    },
     {
       "idEvent": "nhl-2026020652",
       "strEvent": "Anaheim Ducks vs New Jersey Devils",

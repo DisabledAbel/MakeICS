@@ -1,26 +1,8 @@
 {
   "teamId": "134838",
   "teamName": "Carolina Hurricanes",
-  "updatedAt": "2026-12-29T07:23:06.962Z",
+  "updatedAt": "2026-12-30T06:48:39.611Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020630",
-      "strEvent": "Pittsburgh Penguins vs Carolina Hurricanes",
-      "strHomeTeam": "Pittsburgh Penguins",
-      "strAwayTeam": "Carolina Hurricanes",
-      "dateEvent": "2026-12-29",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-30T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "PPG Paints Arena",
-      "strStatus": "NS",
-      "strTVStation": "CARNHL, HHN, SN, SN-PIT",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020630",
-      "idHomeTeam": "134844",
-      "idAwayTeam": "134838"
-    },
     {
       "idEvent": "nhl-2026020643",
       "strEvent": "Detroit Red Wings vs Carolina Hurricanes",

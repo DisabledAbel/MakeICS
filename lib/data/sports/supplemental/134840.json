@@ -1,26 +1,8 @@
 {
   "teamId": "134840",
   "teamName": "New Jersey Devils",
-  "updatedAt": "2026-12-28T06:55:48.967Z",
+  "updatedAt": "2026-12-30T06:48:39.611Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020634",
-      "strEvent": "Utah Mammoth vs New Jersey Devils",
-      "strHomeTeam": "Utah Mammoth",
-      "strAwayTeam": "New Jersey Devils",
-      "dateEvent": "2026-12-29",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-30T02:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Delta Center",
-      "strStatus": "NS",
-      "strTVStation": "MSGSN, Mammoth+, Utah16",
-      "updatedAt": "2026-10-12T15:42:26.679Z",
-      "source": "scraped",
-      "sourceEventId": "2026020634",
-      "idHomeTeam": "148494",
-      "idAwayTeam": "134840"
-    },
     {
       "idEvent": "nhl-2026020652",
       "strEvent": "Anaheim Ducks vs New Jersey Devils",

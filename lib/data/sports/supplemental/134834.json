@@ -1,26 +1,8 @@
 {
   "teamId": "134834",
   "teamName": "Montreal Canadiens",
-  "updatedAt": "2026-12-28T06:55:48.967Z",
+  "updatedAt": "2026-12-30T06:48:39.611Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020626",
-      "strEvent": "Montreal Canadiens vs Columbus Blue Jackets",
-      "strHomeTeam": "Montreal Canadiens",
-      "strAwayTeam": "Columbus Blue Jackets",
-      "dateEvent": "2026-12-29",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-30T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Centre Bell",
-      "strStatus": "NS",
-      "strTVStation": "CBJHN, CBJNHL, RDS, TSN2",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020626",
-      "idHomeTeam": "134834",
-      "idAwayTeam": "134839"
-    },
     {
       "idEvent": "nhl-2026020644",
       "strEvent": "Tampa Bay Lightning vs Montreal Canadiens",
