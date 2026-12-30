@@ -1,7 +1,7 @@
 {
   "teamId": "134877",
   "teamName": "Memphis Grizzlies",
-  "updatedAt": "2026-12-30T05:02:03.312Z",
+  "updatedAt": "2026-12-30T23:31:33.902Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910253",
@@ -82,8 +82,8 @@
       "strLeague": "NBA",
       "strVenue": "FedExForum",
       "strStatus": "NS",
-      "strTVStation": "DAZN MEM",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "KFAA-TV",
+      "updatedAt": "2026-12-30T23:31:33.902Z",
       "source": "scraped",
       "idHomeTeam": "134877",
       "idAwayTeam": "134875"
@@ -133,8 +133,8 @@
       "strLeague": "NBA",
       "strVenue": "FedExForum",
       "strStatus": "NS",
-      "strTVStation": "DAZN MEM",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "DAZN CLE",
+      "updatedAt": "2026-12-30T23:31:33.902Z",
       "source": "scraped",
       "idHomeTeam": "134877",
       "idAwayTeam": "134871"
@@ -320,8 +320,8 @@
       "strLeague": "NBA",
       "strVenue": "FedExForum",
       "strStatus": "NS",
-      "strTVStation": "DAZN MEM",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": null,
+      "updatedAt": "2026-12-30T23:31:33.902Z",
       "source": "scraped",
       "idHomeTeam": "134877",
       "idAwayTeam": "134883"
@@ -371,8 +371,8 @@
       "strLeague": "NBA",
       "strVenue": "FedExForum",
       "strStatus": "NS",
-      "strTVStation": "DAZN MEM",
-      "updatedAt": "2026-10-22T03:25:05.748Z",
+      "strTVStation": "DAZN SAS",
+      "updatedAt": "2026-12-30T23:31:33.902Z",
       "source": "scraped",
       "idHomeTeam": "134877",
       "idAwayTeam": "134879"
@@ -762,8 +762,8 @@
       "strLeague": "NBA",
       "strVenue": "FedExForum",
       "strStatus": "NS",
-      "strTVStation": "DAZN MEM",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": null,
+      "updatedAt": "2026-12-30T23:31:33.902Z",
       "source": "scraped",
       "idHomeTeam": "134877",
       "idAwayTeam": "134884"
