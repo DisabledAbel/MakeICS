@@ -1,26 +1,8 @@
 {
   "teamId": "134835",
   "teamName": "Ottawa Senators",
-  "updatedAt": "2026-12-30T06:48:39.611Z",
+  "updatedAt": "2026-12-31T19:58:50.764Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020642",
-      "strEvent": "Ottawa Senators vs Pittsburgh Penguins",
-      "strHomeTeam": "Ottawa Senators",
-      "strAwayTeam": "Pittsburgh Penguins",
-      "dateEvent": "2026-12-31",
-      "strTime": "19:00:00",
-      "strTimestamp": "2026-12-31T19:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Canadian Tire Centre",
-      "strStatus": "NS",
-      "strTVStation": "RDS2, SN-PIT, TSN5",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020642",
-      "idHomeTeam": "134835",
-      "idAwayTeam": "134844"
-    },
     {
       "idEvent": "nhl-2026020658",
       "strEvent": "Washington Capitals vs Ottawa Senators",

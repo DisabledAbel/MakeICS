@@ -1,26 +1,8 @@
 {
   "teamId": "134832",
   "teamName": "Detroit Red Wings",
-  "updatedAt": "2026-12-30T06:48:39.611Z",
+  "updatedAt": "2026-12-31T19:58:50.764Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020643",
-      "strEvent": "Detroit Red Wings vs Carolina Hurricanes",
-      "strHomeTeam": "Detroit Red Wings",
-      "strAwayTeam": "Carolina Hurricanes",
-      "dateEvent": "2026-12-31",
-      "strTime": "19:00:00",
-      "strTimestamp": "2026-12-31T19:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Little Caesars Arena",
-      "strStatus": "NS",
-      "strTVStation": "CARNHL, DSN, HHN, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020643",
-      "idHomeTeam": "134832",
-      "idAwayTeam": "134838"
-    },
     {
       "idEvent": "nhl-2026020655",
       "strEvent": "Detroit Red Wings vs Edmonton Oilers",

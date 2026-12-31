@@ -1,26 +1,8 @@
 {
   "teamId": "134836",
   "teamName": "Tampa Bay Lightning",
-  "updatedAt": "2026-12-30T06:48:39.611Z",
+  "updatedAt": "2026-12-31T19:58:50.764Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020644",
-      "strEvent": "Tampa Bay Lightning vs Montreal Canadiens",
-      "strHomeTeam": "Tampa Bay Lightning",
-      "strAwayTeam": "Montreal Canadiens",
-      "dateEvent": "2026-12-31",
-      "strTime": "19:00:00",
-      "strTimestamp": "2026-12-31T19:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Benchmark International Arena",
-      "strStatus": "NS",
-      "strTVStation": "RDS, TSN2, The Spot",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020644",
-      "idHomeTeam": "134836",
-      "idAwayTeam": "134834"
-    },
     {
       "idEvent": "nhl-2026020657",
       "strEvent": "Tampa Bay Lightning vs Buffalo Sabres",
