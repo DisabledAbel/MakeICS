@@ -1,26 +1,8 @@
 {
   "teamId": "134830",
   "teamName": "Boston Bruins",
-  "updatedAt": "2026-12-28T06:55:48.967Z",
+  "updatedAt": "2026-12-31T06:48:45.585Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020639",
-      "strEvent": "Boston Bruins vs Edmonton Oilers",
-      "strHomeTeam": "Boston Bruins",
-      "strAwayTeam": "Edmonton Oilers",
-      "dateEvent": "2026-12-30",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-31T00:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "TD Garden",
-      "strStatus": "NS",
-      "strTVStation": "NESN, Prime",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020639",
-      "idHomeTeam": "134830",
-      "idAwayTeam": "134849"
-    },
     {
       "idEvent": "nhl-2026020651",
       "strEvent": "Chicago Blackhawks vs Boston Bruins",

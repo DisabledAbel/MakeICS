@@ -1,26 +1,8 @@
 {
   "teamId": "134850",
   "teamName": "Vancouver Canucks",
-  "updatedAt": "2026-12-29T07:23:06.962Z",
+  "updatedAt": "2026-12-31T06:48:45.585Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020640",
-      "strEvent": "Vancouver Canucks vs Seattle Kraken",
-      "strHomeTeam": "Vancouver Canucks",
-      "strAwayTeam": "Seattle Kraken",
-      "dateEvent": "2026-12-30",
-      "strTime": "02:30:00",
-      "strTimestamp": "2026-12-31T02:30:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Rogers Arena",
-      "strStatus": "NS",
-      "strTVStation": "KING, KONG, Prime Video, SNP",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020640",
-      "idHomeTeam": "134850",
-      "idAwayTeam": "140082"
-    },
     {
       "idEvent": "nhl-2026020666",
       "strEvent": "Utah Mammoth vs Vancouver Canucks",

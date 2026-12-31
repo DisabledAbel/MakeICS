@@ -1,26 +1,8 @@
 {
   "teamId": "134841",
   "teamName": "New York Islanders",
-  "updatedAt": "2026-12-28T06:55:48.967Z",
+  "updatedAt": "2026-12-31T06:48:45.585Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020637",
-      "strEvent": "New York Islanders vs Washington Capitals",
-      "strHomeTeam": "New York Islanders",
-      "strAwayTeam": "Washington Capitals",
-      "dateEvent": "2026-12-30",
-      "strTime": "21:00:00",
-      "strTimestamp": "2026-12-30T21:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "UBS Arena",
-      "strStatus": "NS",
-      "strTVStation": "MNMT, MSGSN, SN+",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020637",
-      "idHomeTeam": "134841",
-      "idAwayTeam": "134845"
-    },
     {
       "idEvent": "nhl-2026020668",
       "strEvent": "Seattle Kraken vs New York Islanders",

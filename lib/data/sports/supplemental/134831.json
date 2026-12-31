@@ -1,26 +1,8 @@
 {
   "teamId": "134831",
   "teamName": "Buffalo Sabres",
-  "updatedAt": "2026-12-29T07:23:06.962Z",
+  "updatedAt": "2026-12-31T06:48:45.585Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020638",
-      "strEvent": "Florida Panthers vs Buffalo Sabres",
-      "strHomeTeam": "Florida Panthers",
-      "strAwayTeam": "Buffalo Sabres",
-      "dateEvent": "2026-12-30",
-      "strTime": "00:00:00",
-      "strTimestamp": "2026-12-31T00:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Amerant Bank Arena",
-      "strStatus": "NS",
-      "strTVStation": "MSG-B, SCRIPPS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020638",
-      "idHomeTeam": "134833",
-      "idAwayTeam": "134831"
-    },
     {
       "idEvent": "nhl-2026020657",
       "strEvent": "Tampa Bay Lightning vs Buffalo Sabres",

@@ -1,26 +1,8 @@
 {
   "teamId": "134852",
   "teamName": "Los Angeles Kings",
-  "updatedAt": "2026-12-29T07:23:06.962Z",
+  "updatedAt": "2026-12-31T06:48:45.585Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020641",
-      "strEvent": "Los Angeles Kings vs Toronto Maple Leafs",
-      "strHomeTeam": "Los Angeles Kings",
-      "strAwayTeam": "Toronto Maple Leafs",
-      "dateEvent": "2026-12-30",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-31T03:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Crypto.com Arena",
-      "strStatus": "NS",
-      "strTVStation": "ABTV , SNO",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020641",
-      "idHomeTeam": "134852",
-      "idAwayTeam": "134837"
-    },
     {
       "idEvent": "nhl-2026020665",
       "strEvent": "Los Angeles Kings vs New Jersey Devils",
