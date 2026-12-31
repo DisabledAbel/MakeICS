@@ -1,25 +1,8 @@
 {
   "teamId": "134868",
   "teamName": "Phoenix Suns",
-  "updatedAt": "2026-12-29T14:36:07.143Z",
+  "updatedAt": "2026-12-31T05:06:37.517Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910223",
-      "strEvent": "Phoenix Suns vs Philadelphia 76ers",
-      "strHomeTeam": "Phoenix Suns",
-      "strAwayTeam": "Philadelphia 76ers",
-      "dateEvent": "2026-12-30",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-31T02:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Mortgage Matchup Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134868",
-      "idAwayTeam": "134863"
-    },
     {
       "idEvent": "scraped-espn-401910234",
       "strEvent": "Phoenix Suns vs New York Knicks",

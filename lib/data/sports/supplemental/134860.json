@@ -1,25 +1,8 @@
 {
   "teamId": "134860",
   "teamName": "Boston Celtics",
-  "updatedAt": "2026-12-29T01:30:28.672Z",
+  "updatedAt": "2026-12-31T05:06:37.517Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910222",
-      "strEvent": "Chicago Bulls vs Boston Celtics",
-      "strHomeTeam": "Chicago Bulls",
-      "strAwayTeam": "Boston Celtics",
-      "dateEvent": "2026-12-30",
-      "strTime": "01:00:00",
-      "strTimestamp": "2026-12-31T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "United Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134870",
-      "idAwayTeam": "134860"
-    },
     {
       "idEvent": "scraped-espn-401910240",
       "strEvent": "Utah Jazz vs Boston Celtics",

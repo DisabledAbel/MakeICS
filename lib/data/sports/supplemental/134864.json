@@ -1,25 +1,8 @@
 {
   "teamId": "134864",
   "teamName": "Toronto Raptors",
-  "updatedAt": "2026-12-29T01:30:28.672Z",
+  "updatedAt": "2026-12-31T05:06:37.517Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910221",
-      "strEvent": "Toronto Raptors vs Washington Wizards",
-      "strHomeTeam": "Toronto Raptors",
-      "strAwayTeam": "Washington Wizards",
-      "dateEvent": "2026-12-30",
-      "strTime": "00:30:00",
-      "strTimestamp": "2026-12-31T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Scotiabank Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBA TV",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134864",
-      "idAwayTeam": "134884"
-    },
     {
       "idEvent": "scraped-espn-401910237",
       "strEvent": "Toronto Raptors vs Los Angeles Clippers",

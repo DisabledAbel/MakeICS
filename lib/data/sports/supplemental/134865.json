@@ -1,25 +1,8 @@
 {
   "teamId": "134865",
   "teamName": "Golden State Warriors",
-  "updatedAt": "2026-12-29T14:36:07.143Z",
+  "updatedAt": "2026-12-31T05:06:37.517Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910225",
-      "strEvent": "Golden State Warriors vs Houston Rockets",
-      "strHomeTeam": "Golden State Warriors",
-      "strAwayTeam": "Houston Rockets",
-      "dateEvent": "2026-12-30",
-      "strTime": "03:00:00",
-      "strTimestamp": "2026-12-31T03:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Chase Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA TV",
-      "updatedAt": "2026-10-10T06:13:46.235Z",
-      "source": "scraped",
-      "idHomeTeam": "134865",
-      "idAwayTeam": "134876"
-    },
     {
       "idEvent": "scraped-espn-401910248",
       "strEvent": "Golden State Warriors vs Brooklyn Nets",
