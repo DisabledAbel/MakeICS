@@ -1,25 +1,8 @@
 {
   "teamId": "134880",
   "teamName": "Atlanta Hawks",
-  "updatedAt": "2026-12-30T05:02:03.312Z",
+  "updatedAt": "2026-12-31T23:11:07.062Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910227",
-      "strEvent": "Atlanta Hawks vs Milwaukee Bucks",
-      "strHomeTeam": "Atlanta Hawks",
-      "strAwayTeam": "Milwaukee Bucks",
-      "dateEvent": "2026-12-31",
-      "strTime": "20:00:00",
-      "strTimestamp": "2026-12-31T20:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "State Farm Arena",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134880",
-      "idAwayTeam": "134874"
-    },
     {
       "idEvent": "scraped-espn-401910245",
       "strEvent": "Atlanta Hawks vs Dallas Mavericks",

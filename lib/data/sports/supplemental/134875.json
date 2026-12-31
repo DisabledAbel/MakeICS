@@ -1,7 +1,7 @@
 {
   "teamId": "134875",
   "teamName": "Dallas Mavericks",
-  "updatedAt": "2026-12-30T23:31:33.902Z",
+  "updatedAt": "2026-12-31T23:11:07.062Z",
   "events": [
     {
       "idEvent": "scraped-espn-401910239",
@@ -99,8 +99,8 @@
       "strLeague": "NBA",
       "strVenue": "FedExForum",
       "strStatus": "NS",
-      "strTVStation": "KFAA-TV",
-      "updatedAt": "2026-12-30T23:31:33.902Z",
+      "strTVStation": "DAZN MEM",
+      "updatedAt": "2026-12-31T23:11:07.062Z",
       "source": "scraped",
       "idHomeTeam": "134877",
       "idAwayTeam": "134875"

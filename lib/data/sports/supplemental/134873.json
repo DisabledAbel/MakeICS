@@ -1,25 +1,8 @@
 {
   "teamId": "134873",
   "teamName": "Indiana Pacers",
-  "updatedAt": "2026-12-30T05:02:03.312Z",
+  "updatedAt": "2026-12-31T23:11:07.062Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910229",
-      "strEvent": "Indiana Pacers vs Orlando Magic",
-      "strHomeTeam": "Indiana Pacers",
-      "strAwayTeam": "Orlando Magic",
-      "dateEvent": "2026-12-31",
-      "strTime": "20:00:00",
-      "strTimestamp": "2026-12-31T20:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Gainbridge Fieldhouse",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134873",
-      "idAwayTeam": "134883"
-    },
     {
       "idEvent": "scraped-espn-401910243",
       "strEvent": "Indiana Pacers vs Minnesota Timberwolves",
@@ -677,8 +660,8 @@
       "strLeague": "NBA",
       "strVenue": "Gainbridge Fieldhouse",
       "strStatus": "NS",
-      "strTVStation": "DAZN IND",
-      "updatedAt": "2026-10-21T16:39:51.754Z",
+      "strTVStation": "DAZN MEM",
+      "updatedAt": "2026-12-31T23:11:07.062Z",
       "source": "scraped",
       "idHomeTeam": "134873",
       "idAwayTeam": "134877"

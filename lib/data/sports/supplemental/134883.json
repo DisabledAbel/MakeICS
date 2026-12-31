@@ -1,25 +1,8 @@
 {
   "teamId": "134883",
   "teamName": "Orlando Magic",
-  "updatedAt": "2026-12-30T23:31:33.902Z",
+  "updatedAt": "2026-12-31T23:11:07.062Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910229",
-      "strEvent": "Indiana Pacers vs Orlando Magic",
-      "strHomeTeam": "Indiana Pacers",
-      "strAwayTeam": "Orlando Magic",
-      "dateEvent": "2026-12-31",
-      "strTime": "20:00:00",
-      "strTimestamp": "2026-12-31T20:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Gainbridge Fieldhouse",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134873",
-      "idAwayTeam": "134883"
-    },
     {
       "idEvent": "scraped-espn-401910236",
       "strEvent": "Detroit Pistons vs Orlando Magic",
@@ -388,8 +371,8 @@
       "strLeague": "NBA",
       "strVenue": "FedExForum",
       "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-12-30T23:31:33.902Z",
+      "strTVStation": "DAZN MEM",
+      "updatedAt": "2026-12-31T23:11:07.062Z",
       "source": "scraped",
       "idHomeTeam": "134877",
       "idAwayTeam": "134883"
