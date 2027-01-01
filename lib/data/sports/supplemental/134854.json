@@ -1,26 +1,8 @@
 {
   "teamId": "134854",
   "teamName": "Chicago Blackhawks",
-  "updatedAt": "2026-12-30T06:48:39.611Z",
+  "updatedAt": "2027-01-01T20:01:49.978Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020651",
-      "strEvent": "Chicago Blackhawks vs Boston Bruins",
-      "strHomeTeam": "Chicago Blackhawks",
-      "strAwayTeam": "Boston Bruins",
-      "dateEvent": "2027-01-01",
-      "strTime": "20:00:00",
-      "strTimestamp": "2027-01-01T20:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "United Center",
-      "strStatus": "NS",
-      "strTVStation": "CHSN, NESN, SN, TVAS",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020651",
-      "idHomeTeam": "134854",
-      "idAwayTeam": "134830"
-    },
     {
       "idEvent": "nhl-2026020664",
       "strEvent": "Dallas Stars vs Chicago Blackhawks",

@@ -1,26 +1,8 @@
 {
   "teamId": "134858",
   "teamName": "Nashville Predators",
-  "updatedAt": "2026-12-30T06:48:39.611Z",
+  "updatedAt": "2027-01-01T20:01:49.978Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020650",
-      "strEvent": "Nashville Predators vs Florida Panthers",
-      "strHomeTeam": "Nashville Predators",
-      "strAwayTeam": "Florida Panthers",
-      "dateEvent": "2027-01-01",
-      "strTime": "19:00:00",
-      "strTimestamp": "2027-01-01T19:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Bridgestone Arena",
-      "strStatus": "NS",
-      "strTVStation": "SCRIPPS",
-      "updatedAt": "2026-12-04T20:58:53.527Z",
-      "source": "scraped",
-      "sourceEventId": "2026020650",
-      "idHomeTeam": "134858",
-      "idAwayTeam": "134833"
-    },
     {
       "idEvent": "nhl-2026020659",
       "strEvent": "Carolina Hurricanes vs Nashville Predators",
