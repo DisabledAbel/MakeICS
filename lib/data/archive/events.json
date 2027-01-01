@@ -162649,6 +162649,29 @@
     },
     {
       "kind": "sports",
+      "identity": "sports:scraped-espn-401910235",
+      "uid": "sportsdb-scraped-espn-401910235@makeics.local",
+      "source": "lib/data/sports/supplemental/134879.json",
+      "record": {
+        "idEvent": "scraped-espn-401910235",
+        "strEvent": "Washington Wizards vs San Antonio Spurs",
+        "strHomeTeam": "Washington Wizards",
+        "strAwayTeam": "San Antonio Spurs",
+        "dateEvent": "2027-01-01",
+        "strTime": "22:00:00",
+        "strTimestamp": "2027-01-01T22:00:00Z",
+        "strLeague": "NBA",
+        "strVenue": "Capital One Arena",
+        "strStatus": "NS",
+        "strTVStation": "NBA TV",
+        "updatedAt": "2026-10-10T06:13:46.235Z",
+        "source": "scraped",
+        "idHomeTeam": "134884",
+        "idAwayTeam": "134879"
+      }
+    },
+    {
+      "kind": "sports",
       "identity": "sports:scraped-espn-401914101",
       "uid": "sportsdb-scraped-espn-401914101@makeics.local",
       "source": "lib/data/sports/supplemental/134862.json",
