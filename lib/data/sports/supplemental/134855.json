@@ -1,26 +1,8 @@
 {
   "teamId": "134855",
   "teamName": "Colorado Avalanche",
-  "updatedAt": "2026-12-30T06:48:39.611Z",
+  "updatedAt": "2027-01-01T07:13:37.330Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020647",
-      "strEvent": "Utah Mammoth vs Colorado Avalanche",
-      "strHomeTeam": "Utah Mammoth",
-      "strAwayTeam": "Colorado Avalanche",
-      "dateEvent": "2026-12-31",
-      "strTime": "23:00:00",
-      "strTimestamp": "2026-12-31T23:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "Rice-Eccles Stadium",
-      "strStatus": "NS",
-      "strTVStation": "HBO MAX, SN, TNT, TVAS, truTV",
-      "updatedAt": "2026-10-01T23:56:52.194Z",
-      "source": "scraped",
-      "sourceEventId": "2026020647",
-      "idHomeTeam": "148494",
-      "idAwayTeam": "134855"
-    },
     {
       "idEvent": "nhl-2026020667",
       "strEvent": "Vegas Golden Knights vs Colorado Avalanche",

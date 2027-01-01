@@ -1,26 +1,8 @@
 {
   "teamId": "135913",
   "teamName": "Vegas Golden Knights",
-  "updatedAt": "2026-12-30T06:48:39.611Z",
+  "updatedAt": "2027-01-01T07:13:37.330Z",
   "events": [
-    {
-      "idEvent": "nhl-2026020646",
-      "strEvent": "Vegas Golden Knights vs St. Louis Blues",
-      "strHomeTeam": "Vegas Golden Knights",
-      "strAwayTeam": "St. Louis Blues",
-      "dateEvent": "2026-12-31",
-      "strTime": "20:00:00",
-      "strTimestamp": "2026-12-31T20:00:00Z",
-      "strLeague": "NHL",
-      "strVenue": "T-Mobile Arena",
-      "strStatus": "NS",
-      "strTVStation": "ABC32, BN+, SCRIPPS, SN, STLNHL",
-      "updatedAt": "2026-10-13T14:22:30.078Z",
-      "source": "scraped",
-      "sourceEventId": "2026020646",
-      "idHomeTeam": "135913",
-      "idAwayTeam": "134859"
-    },
     {
       "idEvent": "nhl-2026020667",
       "strEvent": "Vegas Golden Knights vs Colorado Avalanche",
