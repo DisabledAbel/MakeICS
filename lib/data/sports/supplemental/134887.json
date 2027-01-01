@@ -1,25 +1,8 @@
 {
   "teamId": "134887",
   "teamName": "Oklahoma City Thunder",
-  "updatedAt": "2026-12-30T05:02:03.312Z",
+  "updatedAt": "2027-01-01T05:30:29.131Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910233",
-      "strEvent": "Oklahoma City Thunder vs Miami Heat",
-      "strHomeTeam": "Oklahoma City Thunder",
-      "strAwayTeam": "Miami Heat",
-      "dateEvent": "2026-12-31",
-      "strTime": "01:00:00",
-      "strTimestamp": "2027-01-01T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Paycom Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-18T21:38:04.196Z",
-      "source": "scraped",
-      "idHomeTeam": "134887",
-      "idAwayTeam": "134882"
-    },
     {
       "idEvent": "scraped-espn-401910247",
       "strEvent": "Oklahoma City Thunder vs Utah Jazz",
