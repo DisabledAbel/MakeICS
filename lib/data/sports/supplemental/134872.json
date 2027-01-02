@@ -1,25 +1,8 @@
 {
   "teamId": "134872",
   "teamName": "Detroit Pistons",
-  "updatedAt": "2026-12-31T05:06:37.517Z",
+  "updatedAt": "2027-01-02T04:56:32.706Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910236",
-      "strEvent": "Detroit Pistons vs Orlando Magic",
-      "strHomeTeam": "Detroit Pistons",
-      "strAwayTeam": "Orlando Magic",
-      "dateEvent": "2027-01-01",
-      "strTime": "00:30:00",
-      "strTimestamp": "2027-01-02T00:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Little Caesars Arena",
-      "strStatus": "NS",
-      "strTVStation": null,
-      "updatedAt": "2026-12-29T01:30:28.672Z",
-      "source": "scraped",
-      "idHomeTeam": "134872",
-      "idAwayTeam": "134883"
-    },
     {
       "idEvent": "scraped-espn-401910251",
       "strEvent": "Denver Nuggets vs Detroit Pistons",

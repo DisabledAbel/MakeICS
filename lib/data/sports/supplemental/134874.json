@@ -1,25 +1,8 @@
 {
   "teamId": "134874",
   "teamName": "Milwaukee Bucks",
-  "updatedAt": "2026-12-31T23:11:07.062Z",
+  "updatedAt": "2027-01-02T04:56:32.706Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910238",
-      "strEvent": "Milwaukee Bucks vs Philadelphia 76ers",
-      "strHomeTeam": "Milwaukee Bucks",
-      "strAwayTeam": "Philadelphia 76ers",
-      "dateEvent": "2027-01-01",
-      "strTime": "01:00:00",
-      "strTimestamp": "2027-01-02T01:00:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Fiserv Forum",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-27T04:28:35.953Z",
-      "source": "scraped",
-      "idHomeTeam": "134874",
-      "idAwayTeam": "134863"
-    },
     {
       "idEvent": "scraped-espn-401910252",
       "strEvent": "Milwaukee Bucks vs Charlotte Hornets",

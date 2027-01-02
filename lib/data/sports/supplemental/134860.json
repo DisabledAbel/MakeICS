@@ -1,25 +1,8 @@
 {
   "teamId": "134860",
   "teamName": "Boston Celtics",
-  "updatedAt": "2026-12-31T05:06:37.517Z",
+  "updatedAt": "2027-01-02T04:56:32.706Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910240",
-      "strEvent": "Utah Jazz vs Boston Celtics",
-      "strHomeTeam": "Utah Jazz",
-      "strAwayTeam": "Boston Celtics",
-      "dateEvent": "2027-01-01",
-      "strTime": "02:30:00",
-      "strTimestamp": "2027-01-02T02:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Delta Center",
-      "strStatus": "NS",
-      "strTVStation": "NBA League Pass",
-      "updatedAt": "2026-12-27T04:28:35.953Z",
-      "source": "scraped",
-      "idHomeTeam": "134889",
-      "idAwayTeam": "134860"
-    },
     {
       "idEvent": "scraped-espn-401910250",
       "strEvent": "Portland Trail Blazers vs Boston Celtics",

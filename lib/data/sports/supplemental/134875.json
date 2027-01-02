@@ -1,25 +1,8 @@
 {
   "teamId": "134875",
   "teamName": "Dallas Mavericks",
-  "updatedAt": "2026-12-31T23:11:07.062Z",
+  "updatedAt": "2027-01-02T04:56:32.706Z",
   "events": [
-    {
-      "idEvent": "scraped-espn-401910239",
-      "strEvent": "Houston Rockets vs Dallas Mavericks",
-      "strHomeTeam": "Houston Rockets",
-      "strAwayTeam": "Dallas Mavericks",
-      "dateEvent": "2027-01-01",
-      "strTime": "01:30:00",
-      "strTimestamp": "2027-01-02T01:30:00Z",
-      "strLeague": "NBA",
-      "strVenue": "Toyota Center (Houston)",
-      "strStatus": "NS",
-      "strTVStation": "NBA TV",
-      "updatedAt": "2026-12-29T01:30:28.672Z",
-      "source": "scraped",
-      "idHomeTeam": "134876",
-      "idAwayTeam": "134875"
-    },
     {
       "idEvent": "scraped-espn-401910245",
       "strEvent": "Atlanta Hawks vs Dallas Mavericks",
